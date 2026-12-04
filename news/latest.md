@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-03 14:37 IRST` | `2026-12-03 11:07 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-04 11:08 IRST` | `2026-12-04 07:38 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -8,261 +8,263 @@
 
 ## توییتر و شبکه اکس (X / Twitter Intelligence)
 
+- **`@thetwelfth_Imam (دوازدهمین امام)`** [ظهور این جمعه منتفی است - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTHVfMzZ5SkVoWThxTUlWWFhfOWhpVXBjYlZDUlJwOVlzWjgtUlNkdTEySjNSam1yQXFmeG1McGYzdlZjSU1tYkxKN0NnVUZsajFtZ0xrQktYNVZZSG9IMTR5Qkp3SEk?oc=5) — `20:00 IRST` / `16:30 UTC`
+  > ظهور این جمعه منتفی است    X
+- **`@tom_doerr`** [Visualizes codebase architecture into an interactive map simply by pasting a GitHub URL. https://t.co/9Xm6HXgVUW - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obHBURjVjRndYZjI1SGt6bnZ2c2ZHN040bzc5TVVHUjdjeWpUUGUzNVVVYzBRMlZfVUlrbDl0M0hlRWRZYjlZRG1qSTlOdlh4RzFSYlhPM1djekxwWXpN?oc=5) — `03:33 IRST` / `00:03 UTC`
+  > Visualizes codebase architecture into an interactive map simply by pasting a GitHub URL. https://t.co/9Xm6HXgVUW    X
+- **`@SharifiZarchi (دکتر علی شریفی زارچی)`** [Weight-space programming is not magic. With WEBench (210 tasks) we show it is explainable, generalizes to unusual neural architectures and tasks, and still has obvious limits even in small networks. Preprint: https://t.co/YNun7wgvEL Code: https://t.co/pW2b - X](https://news.google.com/rss/articles/CBMib0FVX3lxTE15U3NrUDVXTnB1bng5RW5ER0stcVV0SDFVcGpucW9fZzFTYjNTLU5NcHc3NGVoYmdFdm8tMzhjRHBrM0RMQWUtTHp6ZloxSWtrQTExOWYyZU5yUEZsUFp1WVVWd3ZBSXBWOGRQVXNDbw?oc=5) — `21:11 IRST` / `17:41 UTC`
+  > Weight-space programming is not magic. With WEBench (210 tasks) we show it is explainable, generalizes to unusual neural architectures and tasks, and still has obvious limits even in small networks. Preprint: https://t.co/YNun7wgvEL Code: https://t.co/pW2b    X
 - **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Sevda Ebrahimi, a 33-year-old blogger living in Bandar Abbas, is at imminent risk of execution after the Islamic Republic’s Supreme Court upheld her death sentence. Full of life, Sevda used her platform to voice protest against the shortages imposed on the pe - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xczB6bWtaUC1VUGhEd3V6OTZZWERyd18xdlpDZEpiRm9PNXVOMFk3cGtmenkzY0dpUENDelJSb1JWbU5NTi1CcktOLWtRQWRXWVdHR0dMR0cwdGVtT1hPS3RBQQ?oc=5) — `20:11 IRST` / `16:41 UTC`
   > Sevda Ebrahimi, a 33-year-old blogger living in Bandar Abbas, is at imminent risk of execution after the Islamic Republic’s Supreme Court upheld her death sentence. Full of life, Sevda used her platform to voice protest against the shortages imposed on the pe    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Order your Lion and Sun ribbon from 24 November. The order link will go live that day on https://t.co/Ltiqvkzd7L. #LightWillPrevail #نورپیروزاست - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TSEJRWXhBVDdPaEx6OGYtZ2dYUy1LZzZ5ZzExc3d1TVNLdkZWcjhuMFhZREVBZ3NaQUN2SVpIaTJ5c2tmc3ZEcHIzenFtemdQYWVZUFE0Q0xrQV94R1RIS0hJWQ?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > Order your Lion and Sun ribbon from 24 November. The order link will go live that day on https://t.co/Ltiqvkzd7L. #LightWillPrevail #نورپیروزاست    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Milad Armoon and Navid Najjaran, political prisoners from "the Ekbatan Boys" case, face an imminent risk of execution after the Islamic Republic’s Supreme Court upheld their death sentences. Reports indicate that with their cases referred for enforcement, the - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LU0FhYUJUSlBtTUxXT0djQnFBYVc3RWNNSzBBQWR3Slhsczd3Q25YM1RocTJ5dmVyRjNkV2VEUGhCSHduWkx0d2kyVUk1Z0hnbi14U0c1Q3pqSlZIVTB2Z2dicw?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > Milad Armoon and Navid Najjaran, political prisoners from "the Ekbatan Boys" case, face an imminent risk of execution after the Islamic Republic’s Supreme Court upheld their death sentences. Reports indicate that with their cases referred for enforcement, the    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [اینم خفن بود منتها Seedance گرانه. گران😭 - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weWRWbUp0SHc5d3BscWRWMVJudzBENlllRVJ4QXVHRV9VUTVnQ2ZZejVZNXRFYWJQY1NTckV3OERVY2I1TXRhYzRBbmxVTmdRMVU3RUpocVZ4Mmt5QjJvZEJR?oc=5) — `04:44 IRST` / `01:14 UTC`
+  > اینم خفن بود منتها Seedance گرانه. گران😭    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [فکر کنم وقت خداحافظیه @Erwinamm :)) 💔 - X](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTakF5YTZwcDVGbEVjdl9NTnNJMEQ2aWNVWHl0NzlfNWNnYlA4N3ZpaHRKYTZ2TVJaS0MxeVBkTVFQVU81dVpjcFBYYkswS1RhMG5hcnRLazhVVDNhUTlwZi1NR0FJdF9DTVNPNg?oc=5) — `14:55 IRST` / `11:25 UTC`
+  > فکر کنم وقت خداحافظیه @Erwinamm :)) 💔    X
+- **`@MitraHejazipour (میترا حجازی‌پور)`** [What a joke from the Ministry of Terrorism! You exploit freedom of speech in the free world. Thanks to my brave compatriots, your puppets’ game of manipulation is over. - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbDUxMHpWYTE1RENLUWxoWGtsd0tMbUZTc2dvYk9EbUhoVXRkVlpQWlpVVVVYWkRhU2I4elU0akpxVTk0V3VDXzg5VnYtV0NSXzl5MVlnRjZmbXVQMnpZQXQyZWhHdXM?oc=5) — `13:57 IRST` / `10:27 UTC`
+  > What a joke from the Ministry of Terrorism! You exploit freedom of speech in the free world. Thanks to my brave compatriots, your puppets’ game of manipulation is over.    X
+- **`@souzangar (پوریا سوزنگر (امنیت و شبکه))`** [💔 - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBENVMySTNvNDEtbGNfQzlDYXJzN2t3VXZYSDFyRmVncFhRVWttaGZyeDd5eFVPMy1uY3R1NXo3V1JUMjdBaGZsOFpfaVd4RGp5anNyZ3VYc19iSEo2SUVz?oc=5) — `23:50 IRST` / `20:20 UTC`
+  > 💔    X
+- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [The backward and misogynistic regime of the Islamic Republic, terrified of the voices of women, has flogged Parastoo Ahmadi and four fellow musicians. This brutal act, intended to humiliate and suppress them, again reveals the inhumane and contemptible n - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE90MnBRejQzLXh6NzhuZnR0eU9KNVVZMDJxb0JuSHlXMnZGRjZ1c18wQUdsZkxVZnBLeUQ2a3AwTHpkX2hQamFYdmVVNUEzUURiZlQ4WDVRdzR3cDRRaVJmSnVfRQ?oc=5) — `11:30 IRST` / `08:00 UTC`
+  > The backward and misogynistic regime of the Islamic Republic, terrified of the voices of women, has flogged Parastoo Ahmadi and four fellow musicians. This brutal act, intended to humiliate and suppress them, again reveals the inhumane and contemptible n    X
+- **`@souzangar (پوریا سوزنگر (امنیت و شبکه))`** [برگام - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12TllEYXhGY1JwWWxYUmJRVVctaWJpUEZBMkdTT0U5MFBvNnZwWWIxajF4TVA0bEF6bWVQbjJ6WmRiVEN1VlFLQXpHYlVla00tczNEXy1oSkFKT2JyZXFv?oc=5) — `11:30 IRST` / `08:00 UTC`
+  > برگام    X
 - **`@MitraHejazipour (میترا حجازی‌پور)`** [Despite the brutal crackdown, TODAY protesters took back to the streets of Abdanan, Iran, tearing down IRGC banners and chanting slogans in support of Crown Prince @PahlaviReza. @PahlaviComms - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZnNzSm1QdFZWNXBibDhIR2RQLWdfNW9RSndFY1RiVHIzcU5Hc3VLT094ZW4xVDRvM0tGQ1JPOHp4QURoQUMxQW1tQ09EZFNDWm4tdnBYMjFRYzl3MFFsdjg0dkdLeGM?oc=5) — `11:30 IRST` / `08:00 UTC`
   > Despite the brutal crackdown, TODAY protesters took back to the streets of Abdanan, Iran, tearing down IRGC banners and chanting slogans in support of Crown Prince @PahlaviReza. @PahlaviComms    X
-- **`@MitraHejazipour (میترا حجازی‌پور)`** [Mojtaba Khamenei, the cardboard ayatollah, just spotted in Frankfurt! 📦 - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1THNKc2o2VzJlTHBCcjZ6OVlURWNycXBydGxwMURFOHhKbXhvQ0tUN3NOSDlFX1Vsb3JHOFFDWDFJX2l1d0xHWlZkdDhYSkcyak5YTDVocWZJNEIwTUhYaGR6Znh0Y2s?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > Mojtaba Khamenei, the cardboard ayatollah, just spotted in Frankfurt! 📦    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [The Friedrich Naumann Foundation is awarding its Freedom Prize to the people of Iran in honor of their courage and bravery in the fight for liberty. Prince Reza Pahlavi will accept it on their behalf. Watch the event and his speech here: https://t.co/7eyUnMOgdz - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lZjFVS2x3T1NPekZSLXRFcFlUbTVBckJaTHlUNUptdnE5ZXdQYU1hcWNwZ2RJd1BfWGZtUF83Rk1sRHBsbkxkdU90eF9VNmNGc0ZJUDVOQXcydV9QVHlGNzE5SQ?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > The Friedrich Naumann Foundation is awarding its Freedom Prize to the people of Iran in honor of their courage and bravery in the fight for liberty. Prince Reza Pahlavi will accept it on their behalf. Watch the event and his speech here: https://t.co/7eyUnMOgdz    X
-- **`@MitraHejazipour (میترا حجازی‌پور)`** [This is how we get chess fans away from their screens and bring them closer to the action♟️ Last night, I played 4 games against French IM @MIJulienSong, one of the biggest chess influencers in the world, in front of a fantastic crowd at Cap Échecs! Final sco - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LS3I3N3Z1dWl2WG5qMEpock04YUx6eXlGZnRLMHBGWUxudHFJYktyWHJWVnFyMFY3M2IzUUR6c1ZMOV8yanR5OU1uYUV4TG9KT0FYdnlINWRIcUJ4VnpkRGtVMHdRaXM?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > This is how we get chess fans away from their screens and bring them closer to the action♟️ Last night, I played 4 games against French IM @MIJulienSong, one of the biggest chess influencers in the world, in front of a fantastic crowd at Cap Échecs! Final sco    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [The Iran Prosperity Project (IPP), launched at the initiative of Prince Reza Pahlavi, is entering a new chapter in its efforts to prepare for Iran’s transition and national reconstruction. In light of the expanding scope and reach of its activities, IPP’s transfer out of NU - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QYkxmU0tOcEFuOEk5VzVLdFlGWl9KWTZ3cm9PQmFGNU8xblpUMUVJMGJqYU5mWl9uRThtTjA4VkVlaGtWUWtkMEhFekt0SzA0Z1ZWMFVlcWFXOHpFbm1oc24yTQ?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > The Iran Prosperity Project (IPP), launched at the initiative of Prince Reza Pahlavi, is entering a new chapter in its efforts to prepare for Iran’s transition and national reconstruction. In light of the expanding scope and reach of its activities, IPP’s transfer out of NU    X
-- **`@tom_doerr`** [openGym is a self hosted gym and body weight tracker that allows you to plan routines, log guided workouts, and monitor body weight across devices behind your own passkey login using Docker Compose. https://t.co/UcNtIdyYoO - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wWlJGbFp3c3FyTS1YeDBFMHREUDFWZ2ZJWS1PQm5IRXZIY3QyY0ZrNHl3NzVNbXp1WGpRSDNQeHU5ZHlVd0F3Yl9hQmYycEdQbzRJTXFSN2RkVFlNLWM0?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > openGym is a self hosted gym and body weight tracker that allows you to plan routines, log guided workouts, and monitor body weight across devices behind your own passkey login using Docker Compose. https://t.co/UcNtIdyYoO    X
-- **`@USABehFarsi (وزارت خارجه آمریکا به فارسی)`** [https://t.co/JzlnKAwBWK - X](https://news.google.com/rss/articles/CBMibEFVX3lxTFBzNEM5RUFsVUsycExRUVhYeE9hblNqb1hTRXFhM0pIQlo1azJUejd2aUJDc2JXSnkwR3c5bWliNVpjRjBuckRTMWVnLURDZlVXWHFyelZ6MzNaTVJEZGVOZnlGR2hYcWlTWDlTQg?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > https://t.co/JzlnKAwBWK    X
-- **`@tom_doerr`** [Self-hosted web UI for yt-dlp to download and convert videos and audio from over 1000 supported sites including YouTube, TikTok, and Twitter. https://t.co/l7AyHIMoNt - X](https://news.google.com/rss/articles/CBMiakFVX3lxTE1uRDIwaGZ3YTJCdHZPQkNwS1ZnaWhNOGlkNUphRnlscjVKV25sSHphYW1OSDgyVzVPRnA2MG5NV1VFX1VWbGJKeDNHcFBPVklKRWl5OV81SVRwQXlCZ1JOMjhTUmhXSnctWHc?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > Self-hosted web UI for yt-dlp to download and convert videos and audio from over 1000 supported sites including YouTube, TikTok, and Twitter. https://t.co/l7AyHIMoNt    X
-- **`@MitraHejazipour (میترا حجازی‌پور)`** [French women’s blitz champion! 🤭🏆 Championne de France de blitz ! 🇫🇷♟️ - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwNnpmS0tHcEVneVhxUTdYX0FBRmFvb01KZXB6Z08ybzdnWXY3X3VyelFIdVRvQmZQTTdNRkRBaGRhczFHak1uTnF6cE1TQzZRbkJpcklxc2NiaE9aeEdvekxSLVc0Qnc?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > French women’s blitz champion! 🤭🏆 Championne de France de blitz ! 🇫🇷♟️    X
+- **`@souzangar (پوریا سوزنگر (امنیت و شبکه))`** [استاد به من به دایرکت میدی لطفا @ali_hedielou - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82OGtIQ3pLdHpaOVhIWW83ZTJkVXlMRFEza3FrMkd4WUJ0bWc4ZmZnV2NPd0F1RmsyckFTTTMtVXJvZERKbk5iSk9pOVRoTmx2cUhiemkzV1k4SEJncWFF?oc=5) — `11:30 IRST` / `08:00 UTC`
+  > استاد به من به دایرکت میدی لطفا @ali_hedielou    X
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 شروین اسبقیان، معاون وزیر ورزش دولت جمهوری اسلامی، درباره تاخیر در بازگشایی ورزشگاه آزادی اعلام کرد که بر اساس وعده مس...](https://t.me/IranintlTV/369823) — `14:30 IRST` / `11:00 UTC`
-  > 🔻 شروین اسبقیان، معاون وزیر ورزش دولت جمهوری اسلامی، درباره تاخیر در بازگشایی ورزشگاه آزادی اعلام کرد که بر اساس وعده مسوولان فنی، این ورزشگاه تا پایان سال به چرخه مسابقات بازخواهد گشت و از سال آینده میزبان دیدارهای فوتبال خواهد بود.
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 کلی تامپسون، ستاره باتجربه میامی هیت، با عبور از رکورد ری آلن، به سومین پرتاب‌کننده برتر سه‌امتیازی تاریخ ان‌بی‌ای تبد...](https://t.me/IranintlTV/369942) — `11:04 IRST` / `07:34 UTC`
+  > 🔻 کلی تامپسون، ستاره باتجربه میامی هیت، با عبور از رکورد ری آلن، به سومین پرتاب‌کننده برتر سه‌امتیازی تاریخ ان‌بی‌ای تبدیل شد؛ دستاوردی که با پیروزی ۱۲۵ بر ۱۲۱ تیمش برابر واشینگتن ویزاردز و صعود به رده دوم کنفرانس شرق همراه بود.
 
- 🔹 اسبقیان در حاشیه همایش انجمن المپیک ویژ...
+ 🔹 در جریان بازی پنج‌شنبه‌شب، این شوت‌زن ۳۶ سال...
 
-  ![Media](../media/2026-12-03/148dbdd0b572f365.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علی شیرازی، عضو تحریریه ایران‌اینترنشنال، با اشاره به اعتراف روزنامه کیهان به شکست سیاست تهران برای افزایش قیمت جهانی نف...](https://t.me/IranintlTV/369822) — `14:30 IRST` / `11:00 UTC`
-  > علی شیرازی، عضو تحریریه ایران‌اینترنشنال، با اشاره به اعتراف روزنامه کیهان به شکست سیاست تهران برای افزایش قیمت جهانی نفت گفت جمهوری اسلامی انتظار داشت قیمت هر بشکه نفت به ۲۵۰ دلار برسد، اما با وجود اختلال در تردد شناورها، قیمت نفت حدود ۹۰ دلار باقی ماند.
+  ![Media](../media/2026-12-04/86c125f10d1db1f4.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [پلیس ترکیه سه شهروند ایرانی، دو مرد و یک زن، را به ظن مشارکت در شبکه قاچاق مهاجران به بریتانیا بازداشت کرد؛ شبکه‌ای که ا...](https://t.me/IranintlTV/369941) — `10:59 IRST` / `07:29 UTC`
+  > پلیس ترکیه سه شهروند ایرانی، دو مرد و یک زن، را به ظن مشارکت در شبکه قاچاق مهاجران به بریتانیا بازداشت کرد؛ شبکه‌ای که از جراحی‌های زیبایی برای تسهیل انتقال مهاجران استفاده می‌کرد.
 
-او همچنین تاکید کرد ...
+جزییات بیشتر با فرزیا ثابتی، خبرنگار ایران‌اینترنشنال
+ @iranintltv
 
-  ![Media](../media/2026-12-03/f29f5e765e7d5a01.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [وقتی میری دیجی‌کالا قیمت لپ تاپ و گوشی رو می‌بینی:](https://t.me/Linuxor/6434) — `14:29 IRST` / `10:59 UTC`
-  > وقتی میری دیجی‌کالا قیمت لپ تاپ و گوشی رو می‌بینی:
+  ![Media](../media/2026-12-04/03b8b369df6da726.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، با اشاره به اختلاف بر سر بدهی‌های سوریه به جمهوری اسلامی گفت برآوردها از ...](https://t.me/IranintlTV/369940) — `10:58 IRST` / `07:28 UTC`
+  > محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، با اشاره به اختلاف بر سر بدهی‌های سوریه به جمهوری اسلامی گفت برآوردها از هزینه‌های تهران در سوریه بین ۱۷ تا ۵۰ میلیارد دلار متغیر است. او تاکید کرد ابهام در قراردادها و نحوه هزینه‌کرد این منابع، مطالبه این بدهی‌ها را با موانع حقوق...
+
+  ![Media](../media/2026-12-04/6d53e9cacaa71f41.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [روح‌الله رحیم‌پور، روزنامه‌نگار و تحلیلگر سیاسی، با اشاره به اختلاف روسیه و چین با دیگر اعضای شورای امنیت درباره اقدامات...](https://t.me/IranintlTV/369939) — `10:56 IRST` / `07:26 UTC`
+  > روح‌الله رحیم‌پور، روزنامه‌نگار و تحلیلگر سیاسی، با اشاره به اختلاف روسیه و چین با دیگر اعضای شورای امنیت درباره اقدامات علیه جمهوری اسلامی گفت صدور قطعنامه الزام‌آور علیه تهران با موانعی روبه‌رو است.
+
+او همچنین تاکید کرد که تداوم اختلال در تردد کشتی‌ها و انتقال انرژی از تنگه ...
+
+  ![Media](../media/2026-12-04/642924a917d3100c.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار بامدادی | جمعه ۱۳ آذر](https://t.me/IranintlTV/369938) — `10:47 IRST` / `07:17 UTC`
+  > 🎧 نسخه صوتی اخبار بامدادی | جمعه ۱۳ آذر
+ @iranintlTV
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه توسعه‌دهنده بعد از صرف 300 میلیارد توکن برای شخصی‌سازی، بهینه‌سازی و ارتقای Hermes Agent خودش، تمام دستاوردهاش رو در ...](https://t.me/Linuxor/6455) — `10:44 IRST` / `07:14 UTC`
+  > یه توسعه‌دهنده بعد از صرف 300 میلیارد توکن برای شخصی‌سازی، بهینه‌سازی و ارتقای Hermes Agent خودش، تمام دستاوردهاش رو در قالب یک پروژه متن‌باز منتشر کرده!
+این پروژه شامل بیش از 150 مهارت، سیستم حافظه بلندمدت، مدیریت هوشمند حافظه، مسیریابی بین مدل‌ها و زیرعامل‌ها، اجرای موازی اب...
+
+  ![Media](../media/2026-12-04/45ec464da0a878e0.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [هنر رو ببینید اومدن دوربین یه تعداد گوشی رو روشن کردن پشت سر هم گذاشتن :)](https://t.me/Linuxor/6454) — `10:29 IRST` / `06:59 UTC`
+  > هنر رو ببینید اومدن دوربین یه تعداد گوشی رو روشن کردن پشت سر هم گذاشتن :)
 
  @Linuxor
 
-  ![Media](../media/2026-12-03/5bdb879873333347.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [تا حالا فکر کردی اگه یه هوش مصنوعی رو رها کنی تا خودش بازی کردن رو یاد بگیره، آزمایش کنه و استراتژی‌های جدید بسازه، آخرش...](https://t.me/Linuxor/6433) — `14:14 IRST` / `10:44 UTC`
-  > تا حالا فکر کردی اگه یه هوش مصنوعی رو رها کنی تا خودش بازی کردن رو یاد بگیره، آزمایش کنه و استراتژی‌های جدید بسازه، آخرش به چه سطحی می‌رسه؟
-
-پروژه Game Autoresearch دنبال تحقق همین ایده‌ست. AI بازی رو تحلیل می‌کنه، استراتژی طراحی می‌کنه، کد خودش رو تغییر می‌ده، بارها بازی و آز...
-
-  ![Media](../media/2026-12-03/be1c2921de953969.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!](https://t.me/Linuxor/6432) — `13:59 IRST` / `10:29 UTC`
-  > ⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی! 
-
- 🏛 اکانت آماده ChatGPT Plus · اشتراک ۳۰ روزه 
-
- ❌ اشتراکی نیست — ✅ کاملاً شخصی و امن (دسترسی فقط برای خودتان) 
-
- 💰 قیمت ویژه: فقط ۲٬۳۰۰٬۰۰۰ تومان 
-
- 🛡 گارانتی کامل تا روز آخر در برابر مسدودی 
-
- ⏱ تحویل سریع (حداکثر ۳۰ دقیقه) 
-
- 🔥 ظ...
-
-  ![Media](../media/2026-12-03/936e94e4e88b8c26.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، آب‌گرفتگی معابر اهواز در شامگاه ۱۲ آذر را نشان داد و گفت: «فکر نمی‌کنم ح...](https://t.me/IranintlTV/369821) — `13:58 IRST` / `10:28 UTC`
-  > یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، آب‌گرفتگی معابر اهواز در شامگاه ۱۲ آذر را نشان داد و گفت: «فکر نمی‌کنم حتی ۱۰ دقیقه باران باریده باشد اما مرکز شهر به رودخانه تبدیل شده است.»
-
-  ![Media](../media/2026-12-03/9e2c2ff0a7af6c1c.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دو سال پس از تعطیلی مرکز اسلامی هامبورگ و مصادره مسجد آبی، دولت آلمان اقدامات مربوط به تعمیر و نگهداری این بنا را آغاز ک...](https://t.me/IranintlTV/369820) — `13:50 IRST` / `10:20 UTC`
-  > دو سال پس از تعطیلی مرکز اسلامی هامبورگ و مصادره مسجد آبی، دولت آلمان اقدامات مربوط به تعمیر و نگهداری این بنا را آغاز کرده است.
-
-شبکه ان‌دی‌آر آلمان گزارش داد این بنای تاریخی با قدمتی حدود ۶۰ سال، با نشتی سقف، فرسودگی نما و نفوذ رطوبت روبه‌روست و قرار است نمای آن در سال ۲۰۲۷ ...
-
-  ![Media](../media/2026-12-03/5e20b02e48c6a85f.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 نیمار، ستاره برزیلی سانتوس، برخلاف گمانه‌زنی‌های اخیر درباره خداحافظی از فوتبال، در آستانه تمدید قرارداد با این باشگاه...](https://t.me/IranintlTV/369819) — `13:44 IRST` / `10:14 UTC`
-  > 🔻 نیمار، ستاره برزیلی سانتوس، برخلاف گمانه‌زنی‌های اخیر درباره خداحافظی از فوتبال، در آستانه تمدید قرارداد با این باشگاه تا پایان سال ۲۰۲۷ قرار گرفته است.
-
- 🔹 به گزارش روزنامه اسپانیایی آس، نیمار که به دلیل مصدومیت‌های متعدد و مشکلات جسمانی احتمال بازنشستگی را بررسی می‌کرد، اک...
-
-  ![Media](../media/2026-12-03/e3cfe4a65c797b7e.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [روزنامه اطلاعات در گزارشی درباره بحران مسکن و کاهش قدرت خرید شهروندان نوشت زمان انتظار برای خرید خانه‌ای ۵۰ متری در ایرا...](https://t.me/IranintlTV/369818) — `13:37 IRST` / `10:07 UTC`
-  > روزنامه اطلاعات در گزارشی درباره بحران مسکن و کاهش قدرت خرید شهروندان نوشت زمان انتظار برای خرید خانه‌ای ۵۰ متری در ایران به ۹۲ سال و نیم رسیده است.
-
-بر اساس این گزارش، میانگین قیمت هر مترمربع مسکن در تهران، کرج و مشهد ۲۰۰ میلیون تومان است و خرید خانه‌ای ۵۰ متری در این شهرها ب...
-
-  ![Media](../media/2026-12-03/97debcadfda1b973.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علی صدرزاده، تحلیلگر مسائل خاورمیانه، با اشاره به درگیری‌های ارتش لبنان با طرفداران حزب‌الله و مخالفت علنی بخشی از مردم ...](https://t.me/IranintlTV/369817) — `13:25 IRST` / `09:55 UTC`
-  > علی صدرزاده، تحلیلگر مسائل خاورمیانه، با اشاره به درگیری‌های ارتش لبنان با طرفداران حزب‌الله و مخالفت علنی بخشی از مردم با این گروه، از تشدید بحران در لبنان گفت.
-
-او تاکید کرد خلع سلاح حزب‌الله به برنامه‌ریزی دقیق و زمان نیاز دارد و شتاب‌زدگی در اجرای آن می‌تواند لبنان را به س...
-
-  ![Media](../media/2026-12-03/f919a7e8ccac7bac.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وزیر خارجه نروژ در پاسخ به پرسش یکی از نمایندگان پارلمان درباره خطر اعدام شماری از ورزشکاران ایرانی، از ادامه تلاش‌های د...](https://t.me/IranintlTV/369816) — `13:23 IRST` / `09:53 UTC`
-  > وزیر خارجه نروژ در پاسخ به پرسش یکی از نمایندگان پارلمان درباره خطر اعدام شماری از ورزشکاران ایرانی، از ادامه تلاش‌های دیپلماتیک و فشارهای بین‌المللی بر جمهوری اسلامی خبر داد.
-
-مهران عباسیان، خبرنگار ایران‌اینترنشنال، گزارش می‌دهد
+  ![Media](../media/2026-12-04/e8383084e4eff8b3.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [تصاویر هفته؛ نگاهی به مهم‌ترین اتفاقات و رویدادهای جهان](https://t.me/IranintlTV/369937) — `10:23 IRST` / `06:53 UTC`
+  > تصاویر هفته؛ نگاهی به مهم‌ترین اتفاقات و رویدادهای جهان 
  @iranintltv
 
-  ![Media](../media/2026-12-03/74a6e8e12a0d81d3.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سرخط خبرهای پنج‌شنبه ۱۲ آذر](https://t.me/IranintlTV/369815) — `13:06 IRST` / `09:36 UTC`
-  > سرخط خبرهای پنج‌شنبه ۱۲ آذر
+  ![Media](../media/2026-12-04/f8e8456319f28222.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [جاویدنامان انقلاب ملی ایرانیان](https://t.me/IranintlTV/369936) — `10:17 IRST` / `06:47 UTC`
+  > جاویدنامان انقلاب ملی ایرانیان
+«آراز سلیمیان» ۱۸ دی‌ماه در اعتراضات مردمی چالوس با شلیک گلوله جنگی نیروهای خامنه‌ای به گلویش کشته شد. نامش در حافظه‌ی این سرزمین می‌ماند و یادش چراغ راه آزادی‌خواهان است.
  @iranintltv
 
-  ![Media](../media/2026-12-03/84b16b5794a913f6.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از ایرانیان مقیم آمریکا، ۱۱ آذر در هیوستون تگزاس گرد آمده و با سر داد...](https://t.me/IranintlTV/369814) — `13:01 IRST` / `09:31 UTC`
-  > ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از ایرانیان مقیم آمریکا، ۱۱ آذر در هیوستون تگزاس گرد آمده و با سر دادن شعارهایی چون «قسم به خون یاران، ایستاده‌ایم تا پایان» و «زنده و جاوید باد سلسله پهلوی»، یاد جاویدنامان را گرامی داشتند و با اعدام‌ها در ایران مخالفت کردند.
+  ![Media](../media/2026-12-04/c916d0f7d5018a16.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [میدونیم Embedding یعنی تبدیل اطلاعاتی مثل متن و تصویر به بردارهای عددی که مفهوم و معنای اون‌ها رو نمایش می‌دن. با این بر...](https://t.me/Linuxor/6453) — `10:14 IRST` / `06:44 UTC`
+  > میدونیم Embedding یعنی تبدیل اطلاعاتی مثل متن و تصویر به بردارهای عددی که مفهوم و معنای اون‌ها رو نمایش می‌دن. با این بردارها می‌شه به‌جای جست‌وجوی کلمات یکسان، اطلاعاتی رو پیدا کرد که از نظر معنایی به چیزی که دنبالش هستیم نزدیک‌ترن.
 
-  ![Media](../media/2026-12-03/8d19af147be77389.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر موسیقی‌های سبک Keygen رو تبدیل کرده به یه رادیوی 24 ساعته و 7 روز هفته!](https://t.me/Linuxor/6431) — `12:44 IRST` / `09:14 UTC`
-  > یه نفر موسیقی‌های سبک Keygen رو تبدیل کرده به یه رادیوی 24 ساعته و 7 روز هفته!
-هر آهنگی که پخش می‌شه، همون لحظه و به‌صورت خودکار ساخته می‌شه. برای همین حتی وقتی گوشی روی حالت هواپیما (Airplane Mode) باشه هم موسیقی همچنان پخش می‌شه.
-نکته جالب‌تر اینه که همه افراد، دقیقاً در یک ...
-- **`@whitedns (وایت دی‌ان‌اس (DNS و ضدسانسور))`** [🎬 آموزش WhiteAesther در ویندوز | اتصال با اتر و سایفون](https://t.me/whitedns/2355) — `12:34 IRST` / `09:04 UTC`
-  > 🎬 آموزش WhiteAesther در ویندوز | اتصال با اتر و سایفون 
+مثلا می‌تونی تصاویر مرتبط باهاش رو پیدا کن...
 
-سایفون روی اینترنتت مستقیم وصل نمی‌شه؟ توی این ویدیو، دیانا قدم‌به‌قدم نشون می‌ده چطور اول با Aether وصل بشی و بعد Psiphon (سایفون) رو به‌عنوان خروجی انتخاب کنی.
+  ![Media](../media/2026-12-04/cb240d00c09113c2.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [‏ 🅰️ آ غاز ثبت‌نام یازدهمین دورهٔ سری سمینارهای زمستانه (11th WSS)](https://t.me/Linuxor/6452) — `09:59 IRST` / `06:29 UTC`
+  > ‏ 🅰️ آ غاز ثبت‌نام یازدهمین دورهٔ سری سمینارهای زمستانه (11th WSS)
 
-انتخاب کشور خروجی و تست اتصال روی Gemini و یوتیوب رو هم ت...
+انجمن علمی دانشکدهٔ مهندسی کامپیوتر دانشگاه صنعتی شریف برگزار می‌کند:
+
+ 📅 ۲۶ و ۲۷ آذرماه ۱۴۰۵ ، به دو صورت حضوری و مجازی 
+ 📄 همراه با گواهی شرکت در رویداد
+
+ 🏔️ سری سمینارهای زمستانه (WSS) هرساله فرصتی برای ارت...
+
+  ![Media](../media/2026-12-04/b7a0ffcd87efe54c.jpg)
+- **`@Rostamchannel (کانال رستم (دور زدن فیلترینگ))`** [📅 برنامه‌های رستم مدیا | جمعه ۱۳ آذر:](https://t.me/Rostamchannel/8569) — `08:44 IRST` / `05:14 UTC`
+  > 📅 برنامه‌های رستم مدیا | جمعه ۱۳ آذر:
+
+جهان شگفت انگیز مغز
+نمایشنامه صوتی «سوءتفاهم» از آلبر کامو
+غذایی که می‌خورید چگونه بر روده شما تأثیر می‌گذارد
+هزینه تشکر از هوش مصنوعی
+انسان ها چگونه به ایران رسیدند
+مستند سینمایی شاه عباس
+چرا نفوذ به جاسوسان کره شمالی تقریبا غیرممکن است؟...
+
+  ![Media](../media/2026-12-04/b7954b61ed5394f4.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [موزه حقوق مدنی در محله هارلم نیویورک با هشت سالن نمایشگاه گشایش یافت. این موزه با استفاده از آثار آرشیوی، هنر تعاملی و م...](https://t.me/IranintlTV/369935) — `08:44 IRST` / `05:14 UTC`
+  > موزه حقوق مدنی در محله هارلم نیویورک با هشت سالن نمایشگاه گشایش یافت. این موزه با استفاده از آثار آرشیوی، هنر تعاملی و موسیقی، نزدیک به ۴۰۰ سال تاریخ مبارزات مدنی و شکوفایی فرهنگی سیاه‌پوستان آمریکا را روایت می‌کند.
+
+گزارش الهام کریمی، ایران‌اینترنشنال
+ @iranintltv
+
+  ![Media](../media/2026-12-04/bb0ba7893570f302.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [رضا گوهرزاد، روزنامه‌نگار و تحلیلگر سیاسی، با اشاره به محدودیت منابع مالی عملیات نظامی آمریکا علیه ایران و مخالفت برخی س...](https://t.me/IranintlTV/369934) — `08:38 IRST` / `05:08 UTC`
+  > رضا گوهرزاد، روزنامه‌نگار و تحلیلگر سیاسی، با اشاره به محدودیت منابع مالی عملیات نظامی آمریکا علیه ایران و مخالفت برخی سناتورهای جمهوری‌خواه با ادامه جنگ گفت ملاحظات انتخاباتی می‌تواند بر همراهی کنگره با ترامپ تاثیر بگذارد.
+
+او همچنین گفت ترامپ همچنان امیدوار است با پذیرش شروط...
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سازمان اطلاعات و امنیت استرالیا هم‌زمان با نزدیک شدن سالگرد کشتار بوندای و جشن حانوکا، درباره افزایش خطر حملات تروریستی ...](https://t.me/IranintlTV/369933) — `08:33 IRST` / `05:03 UTC`
+  > سازمان اطلاعات و امنیت استرالیا هم‌زمان با نزدیک شدن سالگرد کشتار بوندای و جشن حانوکا، درباره افزایش خطر حملات تروریستی علیه جامعه یهودیان هشدار داد و جمهوری اسلامی را همچنان تهدیدی جدی برای امنیت این کشور دانست.
+
+جزییات بیشتر با علیرضا محبی، خبرنگار ایران‌اینترنشنال
+ @iranintltv
 
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [ارتش آمریکا: تدابیر حفاظتی برای پایگاه کویت کافی بود اما پهپاد ایرانی از رادار پنهان ماند](https://www.bbc.co.uk/persian/live/c8g46n6y011kt?at_medium=RSS&at_campaign=rss) — `14:37 IRST` / `11:07 UTC`
-  > بر اساس گزارشی که شبکه خبری سی‌بی‌اس - شریک کاری بی‌بی‌سی در آمریکا - به آن دست یافته، بازرسان ارتش آمریکا به این نتیجه رسیده‌اند که پیش از مرگبارترین حمله به نظامیان آمریکایی در جریان جنگ با ایران، «تمام تلاش‌ها برای جلوگیری از مجروح شدن افراد و تلفات جانی انجام شده بود» اما ...
+- **`بی‌بی‌سی فارسی`** [اجلاس سران اکو در تهران؛ امید ایران به شکستن محاصره اقتصادی](https://www.bbc.co.uk/persian/live/ck20vz51qe4lt?at_medium=RSS&at_campaign=rss) — `11:08 IRST` / `07:38 UTC`
+  > امامعلی رحمان، رئیس‌جمهور تاجیکستان، برای شرکت در اجلاس سران سازمان همکاری اقتصادی (اکو) عازم تهران شد. شهباز شریف، نخست‌وزیر پاکستان، نیز امروز به ایران می‌رود. مقام‌های ایران به نقش این اجلاس در شکستن محاصره اقتصادی چشم دوخته‌اند. همزمان، شماری از سناتورهای جمهوری‌خواه آمریک...
 
-  ![Media](../media/2026-12-03/17eca6ab1e0dfa1e.jpg)
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ ایران به کشورها درباره پیوستن به محاصره دریایی و تحریم‌های آمریکا هشدار داد](https://www.bbc.co.uk/persian/live/cklyex36ev2xt?at_medium=RSS&at_campaign=rss) — `14:37 IRST` / `11:07 UTC`
-  > وزارت خارجه ایران گفته است هر کشوری که در اجرای محاصره دریایی و تحریم‌ها با آمریکا علیه ایران همکاری کنند، مسئول پیامدهای آن خواهند بود. در همین حال آمریکا در صدد است دسترسی شعبه اماراتی یونایتد بانک لیمیتد از بزرگترین بانک‌های پاکستانی به خدمات بانکی ایالات متحده را «به دلیل ...
+  ![Media](../media/2026-12-04/d04a7232043a570f.jpg)
+- **`ایران اینترنشنال`** [شب تاریخی کلی تامپسون؛ ستاره میامی سومین پرتاب‌کننده برتر سه‌امتیازی ان‌بی‌ای شد](https://www.iranintl.com/202612047020) — `10:54 IRST` / `07:24 UTC`
+  > کلی تامپسون، ستاره باتجربه میامی هیت، با عبور از رکورد ری آلن، به سومین پرتاب‌کننده برتر سه‌امتیازی تاریخ ان‌بی‌ای تبدیل شد؛ دستاوردی که با پیروزی ۱۲۵ بر ۱۲۱ تیمش برابر واشینگتن ویزاردز و صعود به رده دوم کنفرانس شرق همراه بود.
 
-  ![Media](../media/2026-12-03/ec11f37906bfb741.jpg)
-- **`یورونیوز فارسی`** [چین؛ کیم جونگ‌اون سفر رسمی‌اش را با بازدید اقتصادی از تیانجین به پایان رساند](https://parsi.euronews.com/video/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin) — `14:35 IRST` / `11:05 UTC`
-  > رهبر کره شمالی، کیم جونگ اون، در ۲ و ۳ دسامبر ۲۰۲۶ از شهر بندری تیانجین چین دیدار کرد که آخرین بخش سفر دولتی او به این کشور بود. این سفر بر توسعه اقتصادی و برنامه‌ریزی شهری تأکید ویژه‌ای داشت.
-- **`یورونیوز فارسی`** [ال‌نینو بیش از پیش‌بینی‌های اولیه ادامه خواهد داشت و جهان را به «زودپز سیاره‌ای» تبدیل می‌کند](https://parsi.euronews.com/2026/12/03/el-nino-to-last-longer-than-initially-predicted-as-the-world-turns-into-a-planetary-pressu) — `14:32 IRST` / `11:02 UTC`
-  > دبیرکل سازمان ملل، آنتونیو گوترش، می‌گوید پیامدهای پدیده ال‌نینوی رکوردشکن امسال، «تا مدت‌ها پس از رسیدن به اوج خود» احساس خواهد شد در سراسر جهان.
-- **`یورونیوز فارسی`** [یورش پلیس کره جنوبی به خانه مردی که در گفت‌وگو با یک چت‌بات آنتروپیک را تهدید کرده بود](https://parsi.euronews.com/2026/12/03/police-raid-south-korean-mans-home-over-threats-against-anthropic-made-to-ai-chatbot) — `14:31 IRST` / `11:01 UTC`
-  > پلیس کره جنوبی پس از آن‌که یک مرد در گفت‌وگو با چت‌بات «کلود» تهدید کرد دفتر مرکزی شرکت «آنتروپیک» در کالیفرنیا را منفجر می‌کند، به منزل او یورش برد.
-- **`یورونیوز فارسی`** [مجله خبری| ۱۲ آذر ۱۴۰۵ (۳ دسامبر ۲۰۲۶) - نیم‌روزی](https://parsi.euronews.com/video/2026/12/03/mglh-khbri-athr-dsambr-nimrozi) — `14:30 IRST` / `11:00 UTC`
-  > آخرین تحولات اروپا و جهان را دنبال کنید ۱۲ آذر ۱۴۰۵ (۳ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.
-- **`ایران اینترنشنال`** [وعده جدید مدیران جمهوری اسلامی؛ بازگشت استادیوم آزادی به چرخه مسابقات تا پایان سال](https://www.iranintl.com/202612034635) — `14:17 IRST` / `10:47 UTC`
-  > شروین اسبقیان، معاون وزیر ورزش دولت جمهوری اسلامی، درباره تاخیر در بازگشایی ورزشگاه آزادی اعلام کرد که بر اساس وعده مسوولان فنی، این ورزشگاه تا پایان سال به چرخه مسابقات بازخواهد گشت و از سال آینده میزبان دیدارهای فوتبال خواهد بود.
+  ![Media](../media/2026-12-04/dd670ea096f7beaf.jpg)
+- **`یورونیوز فارسی`** [کریسمس در پرتغال گران‌تر شد؛ سبد ۱۶ کالای خوراکی ۱۱٪ گران‌تر از پارسال](https://parsi.euronews.com/2026/12/04/more-expensive-christmas-in-portugal-basket-of-16-products-now-costs-11-more-than-a-year-a) — `10:46 IRST` / `07:16 UTC`
+  > پرتغالی‌ها امسال کریسمس باید بیشتر حساب‌وکتاب کنند؛ سبد ۱۶ کالای ضروری حالا ۶۰٫۲۲ یورو است، ۵٫۸۷ یورو بیشتر از پارسال. به‌گفتهٔ DECO PROteste، ماهی باکالیائوی درشت از گران‌ترین اقلام است و هر کیلو ۲۲٫۴۲ یورو قیمت دارد.
+- **`بی‌بی‌سی فارسی`** [عایزه؛ دختر شش‌ساله‌ای که شبیه زنی ۸۰ ساله است و آرزو دارد پزشک شود](https://www.bbc.com/persian/articles/cw987dvq3ydvo?at_medium=RSS&at_campaign=rss) — `10:45 IRST` / `07:15 UTC`
+  > پذیرفتن این واقعیت برای پدر عایزه بسیار دشوار بود. او می‌گوید: «انگار مادربزرگی ۷۰ یا ۸۰ ساله را در بدن یک کودک خردسال می‌بینیم.» وقتی عایزه را نزد پزشک بردند، پزشکان به آنها گفتند: «برای این بیماری هیچ درمانی وجود ندارد.»
 
-  ![Media](../media/2026-12-03/b0d11502504fc0c0.jpg)
-- **`دویچه‌وله فارسی`** [نفتالی بنت تشکیل دولت اقلیت متکی بر حمایت فهرست عربی را رد کرد](https://www.dw.com/fa-ir/نفتالی-بنت-تشکیل-دولت-اقلیت-متکی-بر-حمایت-فهرست-عربی-را-رد-کرد/a-80127035?maca=per-rss-per-all-1491-xml-mrss) — `14:08 IRST` / `10:38 UTC`
-  > در حالی که تلاش‌ها برای تشکیل دولت اسرائيل ادامه دارد نفتالی بنت، متحد کلیدی گادی آیزنکوت ایجاد دولت اقلیت متکی بر حمایت یکی از دو حزب عربی را رد کرده است. این در حالیست که مهلت تشکیل دولت سه روز دیگر پایان می‌یابد.
-- **`یورونیوز فارسی`** [گرمای بی‌سابقه در هنگ‌کنگ؛ گرم‌ترین روز دسامبر ثبت شد](https://parsi.euronews.com/2026/12/03/hong-kong-swelters-through-hottest-december-day-on-record) — `14:01 IRST` / `10:31 UTC`
-  > این رویداد پایان‌بخش سالی پر از افراط برای شهر است، در حالی که پیش‌بینان سازمان ملل هشدار می‌دهند قوی‌ترین ال‌نینوی ثبت‌شده هنوز به اوج خود نرسیده است.
-- **`یورونیوز فارسی`** [هشدار پلیس جنایی آلمان؛ باندهای مافیایی در حال قبضه قدرت در کشور](https://parsi.euronews.com/2026/12/03/bka-sounds-the-alarm-clans-are-taking-over-power-in-germany) — `13:52 IRST` / `10:22 UTC`
-  > پلیس جنایی فدرال آلمان زنگ خطر را به‌صدا درآورده است: شبکه‌های جنایتکار ترک در تلاش برای نفوذ به ساختارهای دولتی هستند.
-- **`ایران اینترنشنال`** [سوریه اعلام کرد بدهی‌های دوران بشار اسد به ایران و روسیه را پرداخت نمی‌کند](https://www.iranintl.com/202612037798) — `13:40 IRST` / `10:10 UTC`
-  > محمد یسر برنیه، وزیر دارایی سوریه، اعلام کرد دولت این کشور بدهی‌های به‌جامانده از دوران حکومت بشار اسد به ایران و روسیه را به رسمیت نمی‌شناسد و آن‌ها را پرداخت نخواهد کرد. او این تعهدات مالی را «بدهی‌های نامشروع» خواند.
+  ![Media](../media/2026-12-04/18cfb01f80eefb6f.jpg)
+- **`ایران اینترنشنال`** [پنتاگون حدود ۳۰ میلیون دلار برای تقویت توان ضدپهپادی آمریکا در خاورمیانه اختصاص می‌دهد](https://www.iranintl.com/202612041456) — `10:16 IRST` / `06:46 UTC`
+  > وزارت جنگ آمریکا در چارچوب تلاش به‌منظور حفاظت از نیروهای این کشور در خاورمیانه در برابر حملات پهپادی، ۲۹ میلیون و ۷۰۰ هزار دلار برای خرید ۸۴۰ راکت هدایت‌شونده لیزری اختصاص می‌دهد. این میزان برای تامین مهمات ۳۵ سامانه ضدپهپاد «ومپایر» در نظر گرفته شده است.
 
-  ![Media](../media/2026-12-03/d53effb46d08e2bc.jpg)
-- **`ایران اینترنشنال`** [چرخش غیرمنتظره در تصمیم نیمار؛ بازنشستگی منتفی شد، تمدید قرارداد در راه است](https://www.iranintl.com/202612037404) — `13:39 IRST` / `10:09 UTC`
-  > نیمار، ستاره برزیلی سانتوس، برخلاف گمانه‌زنی‌های اخیر درباره خداحافظی از فوتبال، در آستانه تمدید قرارداد با این باشگاه تا پایان سال ۲۰۲۷ قرار گرفته است.
+  ![Media](../media/2026-12-04/91983d7a9b499c15.jpg)
+- **`یورونیوز فارسی`** [انویدیا زیر ذره‌بین سنا؛ از رابطه با زن مظنون به جاسوسی برای چین تا رصد پایگاه‌های آمریکا توسط سپاه](https://parsi.euronews.com/2026/12/04/nvidia-senate-iran-iranian-guards-satellite-imagery-us-bases) — `10:12 IRST` / `06:42 UTC`
+  > گزارش‌ها درباره استفاده احتمالی ایران از تصاویر ماهواره‌ای چین برای رصد پایگاه‌های آمریکا پای تراشه‌های انویدیا را به جلسه سنا باز کرد. سناتور جیم بنکس از جنسن هوانگ درباره نقش تراشه‌های این شرکت در هوش مصنوعی ماهواره‌ای چین پرسید اما ارتباط مستقیم آن با رصد نیروهای آمریکا توس...
+- **`ایران اینترنشنال`** [شمار کشته‌شدگان ناآرامی‌ها در منطقه پاپوآی اندونزی به دست‌کم ۶۲ نفر رسید](https://www.iranintl.com/2026120490010) — `10:00 IRST` / `06:30 UTC`
+  > سخنگوی پلیس ملی اندونزی از کشته شدن دست‌کم ۶۲ نفر در ناآرامی‌های چند روز گذشته در منطقه پاپوآ خبر داد. این خشونت‌ها پس از برگزاری تجمعات استقلال‌طلبان پاپوآ آغاز شد و هزاران نفر را ناگزیر به ترک خانه‌هایشان کرد.
 
-  ![Media](../media/2026-12-03/f6bbdb9a7756ce95.jpg)
-- **`یورونیوز فارسی`** [درهای بیشتر، نه ارزش بیشتر؛ چه چیزی گذرنامه را قدرتمند می‌کند؟](https://parsi.euronews.com/2026/12/03/more-doors-not-more-value-what-really-makes-a-passport-strong) — `13:38 IRST` / `10:08 UTC`
-  > بیشترِ ۱۵ گذرنامه برتر جهان امکان سفر بدون ویزا یا با ورود آسان به ۱۷۹ تا ۱۸۱ مقصد را می‌دهند. یورونیوز نگاهی به منطق پشت رتبه‌بندی گذرنامه‌ها دارد.
-- **`یورونیوز فارسی`** [ربات ژاپنی مکعب روبیک را در ۰.۰۸۱ ثانیه حل کرد و رکورد جهانی را شکست](https://parsi.euronews.com/video/2026/12/03/japanese-robot-solves-rubiks-cube-in-0081-seconds-setting-new-world-record) — `13:25 IRST` / `09:55 UTC`
-  > رباتی که توسط شرکت ژاپنی میتسوبیشی الکتریک ساخته شده، توانسته در تنها ۰.۰۸۱ ثانیه یک مکعب روبیک را حل کند و بدین ترتیب رکورد جهانی تازه‌ای به نام خود ثبت کرده است.
-- **`یورونیوز فارسی`** [شورش علیه بنت در حزب خودش؛ آیا احزاب عربی سرنوشت دولت آینده اسرائیل را تعیین می‌کنند؟](https://parsi.euronews.com/2026/12/03/israel-bennett-party-revolt-arab-parties-government) — `13:14 IRST` / `09:44 UTC`
-  > شش نماینده حزب «با هم» به رهبری نفتالی بنت، نخست‌وزیر پیشین اسرائیل در مخالفت با موضع او اعلام کردند که مذاکرات مستقل خود را با گادی آیزنکوت برای تشکیل دولت جدید ادامه می‌دهند.
-- **`یورونیوز فارسی`** [از کار افتادن سامانه‌های داخلی کمیسیون اروپا؛ هزاران کارمند از انجام وظایف خود بازماندند](https://parsi.euronews.com/2026/12/03/eu-commission-it-systems-down-thousands-of-staff-unable-to-work) — `13:08 IRST` / `09:38 UTC`
-  > سامانه‌های فناوری اطلاعات داخلی کمیسیون اروپا از بامداد پنج‌شنبه ۳ دسامبر (۱۲ آ) عمدتا از کار افتاده‌اند و هزاران کارمند این نهاد قادر به انجام وظایف خود نیستند.
-- **`ایران اینترنشنال`** [نپال مرگ نزدیک به ۴ هزار نفر از مفقودشدگان سیل و رانش زمین را تایید کرد](https://www.iranintl.com/202612036899) — `13:00 IRST` / `09:30 UTC`
-  > دولت نپال بیش از سه ماه پس از وقوع سیل و رانش زمین در این کشور، سه هزار و ۹۱۵ نفر از مفقودشدگان، از جمله ۶۲۳ شهروند خارجی از ۱۹ کشور را رسما جان‌باخته اعلام کرد. با این تصمیم، شمار قربانیان این فاجعه طبیعی به بیش از پنج هزار و ۳۰۰ نفر رسید.
+  ![Media](../media/2026-12-04/162410fccf93f773.jpg)
+- **`بی‌بی‌سی فارسی`** [آمریکا در شمالگان چه می‌خواهد؟ فشار بر متحدان و تمرکز بیشتر بر گرینلند](https://www.bbc.com/persian/articles/c6wy4v2xze75o?at_medium=RSS&at_campaign=rss) — `09:54 IRST` / `06:24 UTC`
+  > بر اساس پیش‌نویس این طرح که بی‌بی‌سی به آن دست یافته، آمریکا کانادا، بریتانیا و دیگر کشورها را برای افزایش هزینه‌هایشان در منطقه تحت فشار قرار خواهد داد.
 
-  ![Media](../media/2026-12-03/320d920c05971249.jpg)
-- **`بی‌بی‌سی فارسی`** [دموکرات‌ها تا کجا برای پایان دادن به جنگ ایران پیش خواهند رفت؟](https://www.bbc.com/persian/articles/cj62prl15eg7o?at_medium=RSS&at_campaign=rss) — `12:55 IRST` / `09:25 UTC`
-  > برای نخستین بار نشانه‌هایی از توافق دموکرات‌ها و جمهوری‌خواهان سنا بر سر محدود کردن تامین مالی جنگ ایران دیده می‌شود. سه سناتور دموکرات پیشنهاد کرده‌اند در ازای موافقت با بودجه اضطراری برای جبران کاهش ذخایر مهمات ارتش آمریکا، تامین مالی عملیات تهاجمی علیه ایران متوقف شود؛ پیشن...
+  ![Media](../media/2026-12-04/f9ead405cb0e2ced.jpg)
+- **`دویچه‌وله فارسی`** [سنتکام: از طریق محاصره دریایی ایران ۱۶۳ کشتی مجبور به بازگشت شده‌اند](https://www.dw.com/fa-ir/سنتکام-از-طریق-محاصره-دریایی-ایران-۱۶۳-کشتی-مجبور-به-بازگشت-شده‌اند/live-80137029?maca=per-rss-per-all-1491-xml-mrss) — `09:53 IRST` / `06:23 UTC`
+  > فرماندهی مرکزی ارتش آمریکا (سنتکام) اعلام کرد، نیروهای این کشور تا روز پنجشنبه سوم دسامبر (۱۲ آذر) در چارچوب محاصره دریایی ایران ۱۶۳ کشتی تجاری را که قصد ورود یا خروج از بنادر و مناطق ساحلی ایران داشتند، بازگردانده‌اند.
+- **`رادیو فردا`** [سه روز حملات سنگین روسیه به کی‌یف؛ تنش میان مسکو و اروپا بالا گرفت](https://www.radiofarda.com/a/russia-ukraine-strikes-europe-diplomatic-tensions/33913104.html) — `09:33 IRST` / `06:03 UTC`
+  > وزارت خارجه روسیه سفیران فرانسه و بریتانیا در مسکو را در پی انتشار متنی منتسب به گفت‌وگوی تلفنی رهبران این دو کشور احضار کرد؛ متنی که لندن و پاریس هر دو آن را جعلی خوانده‌اند.
 
-  ![Media](../media/2026-12-03/7321bc0994a03ced.jpg)
-- **`دویچه‌وله فارسی`** [ترامپ با اعطای کمک نظامی آمریکا به سوریه موافقت کرد](https://www.dw.com/fa-ir/ترامپ-با-اعطای-کمک-نظامی-آمریکا-به-سوریه-موافقت-کرد/a-80126104?maca=per-rss-per-all-1491-xml-mrss) — `12:45 IRST` / `09:15 UTC`
-  > بنا بر سندی که در روزنامه فدرال ایالات متحده منتشر شد، ترامپ سوریه را واجد شرایط دریافت کمک‌های نظامی اعلام کرده است. این گامی دیگر در جهت عادی‌سازی روابط میان واشنگتن و دمشق محسوب می‌شود.
-- **`ایران اینترنشنال`** [«می‌خواستند کار ما را تمام کنند»؛ حمله مورینیو به مدیران فوتبال اسپانیا بعد از برد چهارگله](https://www.iranintl.com/202612034660) — `12:33 IRST` / `09:03 UTC`
-  > ژوزه مورینیو، سرمربی رئال مادرید، پس از پیروزی چهار بر صفر مقابل رئال سوسیداد، با انتقاد شدید از مسوولان فوتبال اسپانیا، مدعی شد محرومیت جود بلینگام با هدف ضربه زدن به تیمش صورت گرفته است.
+  ![Media](../media/2026-12-04/d768f772687abbbf.jpg)
+- **`یورونیوز فارسی`** [«تلاش‌های حفاظتی نتیجه داد»: بازگشت نهنگ سی و اوریکس عربی از مرز انقراض](https://parsi.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back) — `09:32 IRST` / `06:02 UTC`
+  > آخرین به‌روزرسانی فهرست سرخ IUCN خبرهای خوبی برای دو گونه به همراه دارد، اما برای گونه‌های در آستانه انقراض هشداری جدی است.
+- **`یورونیوز فارسی`** [شهرهای ارزان اروپا برای رستوران‌های ستاره‌دار میشلن معرفی شدند](https://parsi.euronews.com/2026/12/04/these-european-cities-offer-the-best-value-michelin-starred-dining) — `09:31 IRST` / `06:01 UTC`
+  > برای تجربه آشپزی با ستاره میشلن لازم نیست صدها یورو خرج کنید؛ رستوران‌هایی در چک، فرانسه و بریتانیا منوی ناهار ثابت زیر ۴۰ یورو ارائه می‌دهند.
+- **`یورونیوز فارسی`** [افزایش قیمت انرژی در اروپا؛ خانواده‌ها چگونه از خوراک، درمان و گرمایش می‌زنند؟](https://parsi.euronews.com/2026/12/04/rising-energy-prices-in-europe-how-households-are-cutting-back-on-food-healthcare-and-heat) — `09:31 IRST` / `06:01 UTC`
+  > سه نفر از هر پنج نفر در اتحادیه اروپا می‌گویند افزایش قیمت انرژی توان مالی‌شان را به‌طور چشمگیری کاهش داده است. رایج‌ترین صرفه‌جویی کاهش هزینه خوراک و درمان بود و پس از آن کم کردن گرما و کاهش سفرهای ضروری با خودرو قرار داشت.
+- **`یورونیوز فارسی`** [مجله خبری| ۱۳ آذر ۱۴۰۵ (۴ دسامبر ۲۰۲۶) - بامدادی](https://parsi.euronews.com/video/2026/12/04/mglh-khbri-athr-dsambr-bamdadi) — `09:30 IRST` / `06:00 UTC`
+  > آخرین تحولات اروپا و جهان را دنبال کنید ۱۳ آذر ۱۴۰۵ (۴ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.
+- **`یورونیوز فارسی`** [بررسی گسترده نشان داد لیزرهای واژینال عملا علائم یائسگی را بهبود نمی‌دهند](https://parsi.euronews.com/2026/12/04/vaginal-lasers-do-not-significantly-relieve-menopause-symptoms-a-major-review-finds) — `09:27 IRST` / `05:57 UTC`
+  > پژوهشگران گفتند لیزرهای واژینال در مقایسه با دارونما سودی نداشتند یا تنها فایده‌ای بسیار اندک و بدون اثر قابل توجه برای بیماران فراهم کردند.
+- **`یورونیوز فارسی`** [ترامپ گزارش واشنگتن‌پست درباره احتمال جایگزینی وزیر جنگ آمریکا را رد کرد](https://parsi.euronews.com/2026/12/04/trump-dismissed-washington-post-report-regarding-us-secretary-of-defense-replacement) — `09:21 IRST` / `05:51 UTC`
+  > دونالد ترامپ، رئیس‌جمهوری آمریکا، گزارش روزنامه واشنگتن‌پست مبنی بر اینکه او به دنبال جایگزینی پیت هگست، وزیر جنگ است را رد کرد و آن را «کذب و کاملا بی‌اساس» خواند.
+- **`بی‌بی‌سی فارسی`** [شمار میلیاردهای جهان به رکوردی بی‌سابقه رسیده است](https://www.bbc.com/persian/articles/c6jrezqpj5ddo?at_medium=RSS&at_campaign=rss) — `09:08 IRST` / `05:38 UTC`
+  > بر اساس یک گزارش جدید، شمار میلیاردرهای جهان به رکوردی بی‌سابقه رسیده است؛ موضوعی که افزایش ارزش شرکت‌های فعال در حوزه هوش مصنوعی و فروش گسترده سهام در بازار بورس، نقش مهمی در آن داشته‌اند.
+
+  ![Media](../media/2026-12-04/4fb73bb1405f327e.jpg)
+- **`ایران اینترنشنال`** [ادموندو گونزالس پس از دو سال به ونزوئلا بازگشت](https://www.iranintl.com/202612044297) — `07:43 IRST` / `04:13 UTC`
+  > ادموندو گونزالس، نامزد مخالفان در انتخابات مناقشه‌برانگیز ۲۰۲۴ ونزوئلا، پنج‌شنبه شب، ۱۲ آذر، پس از دو سال اقامت در اسپانیا به کاراکاس بازگشت. ماریا کورینا ماچادو، از رهبران مخالفان و برنده جایزه صلح نوبل، در فرودگاه به استقبال او رفت.
+- **`ایران اینترنشنال`** [آمریکا و شرکت‌های فناوری برای اجرای تعهدات ایمنی هوش مصنوعی زمان‌بندی تعیین کردند](https://www.iranintl.com/202612041216) — `07:09 IRST` / `03:39 UTC`
+  > کاخ سفید از توافق با شرکت‌های فناوری برای زمان‌بندی اجرای تعهدات ایمنی هوش مصنوعی خبر داد. این اقدام در میانه نگرانی‌ها درباره امنیت رمزنگاری صورت گرفت، هرچند شرکت‌ها و دولت آمریکا تهدید را فوری و فراگیر نمی‌دانند.
+- **`ایران اینترنشنال`** [فوزیه مجد، آهنگساز و از پیشگامان پژوهش موسیقی نواحی ایران، درگذشت](https://www.iranintl.com/202612040869) — `06:10 IRST` / `02:40 UTC`
+  > فوزیه مجد، آهنگساز، موسیقی‌شناس و از پیشگامان پژوهش موسیقی نواحی ایران، سه‌شنبه ۱۱ آذرماه ۱۴۰۵ در ۸۸ سالگی بر اثر ایست قلبی در اسپانیا درگذشت. بخش مهمی از فعالیت‌های هنری و پژوهشی او به ثبت و حفظ گونه‌هایی از موسیقی بومی ایران اختصاص داشت که در معرض فراموشی بودند.
 
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`Reuters Wire`** [Germany summons Russian ambassador after Kyiv drone incident - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5) — `13:31 IRST` / `10:01 UTC`
-  > Germany summons Russian ambassador after Kyiv drone incident    Reuters
-- **`Reuters Wire`** [Russia expands its answer to Elon Musk's Starlink with new satellite launch - Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5) — `12:52 IRST` / `09:22 UTC`
-  > Russia expands its answer to Elon Musk's Starlink with new satellite launch    Reuters
-- **`Reuters Wire`** [Nepal declares dead thousands missing since August floods - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVZHWWwzZWxzS1h1Rm02WlpwWGJ0Q3NyQ1FfQmo0STRBZEVKZzkxVTZWYlJxWC1QazFtSU9pQ2xFb0gtS2dBaENuV1dEZG5MWnoxSEJjdjVQMWFfY2FEWHlQYmZGZmtRTUxXTWt3d3JfTUR4RmhjZm1US2VjNW53bGdGR0dPcHZ2MVRsdV9LR0lpVDhtbm4yMzhiVWpNamVoQ3o4RWFRNGZ5N3ZFOTlBdExtVW4?oc=5) — `11:16 IRST` / `07:46 UTC`
-  > Nepal declares dead thousands missing since August floods    Reuters
-- **`Reuters Wire`** [Crypto prices tumble as US tech companies warn on quantum security - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5) — `11:06 IRST` / `07:36 UTC`
-  > Crypto prices tumble as US tech companies warn on quantum security    Reuters
-- **`AP News Wire`** [Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday - AP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5) — `10:09 IRST` / `06:39 UTC`
-  > Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday    AP News
-- **`Reuters Wire`** [Denmark signs up to French nuclear deterrence as US ties fray - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXNCQkhuZU5BQ25IM0dUTHZ6OVdtWW11LWI0YmtiWlpONjNtREFvV0VjM0ZhUTc4VXZ5dXBWRFpVZXd2YzBTbEdHTXJFSGl2Y19qbG5FaTZnQkhOMHB3OHNhR1BTNjUwXzBIQWtwYXhKRHNnTlhkQ00wa0dJcHpVVXp2SVNuN2tkTU1mQXVDRFFjWGdSeDR1a2R5OUVxOEh5Z1VNQUIwZGg0djRmRFNj?oc=5) — `09:50 IRST` / `06:20 UTC`
-  > Denmark signs up to French nuclear deterrence as US ties fray    Reuters
-- **`Reuters Wire`** [Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5) — `09:38 IRST` / `06:08 UTC`
-  > Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says    Reuters
-- **`Reuters Wire`** [Morning Bid: Nvidia slides as Jensen twists and Teter totters - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjU2Z2VIckZRdWFoYWdLZTZObzlxRkY3THhWOUp6c0w3RXg3dUtEeV95Ti1mbnplLVE5ZlFwZDljeGlweXhYSVpKVXByb1B4bHhwREFSLUVfTVY1Wk9uTEJMNHJ6c2lFMFdvQnVMbk1DZ2xvTUo4V1dDeDRBZGwxVnUyZw?oc=5) — `09:03 IRST` / `05:33 UTC`
-  > Morning Bid: Nvidia slides as Jensen twists and Teter totters    Reuters
-- **`Reuters Wire`** ['Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5) — `08:58 IRST` / `05:28 UTC`
-  > 'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances    Reuters
-- **`Reuters Wire`** [Indonesia discovers rare earth reserves worth over $200 billion, president says - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxORnJmWVBFS20wLXFIdi1SNWE1Yjl6MjhNY2QxdlIwREJlSmdIME5hX1lMb3lra1EtTVdKRFJ5OHExMF9KVVVHTjNuYzcwbGRIcnowVkxCeGZXTk5CVE92WTc4eVI2djZ5c1BwVld5YUNydTRXS1JuN1p3N3ZQOEUyM2ZUdnVEUXQxc19mXzloaW1Wai12Z0VMWDM5S1pDNERGTWxIRjNiZkQ1VDFSTjVCMF9wNE1PclVhYlBCSW9LdWdxUld4?oc=5) — `08:04 IRST` / `04:34 UTC`
-  > Indonesia discovers rare earth reserves worth over $200 billion, president says    Reuters
-- **`Reuters Wire`** [Anthropic, others support US post-quantum encryption guidance - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5) — `07:37 IRST` / `04:07 UTC`
-  > Anthropic, others support US post-quantum encryption guidance    Reuters
-- **`AP News Wire`** [Lead azide detonation in Iowa shows no toxic plume, says independent research team - AP News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2Y3XzZYQzc1WjBvdzZqd0ktNC1NNTBTVlIyZ3VEdU5Vc21rRGZaeFNFbS1kd2dXcGt5S0otWS1BMTdPRVlCbllEbGJmNmxCejVtSU1oaTNMLXVRUktSbzZQTlpueERMYkh5RER0dVVJdDVOTjR0NUdTeDlNbEdnbllzcnExci13SHAwV3dmR0VBck5oVUVVUQ?oc=5) — `03:47 IRST` / `00:17 UTC`
-  > Lead azide detonation in Iowa shows no toxic plume, says independent research team    AP News
+- **`Reuters Wire`** [OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5) — `10:38 IRST` / `07:08 UTC`
+  > OpenAI trails internal fourth-quarter revenue targets, WSJ reports    Reuters
+- **`Reuters Wire`** [Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5) — `10:08 IRST` / `06:38 UTC`
+  > Stocks drop as AI jitters return, bitcoin extends fall on encryption fear    Reuters
+- **`Reuters Wire`** [At least 62 killed in Indonesia's Papua riots since Tuesday, police say - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5) — `09:32 IRST` / `06:02 UTC`
+  > At least 62 killed in Indonesia's Papua riots since Tuesday, police say    Reuters
+- **`Reuters Wire`** [China to showcase stealth jets, robot soldiers at its biggest air show - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPejBzNlNjN2JlODlIeU1hMXJwTF92UG5BWEZTdkN4cnFVbWxXZE1HX3VUejY4cHJ4dmI3NEFOZ04tYW1rWnFxb2ZnV3AxZEVMTFRtdnZVblhRUmg4RFFpaUJid2lRb1l2OXBpSGJvZWJKcFZnMWlxOTZoOGk0ZWE4YXczQndncnlKV2lfRm44UUJrekdLVVlWMVNOb0Z4Mm1kYmtTbVY1U1Nac0RYbWljV0FfRzdMOHBDLVV1SzdDcUFEM0h6?oc=5) — `09:24 IRST` / `05:54 UTC`
+  > China to showcase stealth jets, robot soldiers at its biggest air show    Reuters
+- **`Reuters Wire`** [Hong Kong court finds three guilty of model's gruesome murder - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NfSENienlzQ282RVBCekY3bktMSEJYSEstai1sZ09ENnJYS09zSHBzYXR0enRuLTIwQXZGclBHSWIyTnJtN0VEQjdEOUJYY1JSVzhGaHh6NVdwR3NrTWhVUU9FTEVpMHJUMS1rZGZZeWhQS0stWG93MHVSOFNSN2VXLWJrQkRCckw3bEpaci12UTlkZzNqYThRaG56WjI1TkhnenZqbUw?oc=5) — `09:11 IRST` / `05:41 UTC`
+  > Hong Kong court finds three guilty of model's gruesome murder    Reuters
+- **`Reuters Wire`** [India central bank surprises with outsized 50-basis-point hike as inflation risks grow - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5) — `08:40 IRST` / `05:10 UTC`
+  > India central bank surprises with outsized 50-basis-point hike as inflation risks grow    Reuters
+- **`AP News Wire`** [Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - AP News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5) — `08:31 IRST` / `05:01 UTC`
+  > Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines    AP News
+- **`Reuters Wire`** [Oil extends decline as rising US supply offsets Middle East disruptions - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5) — `08:13 IRST` / `04:43 UTC`
+  > Oil extends decline as rising US supply offsets Middle East disruptions    Reuters
+- **`Reuters Wire`** [Woolworths says cyber incident exposed database of 14 million member records - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5) — `07:40 IRST` / `04:10 UTC`
+  > Woolworths says cyber incident exposed database of 14 million member records    Reuters
+- **`Reuters Wire`** [North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5) — `07:00 IRST` / `03:30 UTC`
+  > North Korea's first nuclear-powered submarine in final construction stage, Seoul says    Reuters
+- **`Reuters Wire`** [US administration officials met with signers of AI accord on Thursday - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5) — `06:35 IRST` / `03:05 UTC`
+  > US administration officials met with signers of AI accord on Thursday    Reuters
+- **`AP News Wire`** [Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing - AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5) — `05:12 IRST` / `01:42 UTC`
+  > Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing    AP News
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
-- **`Hacker News`** [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/) — `13:53 IRST` / `10:23 UTC`
-  > Article URL: https://data.yappman.com/shelf-price-index/ 
- Comments URL: https://news.ycombinator.com/item?id=50743564 
- Points: 10 
+- **`Hacker News`** [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/) — `10:04 IRST` / `06:34 UTC`
+  > Article URL: https://bexx.io/post/future-of-software-is-open-source/ 
+ Comments URL: https://news.ycombinator.com/item?id=50757204 
+ Points: 4 
+ # Comments: 3
+- **`Hacker News`** [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) — `08:46 IRST` / `05:16 UTC`
+  > Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ 
+ Comments URL: https://news.ycombinator.com/item?id=50756729 
+ Points: 100 
+ # Comments: 44
+- **`Hacker News`** [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10) — `07:47 IRST` / `04:17 UTC`
+  > Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 
+ Comments URL: https://news.ycombinator.com/item?id=50756380 
+ Points: 66 
  # Comments: 2
-- **`Hacker News`** [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — `11:48 IRST` / `08:18 UTC`
-  > Article URL: https://ai-killchain.airwars.org 
- Comments URL: https://news.ycombinator.com/item?id=50742477 
- Points: 148 
- # Comments: 78
-- **`Hacker News`** [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) — `11:37 IRST` / `08:07 UTC`
-  > Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main 
- Comments URL: https://news.ycombinator.com/item?id=50742379 
- Points: 48 
+- **`Hacker News`** [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) — `07:44 IRST` / `04:14 UTC`
+  > Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble 
+ Comments URL: https://news.ycombinator.com/item?id=50756365 
+ Points: 133 
+ # Comments: 106
+- **`Hacker News`** [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — `05:42 IRST` / `02:12 UTC`
+  > https://artificialanalysis.ai/models/qwen4-35b-a3b 
+
+ Comments URL: https://news.ycombinator.com/item?id=50755448 
+ Points: 542 
+ # Comments: 122
+- **`Hacker News`** [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler) — `05:19 IRST` / `01:49 UTC`
+  > Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler 
+ Comments URL: https://news.ycombinator.com/item?id=50755297 
+ Points: 46 
+ # Comments: 19
+- **`Hacker News`** [Certificate Transparency Search: All CT Logs, Free JSON API](https://ctlogs.dev/) — `04:35 IRST` / `01:05 UTC`
+  > Article URL: https://ctlogs.dev/ 
+ Comments URL: https://news.ycombinator.com/item?id=50754944 
+ Points: 32 
+ # Comments: 2
+- **`Hacker News`** [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) — `04:25 IRST` / `00:55 UTC`
+  > Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and a...
+- **`Hacker News`** [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/) — `04:03 IRST` / `00:33 UTC`
+  > Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ 
+ Comments URL: https://news.ycombinator.com/item?id=50754649 
+ Points: 30 
  # Comments: 11
-- **`Hacker News`** [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/) — `10:30 IRST` / `07:00 UTC`
-  > Article URL: https://jiga.io/about-us/ 
- Comments URL: https://news.ycombinator.com/item?id=50741799 
- Points: 0 
- # Comments: 0
-- **`Hacker News`** [Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy) — `08:23 IRST` / `04:53 UTC`
-  > I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: on...
-- **`Hacker News`** [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — `07:28 IRST` / `03:58 UTC`
-  > Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ 
- Comments URL: https://news.ycombinator.com/item?id=50740554 
- Points: 358 
- # Comments: 325
-- **`Hacker News`** [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) — `07:25 IRST` / `03:55 UTC`
-  > Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ 
- Comments URL: https://news.ycombinator.com/item?id=50740535 
- Points: 174 
- # Comments: 38
-- **`Hacker News`** [Why the NSA Wants You to Hurry](https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/) — `04:37 IRST` / `01:07 UTC`
-  > Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ 
- Comments URL: https://news.ycombinator.com/item?id=50739205 
- Points: 87 
- # Comments: 45
-- **`Hacker News`** [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923) — `01:22 IRST` / `21:52 UTC`
-  > Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 
- Comments URL: https://news.ycombinator.com/item?id=50736864 
- Points: 228 
- # Comments: 299
-- **`Hacker News`** [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — `00:56 IRST` / `21:26 UTC`
-  > Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html 
- Comments URL: https://news.ycombinator.com/item?id=50736464 
- Points: 830 
- # Comments: 181
+- **`Hacker News`** [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude) — `03:53 IRST` / `00:23 UTC`
+  > Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude 
+ Comments URL: https://news.ycombinator.com/item?id=50754549 
+ Points: 146 
+ # Comments: 136
 
 ---
 📂 [آرشیو ۳۰ دقیقه‌ای اخبار](../index.md) | 🌐 [مشاهده نسخه تحت وب سبک](../public/index.html)
