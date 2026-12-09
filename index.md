@@ -2,7 +2,7 @@
 
 سامانه مانیتورینگ چندرسانه‌ای خودکار از منابع مستقل فارسی، کانال‌های تلگرام، توییتر و خبرگزاری‌های مادر بین‌المللی با **هزینه صفر (Zero LLM Tokens)** و سازگار با محدودیت‌های شدید اینترنت ملی در ایران.
 
-⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-09 05:53 IRST`
+⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-09 19:43 IRST`
 
 ### 🚀 راه‌های دسترسی سریع در شرایط فیلترینگ و اینترنت ملی:
 1. **فایل متنی سبک (Raw Markdown):** دریافت مستقیم [`news/latest.md`](news/latest.md) از طریق CDN گیت‌هاب با حجم اندک.
@@ -13,74 +13,69 @@
 
 ## 📌 مهم‌ترین سرخط‌های جاری
 
-- **`بی‌بی‌سی فارسی`** [رئیس سازمان انرژی اتمی ایران: موضوع هسته‌ای در دستور کار مذاکره‌ نیست](https://www.bbc.co.uk/persian/live/c63rg247w87pt?at_medium=RSS&at_campaign=rss) — `05:53 IRST` / `02:23 UTC`
-  > محمد اسلامی، رئیس سازمان انرژی اتمی ایران، گفته است برنامه هسته‌ای کشورش «قابل مصالحه نیست و اساسا برای مذاکره درباره این موضوع به کسی مجوز داده نشده است.» در لبنان، با ارجاع پرونده مواد منفجره حزب‌الله به دستگاه قضایی این کشور از سوی نخست وزیر، اعتراضات ادامه یافته و رویارویی...
-
-  ![Media](media/2026-12-09/a4e0cf6ab4cb179f.jpg)
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ رئیس‌جمهور لبنان حکم ارجاع پرونده مواد منفجره حزب‌الله به شورای قضایی را امضا کرد](https://www.bbc.co.uk/persian/live/c60qj9xdnlzwt?at_medium=RSS&at_campaign=rss) — `05:53 IRST` / `02:23 UTC`
+- **`بی‌بی‌سی فارسی`** [تعطیلی سراسری در ایران برای صرفه‌جویی در مصرف انرژی](https://www.bbc.co.uk/persian/live/c63rg247w87pt?at_medium=RSS&at_campaign=rss) — `19:43 IRST` / `16:13 UTC`
+  > ده‌ها میلیون نفر در ایران امروز در پی اعلام ناگهانی تعطیلی سراسری ادارات دولتی و مدارس با هدف صرفه‌جویی در مصرف انرژی، در خانه مانده‌اند. ایران با کمبود شدید گاز طبیعی روبه‌روست که بخشی از آن ناشی از جنگ با آمریکا و اسرائیل است. این کشور به‌رغم برخورداری از ذخایر عظیم گاز طبیع...
+- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ رئیس‌جمهور لبنان حکم ارجاع پرونده مواد منفجره حزب‌الله به شورای قضایی را امضا کرد](https://www.bbc.co.uk/persian/live/c60qj9xdnlzwt?at_medium=RSS&at_campaign=rss) — `19:43 IRST` / `16:13 UTC`
   > جوزف عون، رئیس‌جمهور لبنان، تاکید کرده است که در تصمیم دولت برای ارجاع پرونده مواد منفجره حزب‌الله به دستگاه قضایی عقب‌نشینی نخواهد شد. اعتراضات طرفداران حزب‌‌الله به تصمیم دولت لبنان به درگیری‌‌هایی با نیروهای امنیتی انجامیده که به گفته دولت باعث مجروح شدن ده‌ها نفر از این نی...
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مهرداد غیاثی، معترض ۲۰ ساله اهل یاسوج، در پیامی صوتی از زندان، از شکنجه به دست نیروهای اطلاعات سپاه برای اخذ اعتراف اجبا...](https://t.me/IranintlTV/370764) — `19:35 IRST` / `16:05 UTC`
+  > مهرداد غیاثی، معترض ۲۰ ساله اهل یاسوج، در پیامی صوتی از زندان، از شکنجه به دست نیروهای اطلاعات سپاه برای اخذ اعتراف اجباری علیه خود خبر داد.
+او که به «تبلیغ علیه نظام»، «ارتباط با شبکه‌های معاند» و «همکاری با اسرائیل» متهم شده است، این اتهام‌ها را رد کرد.
+غیاثی ۲۹ آبان از سوی ...
 
-  ![Media](media/2026-12-09/a659224a2db6dcb5.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دفاع مدنی عربستان سعودی اعلام کرد در پی حمله حوثی‌ها به برج المملکه در ریاض، ۱۳ نفر از جمله هفت شهروند سعودی و شش تبعه خ...](https://t.me/IranintlTV/370675) — `05:37 IRST` / `02:07 UTC`
-  > دفاع مدنی عربستان سعودی اعلام کرد در پی حمله حوثی‌ها به برج المملکه در ریاض، ۱۳ نفر از جمله هفت شهروند سعودی و شش تبعه خارجی مجروح شدند.المملکه یکی از برج‌های مشهور در پایتخت عربستان سعودی است و ۳۰۲ متر ارتفاع دارد.
+  ![Media](media/2026-12-09/c6fa9740469bb57c.jpg)
+- **`یورونیوز فارسی`** [چهار ماه پس از مگا‌آتش‌سوزی، جنگل ژیروند در حال بازسازی و «از پسِ حادثه» است](https://parsi.euronews.com/2026/12/09/four-months-after-the-mega-fire-the-gironde-forest-is-under-reconstruction-and-already-in) — `19:29 IRST` / `15:59 UTC`
+  > جنگلبانان در حال مسابقه با زمان‌اند تا جنگل لاند را که در آتش‌سوزی عظیم تابستان نابود شده پاکسازی کنند و از گسترش انگل‌ها و قارچ‌هایی که سلامت آن را تهدید می‌کنند جلوگیری کنند.
+- **`ایران اینترنشنال`** [گل‌گهر ۰-۰ المحرق بحرین؛ بدون برد، بدون گل زده، پایان رحمتی در آسیا](https://www.iranintl.com/202612099946) — `19:20 IRST` / `15:50 UTC`
+  > تیم فوتبال گل‌گهر سیرجان در هفته ششم سطح دو لیگ قهرمانان آسیا، به تساوی بدون گل با المحرق بحرین رسید. تیم مهدی رحمتی در این مسابقات نه گلی زد و نه پیروزی بدست آورد و در نهایت با سه مساوی، سه باخت، سه امتیاز و تفاضل گل منفی چهار،‌ از دور رقابت‌ها حذف شد.
 
-طبق تصاویر منتشر شده از ریاض پس از این حمله، چراغ‌های طبقات ...
+  ![Media](media/2026-12-09/a81233646e8b2874.jpg)
+- **`Hacker News`** [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/) — `19:11 IRST` / `15:41 UTC`
+  > Article URL: https://betterstack.com/blog/hetzner-locks-our-servers/ 
+ Comments URL: https://news.ycombinator.com/item?id=50823972 
+ Points: 15 
+ # Comments: 5
+- **`Hacker News`** [YC alum needs help after being pushed out of her startup](https://twitter.com/inferredbylisa/status/2130210665017303193) — `19:09 IRST` / `15:39 UTC`
+  > Article URL: https://twitter.com/inferredbylisa/status/2130210665017303193 
+ Comments URL: https://news.ycombinator.com/item?id=50823953 
+ Points: 11 
+ # Comments: 1
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ویدیوهای منتشرشده در رسانه‌های اجتماعی، توزیع نفت در منطقه حصارگرمخان بجنورد در شامگاه ۱۷ آذر را نشان می‌دهد که در پی کم...](https://t.me/IranintlTV/370763) — `19:04 IRST` / `15:34 UTC`
+  > ویدیوهای منتشرشده در رسانه‌های اجتماعی، توزیع نفت در منطقه حصارگرمخان بجنورد در شامگاه ۱۷ آذر را نشان می‌دهد که در پی کمبود گاز انجام شده است.
 
-  ![Media](media/2026-12-09/7eb5cdd6206f48a9.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [اسکات بسنت، وزیر خزانه‌داری آمریکا، با اشاره به دور جدید تحریم‌های واشینگتن علیه تهران، در ایکس نوشت: «با درهم شکسته شدن...](https://t.me/IranintlTV/370674) — `04:59 IRST` / `01:29 UTC`
-  > اسکات بسنت، وزیر خزانه‌داری آمریکا، با اشاره به دور جدید تحریم‌های واشینگتن علیه تهران، در ایکس نوشت: «با درهم شکسته شدن ناوگان سایه ایران، قطع شریان‌های حیاتی اقتصادی آن و محاصره موفقیت‌آمیز وزارت جنگ آمریکا در آستانه مرزهایش، گزینه‌های ایران رو به پایان است.»
-او تاکید کرد آم...
-
-  ![Media](media/2026-12-09/0d829619117a765b.jpg)
-- **`AP News Wire`** [Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia - AP News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5) — `04:58 IRST` / `01:28 UTC`
-  > Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia    AP News
-- **`Reuters Wire`** [Saudi Kingdom Tower damaged in Houthi attack in latest strike on landmark - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5) — `04:56 IRST` / `01:26 UTC`
-  > Saudi Kingdom Tower damaged in Houthi attack in latest strike on landmark    Reuters
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [رویترز گزارش داد پنج متخصص چینی برای نصب و راه‌اندازی تجهیزات پیشرفته در کارخانه شرکت هوافضایی تولید و طراحی موتورهای هو...](https://t.me/IranintlTV/370673) — `04:22 IRST` / `00:52 UTC`
-  > رویترز گزارش داد پنج متخصص چینی برای نصب و راه‌اندازی تجهیزات پیشرفته در کارخانه شرکت هوافضایی تولید و طراحی موتورهای هوایی به ایران سفر کرده‌اند.
-
-به گزارش رویترز، این تجهیزات برای تولید قطعات دقیق فلزی و ساخت موتورهای جت کوچک در نظر گرفته شده‌اند و هدف این پروژه جبران بخشی ا...
-
-  ![Media](media/2026-12-09/f98ad54e501bdead.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [فاطمه مهاجرانی، سخنگوی دولت، از تعطیلی سراسر ایران در روز چهارشنبه ۱۸ آذر به دلیل شیوع آنفلوآنزا و ضرورت مدیریت مصرف سوخ...](https://t.me/IranintlTV/370672) — `04:16 IRST` / `00:46 UTC`
-  > فاطمه مهاجرانی، سخنگوی دولت، از تعطیلی سراسر ایران در روز چهارشنبه ۱۸ آذر به دلیل شیوع آنفلوآنزا و ضرورت مدیریت مصرف سوخت خبر داد.
-
-هم‌زمان، بلومبرگ گزارش داد جمهوری اسلامی به دلیل تشدید بحران انرژی و کمبود شدید سوخت، تعطیلی عمومی اعلام کرده است.
-
-گفت‌وگو با محمد ماشین‌چیان، ع...
-
-  ![Media](media/2026-12-09/db28fbb4b1673ce0.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [برنامه «پاداش برای عدالت» وزارت خارجه آمریکا در پیامی در شبکه اجتماعی ایکس اعلام کرد فروش غیرقانونی نفت از سوی سپاه پاسد...](https://t.me/IranintlTV/370671) — `04:07 IRST` / `00:37 UTC`
-  > برنامه «پاداش برای عدالت» وزارت خارجه آمریکا در پیامی در شبکه اجتماعی ایکس اعلام کرد فروش غیرقانونی نفت از سوی سپاه پاسداران به تامین مالی «فعالیت‌های تروریستی» این نهاد کمک می‌کند و از افراد دارای اطلاعات در این زمینه خواست با این برنامه تماس بگیرند.
-
-بر اساس اطلاعات منتشرشده...
-
-  ![Media](media/2026-12-09/9d200712d3056024.jpg)
-- **`Reuters Wire`** [US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5) — `04:05 IRST` / `00:35 UTC`
-  > US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal    Reuters
-- **`Hacker News`** [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/) — `04:03 IRST` / `00:33 UTC`
-  > Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ 
- Comments URL: https://news.ycombinator.com/item?id=50816789 
- Points: 16 
- # Comments: 11
-- **`Hacker News`** [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) — `04:02 IRST` / `00:32 UTC`
-  > https://investor.gamestop.com/news-releases/news-details/202... 
-
- Comments URL: https://news.ycombinator.com/item?id=50816784 
- Points: 118 
- # Comments: 48
-- **`Reuters Wire`** [New York boosts National Guard, police presence on subway after teens charged in killing - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0habms0SHhxY1gyUkg0czdpcV93QnZKLU9IYlFDUkp1dlp3dklBV0t2d1IyQVFPcWotNml3alNkY2czYWlpTkVXS05acmQtWm9NN2lvNkg5b0VJMmgwQThpeWlUT3JXdkxRLUhLczllWkVpV1RsZFp6NHFoWXJHbFBZRnhVS1VjXzBHTjVsMDRFa1lKWmVNU0Qta2NIODZLTFE0cmRVNWhQVXB4X0JrT2o1azUxeENIS3c?oc=5) — `03:53 IRST` / `00:23 UTC`
-  > New York boosts National Guard, police presence on subway after teens charged in killing    Reuters
-- **`یورونیوز فارسی`** [گالوپ: ۵۷ درصد ایرانیان از عملکرد رهبران جمهوری اسلامی ناراضی‌اند؛ اضطراب، اندوه و خشم در اوج](https://parsi.euronews.com/2026/12/09/gallup-57-percent-iranians-dissatisfied-leadership-stress-sadness-anger-all-time-high) — `03:47 IRST` / `00:17 UTC`
-  > جدیدترین نظرسنجی گالوپ تصویری کم‌سابقه از افکار عمومی ایران به دست می‌دهد. بنابر این نظرسنجی که از اواسط اوت تا اوایل سپتامبر با مشارکت هزار و ۹ ایرانی ۱۵ ساله و بالاتر انجام شد، مردم ایران نسبت به رهبران کشور، وضعیت اقتصاد و زندگی روزمره خود از تقریبا هر مقطع دیگری در دو دهه ...
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۱۷ آذر](https://t.me/IranintlTV/370670) — `03:42 IRST` / `00:12 UTC`
-  > 🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۱۷ آذر
+  ![Media](media/2026-12-09/1e032ddc987d12f1.jpg)
+- **`یورونیوز فارسی`** [خانه‌های وارونه و صندلی‌های غول‌پیکر؛ باغ مجسمه‌های سورئال در مراکش](https://parsi.euronews.com/2026/12/09/morocco-marrakech-surreal-sculpture-park-upside-down-house) — `19:02 IRST` / `15:32 UTC`
+  > خانه‌ای که روی سقف خود ایستاده، صندلی‌ها و میزهای غول‌پیکر، مورچه‌های عظیم‌الجثه و مجسمه‌هایی با بدن انسان و سر کدو تنبل، از جمله آثار هنری عجیبی هستند که در باغ مجسمه‌های «راماکش» در حومه شهر مراکش به نمایش درآمده‌اند.
+- **`Reuters Wire`** [Andrew Tate faces further sex offence charges in UK, prosecutors say - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHEwaVdTYUdvVXJva29nWUpTOFZfOWpRQ1ZDUExMbWxqejNzR1pkZlB3bzZyUWxtV21VdFd1T0VRM25sbjFnaGVxSDNGcGNyaU5hVVFCVWVQb3dJbXhtLU4zcWUwUngtRnRKUTRpUXo0QzYzOG5vM2swTUNOV1pmbTh4Y2lLTHhqQkpzQjBHaEdqVjQ0Tm1VN09iNzdNN2h3ZDlOclNB?oc=5) — `18:57 IRST` / `15:27 UTC`
+  > Andrew Tate faces further sex offence charges in UK, prosecutors say    Reuters
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار عصرگاهی | چهارشنبه ۱۸ آذر](https://t.me/IranintlTV/370762) — `18:49 IRST` / `15:19 UTC`
+  > 🎧 نسخه صوتی اخبار عصرگاهی | چهارشنبه ۱۸ آذر
  @iranintlTV
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دوشنبه ۱۷ آذر، یک دختر ۱۱ ساله هنگام رفتن به مدرسه در شهر کالاباساس در ایالت کالیفرنیا، بدون آنکه متوجه شود، از کنار یک ...](https://t.me/IranintlTV/370761) — `18:48 IRST` / `15:18 UTC`
+  > دوشنبه ۱۷ آذر، یک دختر ۱۱ ساله هنگام رفتن به مدرسه در شهر کالاباساس در ایالت کالیفرنیا، بدون آنکه متوجه شود، از کنار یک شیر کوهی عبور کرد. این اتفاق حدود ساعت ۷:۳۰ صبح در نزدیکی مدرسه ابتدایی چاپارال با دوربین مداربسته ضبط شد. ساکنان منطقه پس از دیدن این صحنه، پدر دختر را باخب...
+
+  ![Media](media/2026-12-09/d2c640a646568830.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر پروژه جالبی برای تبدیل تصویر به محیط سه‌بعدی زنده و تعاملی ساخته به اسم Open Scenes؛ کافیه یه تصویر بهش بدی تا با...](https://t.me/Linuxor/6545) — `18:44 IRST` / `15:14 UTC`
+  > یه نفر پروژه جالبی برای تبدیل تصویر به محیط سه‌بعدی زنده و تعاملی ساخته به اسم Open Scenes؛ کافیه یه تصویر بهش بدی تا با کمک هوش مصنوعی، عمق، هندسه، نورپردازی و ساختار سه‌بعدی محیط رو استخراج کنه و اون رو به یه صحنه قابل تعامل تبدیل کنه که داخل مرورگر با WebGPU و سرعت 60 فریم ...
+
+  ![Media](media/2026-12-09/a4cd601018c32a74.jpg)
+- **`رادیو فردا`** [آیزنکوت در پی ائتلاف با «یهودیت توراتی» به نخست‌وزیری اسرائیل نزدیک‌تر شد](https://www.radiofarda.com/a/israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party/33916485.html) — `18:42 IRST` / `15:12 UTC`
+  > در فاصلۀ کمتر از ۲۴ ساعت به رأی‌گیری در کنست، حزب یاشار به رهبری گادی آیزنکوت توانست همراهی ائتلاف فوق ارتدوکس «یهودیت متحد توراتی» و هفت رأیش را به‌دست آورد.
+
+  ![Media](media/2026-12-09/c9c07daef30e4d0f.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ارتش یمن در بیانیه‌ای اعلام کرد که در چارچوب عملیات «سپیده‌دم یمن»، طی ساعات گذشته ۶۷۵ حمله علیه مواضع حوثی‌ها انجام داد...](https://t.me/IranintlTV/370760) — `18:41 IRST` / `15:11 UTC`
+  > ارتش یمن در بیانیه‌ای اعلام کرد که در چارچوب عملیات «سپیده‌دم یمن»، طی ساعات گذشته ۶۷۵ حمله علیه مواضع حوثی‌ها انجام داده است.
+
+به گفته ارتش یمن، در جریان درگیری‌ها در جبهه‌های مختلف محور تعز، ۲۵ عضو حوثی‌ها کشته و ۳۸ نفر زخمی شده‌اند.
+
+ارتش یمن همچنین از انهدام یا آسیب دیدن ۵...
+
+  ![Media](media/2026-12-09/7571d1a9e44c948a.jpg)
 
 ---
 
 ## 🗄 آرشیو بولتن‌های ۳۰ دقیقه‌ای (Interval Archive)
 
+- 📅 [2026-12-09 - ساعت 16:00](news/2026-12-09/16-00.md)
 - 📅 [2026-12-09 - ساعت 02:00](news/2026-12-09/02-00.md)
 - 📅 [2026-12-08 - ساعت 16:00](news/2026-12-08/16-00.md)
 - 📅 [2026-12-08 - ساعت 04:00](news/2026-12-08/04-00.md)
@@ -140,7 +135,6 @@
 - 📅 [2026-11-17 - ساعت 12:30](news/2026-11-17/12-30.md)
 - 📅 [2026-11-17 - ساعت 03:30](news/2026-11-17/03-30.md)
 - 📅 [2026-11-16 - ساعت 20:00](news/2026-11-16/20-00.md)
-- 📅 [2026-11-16 - ساعت 09:00](news/2026-11-16/09-00.md)
 
 ---
 توسعه‌یافته برای استقرار سبک و مداوم بر روی اوبونتو ARM64.
