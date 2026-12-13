@@ -1,107 +1,1230 @@
 {
-  "generated_at_utc": "2026-12-12T23:52:51.264026+00:00",
-  "generated_at_tehran": "2026-12-13T03:22:51.264026+03:30",
+  "generated_at_utc": "2026-12-13T12:42:51.250718+00:00",
+  "generated_at_tehran": "2026-12-13T16:12:51.250718+03:30",
   "article_count": 100,
   "articles": [
     {
-      "hash": "92b7ab5482121b7c",
-      "title": "بسنت: حکومت ایران موشک‌ها را بر دارو و نیروهای نیابتی را بر برق مقدم دانسته است",
+      "hash": "b2e3f7c8de5366c3",
+      "title": "برکناری وزیر کار در مجلس ایران رای نیاورد",
+      "link": "https://www.bbc.co.uk/persian/live/c6d91wpwy2wdt?at_medium=RSS&at_campaign=rss",
+      "summary": "استیضاح احمد میدری رای نیاورد و وزیر تعاون،‌ کار و رفاه اجتماعی از مجلس ایران رای اعتماد گرفت. استیضاح او به درخواست ۷۰ نماینده مجلس انجام شده بود. مسعود پزشکیان برای دفاع از عملکرد آقای میدری به مجلس رفت و به نمایندگان گفت عوض کردن افراد مشکلات را برطرف نمی‌کند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T12:42:54.225032+00:00",
+      "published_epoch": 1797165774,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30b4/live/45fc1860-f6ec-11f1-8195-9b194497d3ab.png"
+      ],
+      "local_media_path": "media/2026-12-13/a93e0c0d58b4cd33.jpg"
+    },
+    {
+      "hash": "ea66a1faf53e9968",
+      "title": "آنچه گذشت: بسنت: حکومت ایران موشک‌ها را بر دارو و نیروهای نیابتی را بر برق مقدم دانسته است",
       "link": "https://www.bbc.co.uk/persian/live/c83vg0r4yk1pt?at_medium=RSS&at_campaign=rss",
       "summary": "وزیر دارایی آمریکا، در پیامی در شبکه ایکس، در واکنش به تعطیلی‌های سراسری اخیر در ایران، از سیاست‌های اقتصادی و منطقه‌ای جمهوری اسلامی انتقاد کرد.» اسکات بسنت گفت «حکومت ایران دهه‌هاست که نیازهای مردم خود را تابع بلندپروازی‌های منطقه‌ای کرده و نیروهای نیابتی را بر برق، موشک‌ها را بر دارو و ابزارهای مرگ را بر ضروریات زندگی مقدم دانسته است.» در خبری دیگر وزارت دادگستری آمریکا گفت یک شهروند ایرانی‌-آم...",
       "source_id": "bbc_persian",
       "source_name": "BBC Persian",
       "source_name_fa": "بی‌بی‌سی فارسی",
       "category": "persian",
-      "published_at": "2026-12-12T23:53:05.903209+00:00",
-      "published_epoch": 1797119585,
+      "published_at": "2026-12-13T12:42:54.225264+00:00",
+      "published_epoch": 1797165774,
       "rtl": true,
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/381d/live/8d834310-f65c-11f1-9ab6-f7189ec9eaff.jpg"
       ],
-      "local_media_path": null
+      "local_media_path": "media/2026-12-13/96add5455827a237.jpg"
     },
     {
-      "hash": "8bfdb738fa970b2b",
-      "title": "خبرگزاری ایسنا، شنبه ۲۱ آذر، ویدیویی منتشر کرد که نشان می‌دهد یک کامیونت زیر بخشی از پل کریمخان تهران گیر کرده است.",
-      "link": "https://t.me/IranintlTV/371240",
-      "summary": "خبرگزاری ایسنا، شنبه ۲۱ آذر، ویدیویی منتشر کرد که نشان می‌دهد یک کامیونت زیر بخشی از پل کریمخان تهران گیر کرده است.\n\nپیش‌تر موارد مشابهی از گیرکردن خودروهایی در ابعاد کامیونت زیر پل کریمخان گزارش شده بود.\n @iranintltv",
+      "hash": "9958d96db0fe408e",
+      "title": "ویدیوی منتشرشده در رسانه‌های اجتماعی، توزیع نفت را در روستای بورخیل شهرستان قائمشهر در استان مازندران پس از کاهش فشار و ...",
+      "link": "https://t.me/IranintlTV/371305",
+      "summary": "ویدیوی منتشرشده در رسانه‌های اجتماعی، توزیع نفت را در روستای بورخیل شهرستان قائمشهر در استان مازندران پس از کاهش فشار و قطعی گاز در برخی مناطق ایران نشان می‌دهد.",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-12T23:51:58+00:00",
-      "published_epoch": 1797119518,
+      "published_at": "2026-12-13T12:33:35+00:00",
+      "published_epoch": 1797165215,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/YwbUdYPxmUKSOlPZu7KJR9wiThSMxMjk3rRMMuvLttDFeGImhAfq0xkWgIDT9mxX0gssED6XnVnHc_E4E5ydMxM0ifYx1ibgmRNqxKuXXgSEq6At1oDHYaVS27p4u1HpRjpQeUvpw0FldzsUw8Fo2c2iB3vrqcUWPhEYIEL7UYhbL2c_Q70YzN3rn8DHhzfFRA5ozRhmplk2RRceJdO8h1dfcwaHsN2M54mh7dyxuKvM5BI-dVhKwbiRdhv8E6thkH6p7UfBi2uWwW0O35hncZLyXTQgetRQ2FNnG3hYXd-4nkoTN-NlggNyotDF2_y0oQX3Em7LYdTe2OyteV1svA"
+        "https://cdn4.telesco.pe/file/h5MnlBl_rdFCN4Pfyi9vP8jNjFobn3LLzMTZNcMzilz1l-I0E7MGNkGoytM2C7qJciAZHn4VERdTw5TDCkFDX3VDRIqHK6L-DnAIFMkgjthSefmv1YNYfAvIhwBVZ0uYt-KUtjHbw6nAT6kRRrmlCH32rAzt8m9cHZ75f2M0WGoy5jN15WDZze3fui-DPCdNd_RponwsoqGvNtSfDVhqiX3vAC7LYNVVjvk9s4iRZoOXCWQv-SaHT2C9eeT-Tol2zI687g039LZiMGh5v7KcrF634s8SEumZiKtyGfymiam91Oz7XBpImJYgpyIxmmtI9f0P_M4sP4hfGsxKSMZuyw"
       ],
-      "local_media_path": "media/2026-12-12/a86eda8c738291c9.jpg"
+      "local_media_path": "media/2026-12-13/a3fa5bdac900a0be.jpg"
     },
     {
-      "hash": "42fe2ed75c8e0802",
-      "title": "پلیس کرمانشاه اعلام کرد داماد سمیرا جلکاره، زن ۳۵ ساله، را پس از کشته شدن او بازداشت کرده است. به گزارش هه‌نگاو، جلکاره ...",
-      "link": "https://t.me/IranintlTV/371239",
-      "summary": "پلیس کرمانشاه اعلام کرد داماد سمیرا جلکاره، زن ۳۵ ساله، را پس از کشته شدن او بازداشت کرده است. به گزارش هه‌نگاو، جلکاره در خانه‌اش در کرمانشاه هدف گلوله قرار گرفت و در بیمارستان جان باخت. پلیس گفت متهم را کمتر از پنج ساعت پس از تیراندازی همراه با یک سلاح کمری بازداشت کرد.\n\nهه‌نگاو به نقل از منابع مطلع گزارش داد متهم پیش‌تر همسر ۱۷ ساله‌اش، دختر جلکاره، را کتک زده و تهدید به مرگ کرده بود. این نوجوان به مادرش پناه برده و جلکاره کوشیده بود مانع نزدیک شدن دامادش به او شود.\n\nدر پرونده‌ای جداگانه، پلیس اراک گفت بررسی‌های اولیه نشان می‌دهد مردی ۴۲ ساله همسرش را با ضربات چاقو کشت و پس از تلاش برای پایان دادن به زندگی خود، در بیمارستان جان باخت. هویت دو نفر و انگیزه این زن‌کشی اعلام نشده است.\n\nهه‌نگاو ۱۳ آذر از ثبت دست‌کم ۲۷ زن‌کشی در ایران در نوامبر ۲۰۲۶ خبر داد. این سازمان همچنین از ثبت ۱۵۹ زن‌کشی از ۲۵ نوامبر ۲۰۲۵ تا ۲۴ نوامبر ۲۰۲۶ خبر داده است. بر اساس این گزارش، نزدیک به ۴۸ درصد قربانیان به دست همسر یا همسر سابق خود کشته شدند.\n https://iranintl.com/202612120210",
+      "hash": "5de8e7e8f996fbff",
+      "title": "وزارت خارجه اسرائیل یک‌شنبه ۲۲ آذر در واکنش به گزارش روزنامه تلگراف درباره حذف نام ۱۱۰ نفر از فهرست خبرنگاران کشته‌شده د...",
+      "link": "https://t.me/IranintlTV/371304",
+      "summary": "وزارت خارجه اسرائیل یک‌شنبه ۲۲ آذر در واکنش به گزارش روزنامه تلگراف درباره حذف نام ۱۱۰ نفر از فهرست خبرنگاران کشته‌شده در غزه، از فهرست بی‌بی‌سی به‌دلیل ثبت نام افرادی که آن‌ها را «تروریست» خواند، به‌عنوان خبرنگار انتقاد کرد و اعتبار این رسانه را زیر سوال برد.\n\nوزارت خارجه اسرائیل پرسید چه تعداد دیگر از «تروریست‌ها» همچنان به‌عنوان خبرنگار در این فهرست ثبت شده‌اند و چرا رسانه دیگری باید وظیفه بی‌بی‌سی را انجام دهد.\n\nاین وزارتخانه افزود: «اصلاح فهرست آسان است، اما بازگرداندن اعتبار ازدست‌رفته بی‌بی‌سی موضوع دیگری است.»\n https://iranintl.com/202612136742",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-12T23:51:11+00:00",
-      "published_epoch": 1797119471,
+      "published_at": "2026-12-13T12:33:06+00:00",
+      "published_epoch": 1797165186,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/ckThtGNsAglYQ4Z9jF7HsXQB4pHGu2m_F185GhvjRhqKUTF1abFfP2mW_tiJT0NjMTvV_B0-kgUnmYnGls1B05QBi0ZWGWVjKLmYu0vNW3S_MlMamby7ozpT1qV32Exhpi_ENv9lUlVkmbNT73VnXSB3kMSD3HBsqezDxbYVfIBIJ3L6QMwSr8hcMyRUNsyGMG-j8XHUYdXt8KgwNEhsjqOmOV_JSyOtN0gcI9JZ_1DpX_8rIDVyu3TN389YSSsPKJGw9N2bKbq16VLuUvNEgjLR2pCOJefNceFZ8NngI9nSWYp19Z8eKBRs8uhBi7puOCQXVrni2j82WwhE0fAJxw.jpg"
+        "https://cdn4.telesco.pe/file/Q7msNhl-Tvl1UOhynGS7a-IVafm2dBTbOm9myOLAAzcXuSiZl-OzdL4am5QYKvEZ4QoqY5_2_NE9cPcjSeA2ub_3XheFcE3-hIukhUK8_hWN_cs7uqBJa0p1Td53rgIlt6LZtoHRcMNeANbrEjZqkWkzn1iAdCskuckvhjyG3azBBe_vlt7p4glS9Ral4sYQHdoqw4jOeKcc2dU5C4WEMfMOF9fDGuhBqZkso5lrHGCXhS4mKVIPMz9fxqjULMPtvvJC_AfeSqjwlvkTGxmpIlO_ZjvIQVBhms-6c2e7YP58ER5WlazQyQRwVpKiBCQT3c6A967JwJu0RdtzlVXCww.jpg"
       ],
-      "local_media_path": "media/2026-12-12/3be4a2828c6d16fa.jpg"
+      "local_media_path": "media/2026-12-13/fd5fee0e9c4278d9.jpg"
     },
     {
-      "hash": "c8a19b88ea429991",
-      "title": "🎧 نسخه صوتی اخبار شبانگاهی | شنبه ۲۱ آذر",
-      "link": "https://t.me/IranintlTV/371238",
-      "summary": "🎧 نسخه صوتی اخبار شبانگاهی | شنبه ۲۱ آذر\n @iranintlTV",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "hash": "6c2197d4c29fc0a6",
+      "title": "آیزنکوت: تحقیق و تفحص درباره هفتم اکتبر را فردا در دولت تصویب می‌کنیم",
+      "link": "https://www.bbc.com/persian/articles/cw8dv3p1q64eo?at_medium=RSS&at_campaign=rss",
+      "summary": "گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، به اسحاق آمیت، رئیس دیوان عالی، اطلاع داده است که دولتش دوشنبه، ۱۴ دسامبر، جلسه خواهد داشت تا تشکیل «کمیسیون تحقیق دولتی» برای بررسی حمله حماس در ۷ اکتبر ۲۰۲۳ را تصویب کند. این یکی از وعده‌های انتخاباتی مهم آقای آیزنکوت بود.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T12:29:39+00:00",
+      "published_epoch": 1797164979,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6113/live/ecf4c7b0-f6e3-11f1-8195-9b194497d3ab.png"
+      ],
+      "local_media_path": "media/2026-12-13/af3b6a093ec5d784.jpg"
+    },
+    {
+      "hash": "418a74d6a5fea483",
+      "title": "شاید برات جالب باشه بدونی سال ۹۸، یکی از بچه‌های مهندسی مکانیک توی خوابگاه احمدی‌روشن دانشگاه شریف، کانال تلگرامی‌ای رو ...",
+      "link": "https://t.me/Linuxor/6598",
+      "summary": "شاید برات جالب باشه بدونی سال ۹۸، یکی از بچه‌های مهندسی مکانیک توی خوابگاه احمدی‌روشن دانشگاه شریف، کانال تلگرامی‌ای رو ساخت که الان، بعد از ۷ سال، بزرگ‌ترین کانال اقتصادی به زبان فارسیه و یکی از قوی‌ترین گروه‌های مشاوره‌ی اقتصادی کشور پشت این کاناله!\n\nاسم کانالش رو هم گذاشت 👈 شریف \n\nاز رویاهات کوتاه نیا! ♥️",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
       "category": "telegram",
-      "published_at": "2026-12-12T23:46:41+00:00",
-      "published_epoch": 1797119201,
+      "published_at": "2026-12-13T12:29:01+00:00",
+      "published_epoch": 1797164941,
       "rtl": true,
       "raw_media_urls": [],
       "local_media_path": null
     },
     {
-      "hash": "78888ae013dc53d7",
-      "title": "مارکا: نزدیکان وینیسیوس او را به جدایی از رئال مادرید ترغیب می‌کنند",
-      "link": "https://www.iranintl.com/202612122404",
-      "summary": "مارکا گزارش داد نزدیکان وینیسیوس در تلاش‌اند او را متقاعد کنند که به دوران حضورش در رئال مادرید پایان دهد. این بازیکن همچنان خواهان ادامه حضور در مادرید است، اما نزدیکانش معتقدند آینده او ممکن است دور از برنابئو باشد.",
+      "hash": "7316a517117697fc",
+      "title": "پس از کناره‌گیری زنوزی؛ مظفری‌زاده هم از مدیرعاملی تراکتور استعفا داد",
+      "link": "https://www.iranintl.com/202612139531",
+      "summary": "سعید مظفری‌زاده، مدیرعامل باشگاه تراکتور، در پی کناره‌گیری محمدرضا زنوزی از مدیریت این باشگاه و حواشی اخیر فوتبال ایران، از سمت خود استعفا کرد.",
       "source_id": "iran_intl",
       "source_name": "Iran International",
       "source_name_fa": "ایران اینترنشنال",
       "category": "persian",
-      "published_at": "2026-12-12T23:38:12+00:00",
-      "published_epoch": 1797118692,
+      "published_at": "2026-12-13T12:27:31+00:00",
+      "published_epoch": 1797164851,
       "rtl": true,
       "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/ef64dacd7dbd540baf2cd030f42e634518b907a7-2300x1519.jpg?rect=748,288,1552,812&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+        "https://i.iranintl.com/images/rdk9umy0/production/3ee3250451638c4b5ae1dad66bfe8ba55fd76ed3-1280x1280.jpg?rect=0,299,1280,670&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
       ],
-      "local_media_path": "media/2026-12-12/c48059ae23db83b3.jpg"
+      "local_media_path": "media/2026-12-13/8867f0be9b842d11.jpg"
     },
     {
-      "hash": "88679a52938df940",
-      "title": "جمشید برزگر در تحلیلی در ایران‌اینترنشنال نوشت مجتبی خامنه‌ای در متنی که به او نسبت داده شده، درخواست‌ها برای پذیرش مرجع...",
-      "link": "https://t.me/IranintlTV/371237",
-      "summary": "جمشید برزگر در تحلیلی در ایران‌اینترنشنال نوشت مجتبی خامنه‌ای در متنی که به او نسبت داده شده، درخواست‌ها برای پذیرش مرجعیت را در حالی رد کرده که در هفته‌های گذشته بخش قابل توجهی از دستگاه تبلیغاتی جمهوری اسلامی و شماری از آخوندهای گماشته و برخوردار از مناصب و امتیازات حکومتی، سرگرم فراهم کردن مقدمات اعلام مرجعیت او بودند.\n\nدر ساختاری که حتی اظهارنظر درباره موضوعاتی با حساسیتی به‌مراتب کمتر و یا وضعیت جسمانی رهبر جمهوری اسلامی تابع ملاحظات سختگیرانه امنیتی است، غیرقابل تصور به‌نظر می‌رسد که ده‌ها روحانی و چندین نهاد حوزوی، که همگی به‌طور کامل و متمرکز تحت نظارت قرار دارند، بدون اطلاع از نظر و خواست او کارزاری چند هفته‌ای برای اعلام مرجعیتش به راه بیندازند و در فرجام کار نیز، او صرفا با تشکر از آنان، خواسته‌شان را نادیده بگیرد آن هم در حالی که هم‌زمان اعلام شده دفتر او دریافت خمس و دیگر وجوهات شرعی را آغاز کرده و در عمل باب مرجعیت را گشوده است.\n https://iranintl.com/202612123013",
+      "hash": "742d6819949fbbac",
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+      "summary": "Ukraine hits back on battlefield while suffering under Russian strikes    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T12:25:21+00:00",
+      "published_epoch": 1797164721,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "df3dd763dadfb650",
+      "title": "عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، یک‌شنبه ۲۲ آذر، در طرابلس با طاهر الباعور، وزیر امور خارجه دولت موقت لیبی، د...",
+      "link": "https://t.me/IranintlTV/371303",
+      "summary": "عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، یک‌شنبه ۲۲ آذر، در طرابلس با طاهر الباعور، وزیر امور خارجه دولت موقت لیبی، دیدار و درباره روابط دوجانبه گفت‌وگو کرد. این دیدار نخستین مرحله از سفر آفریقایی عراقچی است که سفر به نیجر را نیز شامل می‌شود. قرار است او در ادامه با عبدالحمید دبیبه، نخست‌وزیر دولت وحدت ملی لیبی که از سوی سازمان ملل به رسمیت شناخته شده، و دیگر مقام‌های این کشور دیدار کند.\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-12T23:36:35+00:00",
-      "published_epoch": 1797118595,
+      "published_at": "2026-12-13T12:21:00+00:00",
+      "published_epoch": 1797164460,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/tkhKChRPhKtv9NhXobXZuAMpx1khhC9JaR6vGsQueUEbyhwxU1z_NvhLwt5JbZ2f4luJOjWTylf4ptBwUQlmmua3Xg6J1tDqUx3KIBzv_ESMziXLU8Gt_wdbQDLA-sQ1gzYjCMcmS7dSDAkRVTxxspkHr7UXfCfwqpFcJbZf1K8WOLLBvUxMpJa7UUd3QUhMZ2SM5PKDc2IBBnCnW7CmooN5rwftMQgdSL2sUsbhpP5FpfVNhW6wq4Sh7pT_AAWYlYgxJ2uubcVb0f-UGcOiq2bTcouRDqZ--XybWzb1LDQF5yGdkeUZfay5VSKt9FEFVKL-ksHcX75rH7n9CGjoQg.jpg"
+        "https://cdn4.telesco.pe/file/CmLdRFKmuae8g5uZSEleWc0bgtDpA9-ix_7rWtW9YRtbGuW9BpRwCZfv8hQ4rQlleO1WMt_OFJXjSFT3SPfbw9W0ZH-d6ZL7vCGS_cPRMMUeu_NwpvGUxMswMD0vLzKTRzna16jPlG9_7R-wstrQ84YjDrouSLCuQV7MnEVUc6NM2nSh4oacq1DNt6SOxJWnuVbqDgG2OaUR1GJ_h_2lGiVA9Za6AygHZC1fBfxU7tAbl-or0viLUEn3KiC2OOLBbGNSq4F1g-NEWUqhxTg9SmfjUItBEv941Bc0HpRtcl99NFlOwMX3iE-Hmea8_bf0SnIa-Z6Hy0keczKDx4a9tA"
       ],
-      "local_media_path": "media/2026-12-12/37dec5f10111a0c3.jpg"
+      "local_media_path": "media/2026-12-13/63beec515d41fbff.jpg"
+    },
+    {
+      "hash": "260c9ab159a4884b",
+      "title": "سه روز عزای عمومی در صربستان پس از انفجارهای مهیب کارخانه مواد منفجره",
+      "link": "https://www.dw.com/fa-ir/سه-روز-عزای-عمومی-در-صربستان-پس-از-انفجارهای-مهیب-کارخانه-مواد-منفجره/a-80212200?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "صربستان پس از انفجارهای ویرانگر و مرگ‌آفرین در یک کارخانه تولید مواد منفجره، سه روز عزای عمومی اعلام کرده است. علت انفجارها هنوز مشخص نیست و احتمال خرابکاری رد نشده است. شمار کشته‌شدگان به ۱۳ نفر افزایش یافته است.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T12:21:00+00:00",
+      "published_epoch": 1797164460,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b82138f328604149",
+      "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+      "summary": "Death toll from Serbian blasts rises to 13, government seeks cause    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T12:18:05+00:00",
+      "published_epoch": 1797164285,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b378954d827f367a",
+      "title": "ترامپ از حضور مجازی پوتین در نشست سران گروه ۲۰ خبر داد و کرملین تایید کرد",
+      "link": "https://www.iranintl.com/202612135342",
+      "summary": "دونالد ترامپ، رییس‌جمهوری آمریکا، از حضور مجازی ولادیمیر پوتین، همتای روس خود، در نشست سران گروه ۲۰ در میامی خبر داد و از ولودیمیر زلنسکی، رییس‌جمهوری اوکراین که به این نشست دعوت نشده است، خواست توافق صلح با روسیه را نهایی کند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T12:13:00+00:00",
+      "published_epoch": 1797163980,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/ef3a69399878c96741ebc84f2e40d8dde6317ffb-800x633.jpg?rect=0,108,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/a06283a86372ae69.jpg"
+    },
+    {
+      "hash": "20686ce61236db0f",
+      "title": "🗣 روایت شما از شرایط زندگی در سایه بحران اقتصادی- یکشنبه ۲۲ آذر:",
+      "link": "https://t.me/IranintlTV/371302",
+      "summary": "🗣 روایت شما از شرایط زندگی در سایه بحران اقتصادی- یکشنبه ۲۲ آذر: \n\n 🔹 دو ماه هست از وقت تعویض روغن ماشینم گذشته. توی این دو ماه هر بار خواستم تعویض کنم، قیمت‌ها طوری بود که نتونستم. الان که دو ماه گذشته، دقیقا هم روغن و هم فیلترها دو برابر شده. چقدر این مملکت بی‌صاحب هست.\n\n 🔹 تلویزیون‌مون سوخت. به بدبختی یه بُرد دست‌دوم براش گیر آوردیم، راه افتاد. رسیورمون هم‌زمان سوخت، ۳۷ میلیون تومان قیمتش بود. دیگه نتونستم مثلش رو بخرم، پایین‌ترین قیمت رو گیر آوردم.\n\n 🔹 من یک بازنشسته هستم. هم بیمه تکمیلی دارم، هم مکمل. دیروز (۲۱ آذر) برای آندوسکوپی و کولونوسکوپی ۳۰ میلیون تومان از من پول گرفتن و من مجبور شدم قرض بگیرم.\n\n 🔹 از تهران: با این وضعیت اقتصادی، بار و هزینه آموزش و مدرسه رو گذاشتن روی دوش معلم. هزینه برق، اینترنت، اعصاب و... مگه ما چقدر حقوق می‌گیریم؟ از طرفی میای کلاس برگزار کنی، یا دانش‌آموز برق نداره یا معلم. \n\n 🔹 پاساژهای بزرگ تهران به جایی برای پیاده‌روی تبدیل شدند و عملا خالی از مشتریان به قصد خرید هستند. حتی خرید جوراب هم با این قیمت‌های جدید برای مردم ممکن نیست، دیگر چه برسد به لباس گرم.",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T12:08:45+00:00",
+      "published_epoch": 1797163725,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "499cac0b7119dd87",
+      "title": "🔻 ژوزه مورینیو، سرمربی رئال مادرید، برخلاف دو سرمربی پیشین این باشگاه، موفق شده است اعتماد مدیران، بازیکنان و هواداران ر...",
+      "link": "https://t.me/IranintlTV/371301",
+      "summary": "🔻 ژوزه مورینیو، سرمربی رئال مادرید، برخلاف دو سرمربی پیشین این باشگاه، موفق شده است اعتماد مدیران، بازیکنان و هواداران را جلب کند و به چهره‌ای محوری در ساختار باشگاه تبدیل شود.\n\n 🔹 به گزارش روزنامه اسپانیایی آ.اس، در حالی که ژابی آلونسو و آلوارو آربلوا نتوانستند ارتباط مطلوبی با بازیکنان رئال مادرید برقرار کنند، مورینیو موفق شده است هماهنگی و اتحاد میان رختکن و کادر فنی را تقویت کند.\n\n 🔹 شکست مقابل آلاوس پس از ۱۰ پیروزی متوالی، ناکامی غیرمنتظره‌ای برای کهکشانی‌ها بود، اما عملکرد رئال مادرید در دو دیدار بعدی نشان داد که این نتیجه تاثیری بر اعتماد متقابل بازیکنان و سرمربی پرتغالی نداشته است.\n\n 🔹 به نوشته آ.اس، مورینیو اکنون به صدای مشترک مجموعه رئال مادرید تبدیل شده و مواضع او، به‌ویژه درباره عملکرد داوران در لالیگا، بازتاب‌دهنده دیدگاه مدیران و بازیکنان این باشگاه است. بازیکنان رئال مادرید نیز معتقدند در رقابت‌های داخلی اسپانیا برخورد یکسانی با تیم‌ها صورت نمی‌گیرد و به همین دلیل با آرامش بیشتری در لیگ قهرمانان اروپا به میدان می‌روند.\n\n جزییات بیشتر \n\n @iranintltvsport",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T12:07:26+00:00",
+      "published_epoch": 1797163646,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/ja1DNi45r9HE4sJ10Cxn-NdSHs4Yf-aRgiwlr6RcPE-qq-xKh3QRagMEfJjo-Ae-7O4uyWVqqVWfx1bwteAeJNjH9M8sqZF0aKgjYrn30xUb5U0MoLbJNRsGH8cYs-zk3ErHg8asn7ujbyaw-JkDGueZO30VL2Hzyq95HJWV3bg1Uu7ae1muD5QJzRNGsttYctIPIjrFdSeKPvgSbK8e4LNoDnZDCMVjtaGO6ZctqRi_adp-E3VlULRes7HZhpMlBaYT9Dx6KiCl-mHIyYP9-FlM4HKbxWva2VnLkQDK3rXUuFzIY29ZppBVqsCR--OpesSlgYmh45tsA-_vfZs7-g.jpg"
+      ],
+      "local_media_path": "media/2026-12-13/ef69ea5f1b2f4f94.jpg"
+    },
+    {
+      "hash": "9fb291abe7e4f2cc",
+      "title": "فریدریش مرتس، صدراعظم آلمان، یک‌شنبه ۲۲ آذر، پس از حدود یک ساعت تاخیر به دلیل برف و یخبندان در برلین، راهی نشست گروه ۲۰ ...",
+      "link": "https://t.me/IranintlTV/371300",
+      "summary": "فریدریش مرتس، صدراعظم آلمان، یک‌شنبه ۲۲ آذر، پس از حدود یک ساعت تاخیر به دلیل برف و یخبندان در برلین، راهی نشست گروه ۲۰ در فلوریدا شد. او پیش از پرواز، هواپیمای خود را در فرودگاه برلین تغییر داد و کمی پیش از ساعت ۱۰:۳۰ صبح به وقت محلی، عازم میامی شد. جنگ‌های ایران و اوکراین، هوش مصنوعی، فناوری و تجارت از موضوعات اصلی این نشست هستند. همچنین قرار است دونالد ترامپ و شی جین‌پینگ در حاشیه این نشست دیدار کنند.\n @iranintltv",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T12:06:28+00:00",
+      "published_epoch": 1797163588,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/LwpV6INGjUinyKFDlqf-_V6Hi7yu_C0ESs75Z1dDxBfVaqGoi3y0ipfwKO35jUXR1S_f_Yuv99WeOkSnzMzIhLcTm4Qg3QqoxUUKkq_dNh8gICkVCvyBoRhr1HetZPJjBBNrCiJoxKyctfT8gsiCTCPnJVTpChKW7ixnwbKD856hQb8mYApAKg8d9odt7Fa2ZE_Ngbf28vgsU0gsGwgTwO4Zb0HK4ThJn4hdgIqs6efP1nBXkcVXu6zoziLdHgLVAXxPh9khamd0vkIT7Os71l0D03qAkRmCFn_0M5hZd9fKQuzDo63QN_14zi17z7SPMzn6WPtExtmTZ7SqaYrqbQ"
+      ],
+      "local_media_path": "media/2026-12-13/92244786bc59106a.jpg"
+    },
+    {
+      "hash": "6a5d7a81740fd051",
+      "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T12:05:51+00:00",
+      "published_epoch": 1797163551,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "5ee4615a2f4d9c99",
+      "title": "استیضاح وزیر کار رای نیاورد",
+      "link": "https://www.iranintl.com/202612133764",
+      "summary": "استیضاح احمد میدری، وزیر تعاون، کار و رفاه اجتماعی، در حالی رای نیاورد که دستمزد کارگران کمتر از یک‌سوم هزینه‌های زندگی آنان را پوشش می‌دهد، بازنشستگان هر هفته به خیابان می‌آیند و سیاست‌های حمایتی دولت نتوانسته‌اند مانع گسترش فقر شوند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "published_epoch": 1797163200,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/4c91e1ad6aa839178d19921c4fddfb6aeeabf270-1280x720.jpg?rect=6,45,1205,631&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/7d484a5fc84888c2.jpg"
+    },
+    {
+      "hash": "e264ba236be0a2ea",
+      "title": "طرح استیضاح احمد میدری، وزیر تعاون، کار و رفاه اجتماعی جمهوری اسلامی، یک‌شنبه ۲۲ آذر با ۱۴۴ رای مخالف، ۱۱۶ رای موافق و پ...",
+      "link": "https://t.me/IranintlTV/371299",
+      "summary": "طرح استیضاح احمد میدری، وزیر تعاون، کار و رفاه اجتماعی جمهوری اسلامی، یک‌شنبه ۲۲ آذر با ۱۴۴ رای مخالف، ۱۱۶ رای موافق و پنج رای ممتنع در مجلس رای نیاورد و او در سمت خود باقی ماند.\n\nمسعود پزشکیان، رییس‌جمهوری، در جلسه بررسی طرح استیضاح میدری گفت: «دشمن منتظر است اختلاف‌های داخلی شکل بگیرد.»\n\nپزشکیان با بیان اینکه هر تصمیمی که مجلس بگیرد، اجرا خواهد شد، افزود که اکنون زمان مناسبی برای استیضاح نیست.\n https://iranintl.com/202612131247",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T11:54:25+00:00",
+      "published_epoch": 1797162865,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/jTbz_lIytE22iyuwSfrzkNLs8YtuE1gbSC_KllnCM430zugLBmLX9wmuLOmGBq28_BpFSO0E1rG_zius5qE7oqfVRjjg-b7VP2DShVfp8kbAkWJEg0lrC6Sd8STyXZpviTVNW_1FJe72zW9dOIuto0TJm7So0h7httpIEVYreKqhz0D8KARMq8J5KiTKSJmvExw-NNmQ1KCIi-N87_yCbY8ZmUkCfXRh1KfQaU455_knfxSmDhfTOVr7km4e6evlB0CL_hvv-zwSmLThZVXCtIrpQ-djE8fsomKEsBt_EGwXzNBA1SShdq8YZZWiHoFf2ZPGHSZr42EqRn_k7dAK7Q.jpg"
+      ],
+      "local_media_path": "media/2026-12-13/65a721fb62761ce5.jpg"
+    },
+    {
+      "hash": "89c3c7fbdc4bca20",
+      "title": "تحصیلات و تخصص در ایران دیگر تضمینی برای تامین معیشت و امنیت شغلی شهروندان نیست",
+      "link": "https://www.iranintl.com/202612134698",
+      "summary": "پیام‌های رسیده به ایران‌اینترنشنال نشان می‌دهند شماری از معلمان، فارغ‌التحصیلان دانشگاهی و نیروهای متخصص، با وجود برخورداری از تحصیلات و صلاحیت‌ حرفه‌ای، در تامین هزینه‌های اولیه زندگی با مشکل مواجه‌ هستند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T11:42:32+00:00",
+      "published_epoch": 1797162152,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/8607f8126c3061f07f02117ab32badb37b98fb1b-992x661.jpg?rect=0,72,992,519&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/7900b8e6b7ba42a1.jpg"
+    },
+    {
+      "hash": "a20e6ccb831196dc",
+      "title": "رابطه انسان و گربه؛ پژوهشگران مشابهت‌های شگفت‌انگیز هورمونی را یافتند",
+      "link": "https://parsi.euronews.com/2026/12/13/cat-and-human-researchers-discover-astonishing-parallels-in-hormones",
+      "summary": "به‌نظر می‌رسد میان گربه‌ها و صاحبانشان پیوندی بیش از آنچه تصور می‌شد وجود دارد. دانشمندان ژاپنی در بررسی سطح هورمون‌ها ارتباط‌های شگفت‌انگیزی یافته‌اند و به‌نظر می‌رسد حتی خلق‌وخو و وضعیت روحی انسان‌ها نیز در این میان نقش داشته باشد.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T11:42:07+00:00",
+      "published_epoch": 1797162127,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "c09d72f30f68d992",
+      "title": "مرور روزنامه‌های ایران یک‌شنبه ۲۲ آذر ، با مجتبی هاشمی، روزنامه‌نگار",
+      "link": "https://t.me/IranintlTV/371298",
+      "summary": "مرور روزنامه‌های ایران یک‌شنبه ۲۲ آذر ، با مجتبی هاشمی، روزنامه‌نگار\n @iranintltv",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T11:41:02+00:00",
+      "published_epoch": 1797162062,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/diDaSiWIGyBTp0Zn-hbEzxy0iboD6moCryfiCFrE5yHNmE1JkxgqhuWJMa8owD4R4-zNSXaYq4sW7bMhb2XUC-01MzobGM6HjJwy5RdGy30RO4brj03E5YYjvmqh0L3NuwMoAQCdcGDpYEkkNuLH4d7O-QBqJHmWuqa7nfODSX7vKXj0tho-0Tt2W2Pc4mZjbdEBMTK9ZZtA4syxfWeU0E9Wd_zbwGcfo1lRB4SGkoOEaxQeef93W3QjC5eiBdgJ3zvJWj_LfqXzhG028JPkNfUpiVjjwHVY_gx9yYJu4fBzgWVKor4Cp57owcSM4T5402E0ww0mfvRYNC03RFCWxQ"
+      ],
+      "local_media_path": "media/2026-12-13/0090b50e64e7b326.jpg"
+    },
+    {
+      "hash": "d75eecca1f6c3acb",
+      "title": "🎧 نسخه صوتی اخبار نیم‌روزی | یکشنبه ۲۲ آذر",
+      "link": "https://t.me/IranintlTV/371297",
+      "summary": "🎧 نسخه صوتی اخبار نیم‌روزی | یکشنبه ۲۲ آذر\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T11:32:20+00:00",
+      "published_epoch": 1797161540,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "88381ebdd5707108",
+      "title": "ویدیوهای منتشرشده در رسانه‌های اجتماعی نشان می‌دهد گروهی از بازنشستگان معترض، یکشنبه ۲۲ آذر برای پیگیری مطالبات خود، در ...",
+      "link": "https://t.me/IranintlTV/371296",
+      "summary": "ویدیوهای منتشرشده در رسانه‌های اجتماعی نشان می‌دهد گروهی از بازنشستگان معترض، یکشنبه ۲۲ آذر برای پیگیری مطالبات خود، در شهرهای اصفهان، کرمانشاه، تهران و اهواز به خیابان‌ها آمدند و شعارهایی چون «جنگ‌افروزی کافیه، سفره ما خالیه» سردادند.",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-13T11:32:02+00:00",
+      "published_epoch": 1797161522,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/MWbxihUjKQOckwTGmHQhBFx51y4vAsL6gmAEqtaEO29mDaEHqJoJSeZRgdHyJgmeIBtMCvVdZhK-_-ol40cXYINwTrWGo298dFPTHlZz4GgPdBI1l-d0s7mayyF5LD7-FKEPqg6Pb2gnIn2PAhmQGJExfjC0qGwPIj93-t8-NZcjbQMCCGvwApVD9ngqAW3zXRkRwNcEbvsD8jv9xb3SI50tq0BuP-jr7i3VbN7Hi1HwYo1-dEEFpsFisnpy1txFfTDkrPRAZm_6YxTy2kNL7tnUSXE8EvSaKG0esKqc_oT2bP0jrDn4uAh81qI6AYQiKzvfR9VV2W4mFS7KaRPykg"
+      ],
+      "local_media_path": "media/2026-12-13/cada218787b63071.jpg"
+    },
+    {
+      "hash": "203263f55c2bc1ca",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat \n Comments URL: https://news.ycombinator.com/item?id=50875205 \n Points: 11 \n # Comments: 1",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T11:30:43+00:00",
+      "published_epoch": 1797161443,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "86e62bf560413742",
+      "title": "تیم مصری‌ـآلمانی پس از نزدیک به ۱۹۰ سال آرامگاه اصلی فرعون «ساحورع» را یافت",
+      "link": "https://parsi.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye",
+      "summary": "یک تیم مشترک مصری-آلمانی اتاق تدفین اصلی فرعون «ساحورع» را در هرم ۴۵۰۰ ساله‌اش نزدیک قاهره شناسایی کرده است. این کشف تفسیر ۱۸۳۷ را زیر سؤال برده و قطعات تابوت سنگی پادشاه و نشانه‌های سرقت باستانی را آشکار می‌کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T11:28:30+00:00",
+      "published_epoch": 1797161310,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "329afe0c0a4261d4",
+      "title": "ترامپ: مطمئن هستم پوتین مانع تشدید جنگ اوکراین خواهد شد",
+      "link": "https://parsi.euronews.com/2026/12/13/trump-im-confident-putin-will-prevent-escalation-of-the-ukraine-war",
+      "summary": "ترامپ همچنین اعلام کرد که ولادیمیر پوتین قرار است به صورت مجازی در نشست آتی سران گروه ۲۰ در میامی، شرکت کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T11:23:44+00:00",
+      "published_epoch": 1797161024,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "129fc128e5da77d2",
+      "title": "اتحاد در رئال مادرید؛ مورینیو چگونه به صدای مشترک کهکشانی‌ها تبدیل شد؟",
+      "link": "https://www.iranintl.com/202612132838",
+      "summary": "ژوزه مورینیو، سرمربی رئال مادرید، برخلاف دو سرمربی پیشین این باشگاه، موفق شده است اعتماد مدیران، بازیکنان و هواداران را جلب کند و به چهره‌ای محوری در ساختار باشگاه تبدیل شود.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T11:22:31+00:00",
+      "published_epoch": 1797160951,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/809be76a188942492265c803078c525d90789378-3829x2690.jpg?rect=0,343,3829,2004&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/845e47f519e697e6.jpg"
+    },
+    {
+      "hash": "65547f1d81915c5c",
+      "title": "دانشگاه‌های ایران ممکن است به‌دلیل بحران انرژی تا پایان نیمسال تعطیل بمانند",
+      "link": "https://www.iranintl.com/202612133470",
+      "summary": "حسین سیمایی صراف، وزیر علوم، تحقیقات و فناوری، از احتمال ادامه برگزاری مجازی کلاس‌های دانشگاه‌ها تا پایان نیمسال تحصیلی به‌دلیل کمبود انرژی خبر داد. این در حالی است که تخلیه اجباری خوابگاه‌ها و محرومیت از آموزش حضوری، اعتراض دانشجویان را در دانشگاه‌های مختلف ایران برانگیخته است.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T11:11:00+00:00",
+      "published_epoch": 1797160260,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/6d03a671d17ae6e3906cf252f05660ac03d50b28-800x600.jpg?rect=0,91,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/fb6e9f076d0234dd.jpg"
+    },
+    {
+      "hash": "c82b92670b3f265e",
+      "title": "مجله خبری| ۲۲ آذر ۱۴۰۵ (۱۳ دسامبر ۲۰۲۶) - نیم‌روزی",
+      "link": "https://parsi.euronews.com/video/2026/12/13/mglh-khbri-athr-dsambr-nimrozi",
+      "summary": "آخرین تحولات اروپا و جهان را دنبال کنید ۲۲ آذر ۱۴۰۵ (۱۳ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T11:00:47+00:00",
+      "published_epoch": 1797159647,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "aedc75927f71d29b",
+      "title": "آخرین آمار حوادث برای شناورها در آب‌های خلیج فارس؛ سپاه: سه نفتکش در تنگه هرمز با برخورد به مین منفجر شدند",
+      "link": "https://parsi.euronews.com/2026/12/13/incident-statistics-vessels-persian-gulf-irgcoil-tankers-strait-of-hormuz",
+      "summary": "سپاه پاسداران انقلاب اسلامی ایران روز یکشنبه ۱۳ دسامبر اعلام کرد که از شنبه شب تاکنون، سه «نفت‌کش متخلف» در پی برخورد با مین‌های دریایی در تنگه هرمز، منفجر و دچار آتش‌سوزی شده‌اند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T10:55:23+00:00",
+      "published_epoch": 1797159323,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "27fcfd6ce10c291d",
+      "title": "یه بخشی که همه اکثرا توش مشکل دارن طراحی معماری اون چیزی که میخوان پیادش کنن هستش",
+      "link": "https://t.me/Linuxor/6597",
+      "summary": "یه بخشی که همه اکثرا توش مشکل دارن طراحی معماری اون چیزی که میخوان پیادش کنن هستش\nبه نظرم چون نتیجه ای مفیدی در ابتدا مشاهده نمیشه همه دوست دارن این مرحله رو سریع بگذرونن اما وای بحال اون پروژه ای که معماریش بد چیده شده باشه بسیار خانمان سوزه!\n\nبدترین مرحله اونجاست که تیم توسعه‌دهنده دیگه از تغییر دادن کد می‌ترسه، چون نمی‌دونه دست زدن به یه قسمت چه فاجعه‌ای جای دیگه ایجاد می‌کنه! 😂 \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-13T10:54:51+00:00",
+      "published_epoch": 1797159291,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b0d29ef4f84cbcc8",
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ \n Comments URL: https://news.ycombinator.com/item?id=50874752 \n Points: 26 \n # Comments: 19",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T10:33:27+00:00",
+      "published_epoch": 1797158007,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "03c54671f0e956f6",
+      "title": "این قابل تنظیم ترین پنل برای ساخت لیکویید گلسه، با Astra 6.3 ساخته شده، در نهایت کدش یا حتی عکس و فیلمش هم بهتون میده",
+      "link": "https://t.me/Linuxor/6596",
+      "summary": "این قابل تنظیم ترین پنل برای ساخت لیکویید گلسه، با Astra 6.3 ساخته شده، در نهایت کدش یا حتی عکس و فیلمش هم بهتون میده\n\n amirmushich.com/lab/liquid-glass \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-13T10:30:10+00:00",
+      "published_epoch": 1797157810,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/g3XyDiOh-hMTXM5zlA_ce0VYoRVjawjCiOnTIy7SCxWqWQKgDPn3ts1_7mQrRp9i2qGQ71WU2PaDe5yd_5F-PIOjZHo5QUzCiSWLTdeQiDyy4FMry2JqGf62NhiGDCO3Vk0-ZpEhGwspZxn9D-ft6ZlmxnY41yF3g2T9mLcVrI5-Hleieb66Ne8LjsA0jfbRsE6riFIxQahdYOnI-dcmgCoKV47Rz5y_iCYQ6aH9zWtmHJYC-j6lNK7Ovej-1SOsJsUFt_-wxdOXvgKyqq6ydWyXVeIC4jnuto94UvcoVyt0MEOfjW3kJNvnwldAWeCgbAGoMcx94g54gMfviXTJ6w"
+      ],
+      "local_media_path": "media/2026-12-13/2fba4ed67fb22d93.jpg"
+    },
+    {
+      "hash": "51f2039e570b49d4",
+      "title": "اردوگاه حزب دموکرات کردستان ایران پس از سفر عراقچی به اربیل هدف حمله پهپادی قرار گرفت",
+      "link": "https://www.iranintl.com/202612135064",
+      "summary": "چند روز پس از سفر عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، به عراق و دیدار او با مقام‌های دولت مرکزی و اقلیم کردستان، اردوگاه محل سکونت خانواده‌های اعضای حزب دموکرات کردستان ایران در نزدیکی اربیل هدف حمله پهپادی قرار گرفت.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T10:30:00+00:00",
+      "published_epoch": 1797157800,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/8d6befa5b012260cb9863b3b6f585c830880fcbb-589x1046.jpg?rect=0,384,589,308&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/48007705b7b05ccc.jpg"
+    },
+    {
+      "hash": "a7255531e794b538",
+      "title": "ترامپ: پوتین به صورت مجازی در نشست گروه ۲۰ شرکت می‌کند",
+      "link": "https://www.dw.com/fa-ir/ترامپ-پوتین-به-صورت-مجازی-در-نشست-گروه-۲۰-شرکت-می‌کند/a-80211844?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "دونالد ترامپ می‌گوید، ولادیمیر پوتین در نشست سران گروه ۲۰ در میامی آمریکا به صورت مجازی شرکت می‌کند. ولودیمیر زلنسکی، رئیس‌ جمهور اوکراین، به این نشست هفته دعوت نشده است. جنگ اوکراین یکی از محورهای گفت‌وگوهاست.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T10:18:00+00:00",
+      "published_epoch": 1797157080,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b0a187c4a40665d8",
+      "title": "پس از حواشی دیدار با فجر در شیراز؛ محمدرضا زنوزی از مدیریت تراکتور کناره‌گیری کرد",
+      "link": "https://www.iranintl.com/202612131885",
+      "summary": "محمدرضا زنوزی، مالک باشگاه تراکتور، در پی حواشی دیدار این تیم مقابل فجر سپاسی شیراز، با انتشار بیانیه‌ای از کناره‌گیری خود از مسئولیت اجرایی و مدیریتی باشگاه خبر داد و اعلام کرد اداره تراکتور را به استانداری آذربایجان شرقی واگذار می‌کند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T09:54:53+00:00",
+      "published_epoch": 1797155693,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/1fac5568b3e0ffdb97f21aea799bf9a1d2b0973b-2000x1329.jpg?rect=255,248,1745,913&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-13/e0671f7e199dff67.jpg"
+    },
+    {
+      "hash": "1e70002c8bfe43b2",
+      "title": "Separatist Moldovan region voting for new leader - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2tfVWJ2X2ZzSzhheGduUm50UHNkWExjR0l5YjRJbWhZUjRyWmVKV3hPa2l6Yl9yNGE5dUoxZHV3UUxKOGprTk9DZmxkcUxKeE9heWE2T19XcjlSY0s0VlU3WGdSaFNvSC1WNkQ5T25IU3Y0UWZRMy1tRkYwdWpoVjd0Q2YzWmoyeW5qNGJMZw?oc=5",
+      "summary": "Separatist Moldovan region voting for new leader    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T09:52:56+00:00",
+      "published_epoch": 1797155576,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "981563d7ecfa1d94",
+      "title": "پوچتینو در میانه بحران منچستریونایتد؛ فرصت قدرت‌نمایی در جدال هواداران و مالکان",
+      "link": "https://www.iranintl.com/202612130813",
+      "summary": "پوچتینو، سرمربی منچستریونایتد، کمتر از یک ماه پس از آغاز کار خود در این باشگاه، با چالشی فراتر از مسائل فنی مواجه شد. تونی پولیس، سرمربی پیشین استوک سیتی، در یادداشتی برای بی‌بی‌سی به بررسی اختلاف میان هواداران و مالکان منچستریونایتد و فرصت‌های پیش روی سرمربی آرژانتینی پرداخت.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T09:36:22+00:00",
+      "published_epoch": 1797154582,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/da9bdced37e64b0c41797493c55efa5f9638ad8c-5661x3825.jpg?rect=0,432,5661,2963&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "ed1d6b2bafde9e99",
+      "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+      "summary": "Canada, India clinch trade deal with farm tariff concessions, investment pledges    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T09:27:27+00:00",
+      "published_epoch": 1797154047,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b50dc67e9fab8dfb",
+      "title": "Britain's Burnham heads to G20 with ambitious AI aims - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+      "summary": "Britain's Burnham heads to G20 with ambitious AI aims    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T09:24:56+00:00",
+      "published_epoch": 1797153896,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "058b87f58b855e5b",
+      "title": "ببینید اینکه یه دامنه بزارید و ببینید وصل میشه و یا پینگ میده ملاک نیست اصلا باید تست اپلود مثلا از",
+      "link": "https://t.me/patt_channel_x/259",
+      "summary": "ببینید اینکه یه دامنه بزارید و ببینید وصل میشه و یا پینگ میده ملاک نیست اصلا باید تست اپلود مثلا از \n https://testmy.net/upload \n\nبگیرید و ببینید آپلودتون اکی هست یا نه.\n\nکلا جمع بندی راه‌های اتصال رایگان عمومی رو یه بار به اختصار توضیح میدم ولی تو عصر AI این کارهای بی فایدشون نتیجه ای نداره بیشتر الان مشکل رفع تحریمه که از اون ور ip های رفع تحریم داره به شدت محدود میشه.",
+      "source_id": "tg_patt_channel_x",
+      "source_name": "@patt_channel_x",
+      "source_name_fa": "@patt_channel_x (کانال پترنی‌ها)",
+      "category": "telegram",
+      "published_at": "2026-12-13T09:16:55+00:00",
+      "published_epoch": 1797153415,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "98be97cf6e8c0679",
+      "title": "Judge deals blow to Trump's Washington golf course project - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
+      "summary": "Judge deals blow to Trump's Washington golf course project    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T09:10:23+00:00",
+      "published_epoch": 1797153023,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "44b3296f189923ac",
+      "title": "فایننشال تایمز: آیزنکوت ممکن است به‌جای جنگ گسترده با ایران به عملیات مخفی روی آورد",
+      "link": "https://www.iranintl.com/202612134277",
+      "summary": "روزنامه فایننشال تایمز گزارش داد گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، برخلاف بنیامین نتانیاهو، تغییر حکومت ایران از طریق جنگ را هدفی دست‌یافتنی نمی‌داند و ممکن است برای مقابله با برنامه هسته‌ای جمهوری اسلامی به عملیات مخفی و اطلاعاتی روی آورد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "published_epoch": 1797152400,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/62ba6d1c29afdac19b607032580c943ec1a83b29-800x533.jpg?rect=20,54,780,408&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "777654ae7fe3ac95",
+      "title": "چشم‌انداز قیمت طلا در سال ۲۰۲۷؛ گران‌تر می‌شود یا ارزان‌تر؟",
+      "link": "https://parsi.euronews.com/2026/12/13/gold-price-in-2027-can-we-hope-for-a-return-to-an-upward-trend",
+      "summary": "قیمت طلا پس از ثبت رکوردهای تاریخی در سال ۲۰۲۶، در ماه‌های پایانی سال با افت شدیدی روبه‌رو شد. بهای این فلز گران‌بها تا پایان ماه نوامبر، در مقایسه با ابتدای سال، حدود ۱۶ درصد کاهش یافت.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T08:58:37+00:00",
+      "published_epoch": 1797152317,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "10b3443ea13687ee",
+      "title": "بازی موش و گربه :",
+      "link": "https://t.me/patt_channel_x/258",
+      "summary": "بازی موش و گربه :\n\nMasque-h2 Irancell firewall: chatgpt.com \n\nMasque-h2 MCI firewall: grok.com",
+      "source_id": "tg_patt_channel_x",
+      "source_name": "@patt_channel_x",
+      "source_name_fa": "@patt_channel_x (کانال پترنی‌ها)",
+      "category": "telegram",
+      "published_at": "2026-12-13T08:58:35+00:00",
+      "published_epoch": 1797152315,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "3400fce38c3db652",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html \n Comments URL: https://news.ycombinator.com/item?id=50874099 \n Points: 19 \n # Comments: 0",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T08:54:24+00:00",
+      "published_epoch": 1797152064,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "c5a989425db26880",
+      "title": "بیش از ۱۰۰هزار نفر علیه حزب آلترناتیو برای آلمان تظاهرات کردند",
+      "link": "https://www.dw.com/fa-ir/بیش-از-۱۰۰هزار-نفر-علیه-حزب-آلترناتیو-برای-آلمان-تظاهرات-کردند/a-80211493?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "انتخاب اولریش زیگموند از حزب راست‌ افراطی آلترناتیو برای آلمان برای ریاست دولت ایالتی زاکسن‌ـ‌آنهالت ده‌ها هزار نفر را به خیابان‌های این کشور کشاند. آن‌ها خواستار قطع همکاری با این حزب و آغاز روند ممنوعیت فعالیت آن شدند.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T08:54:00+00:00",
+      "published_epoch": 1797152040,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b87a87d2f8cd3c6f",
+      "title": "کاهش وابستگی به آمریکا؛ اروپا ۱۰ میلیارد یورو برای اعزام فضانوردان و اکتشاف ماه سرمایه‌گذاری می‌کند",
+      "link": "https://parsi.euronews.com/2026/12/13/ten-billion-to-conquer-the-moon-europe-prepares-its-race-to-space",
+      "summary": "آژانس فضایی اروپا (ESA) در تلاش است با سرمایه‌گذاری حدود ۱۰ میلیارد یورویی طی یک دهه آینده، توانایی مستقل این قاره برای اعزام فضانوردان به فضا و بازگرداندن ایمن آن‌ها به زمین را ممکن کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T08:48:23+00:00",
+      "published_epoch": 1797151703,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "0799ed807c6361e2",
+      "title": "تظاهرات موافقان و مخالفان دولت جدید اسرائیل تل‌آویو را فرا گرفت",
+      "link": "https://parsi.euronews.com/2026/12/13/demonstrations-for-and-against-the-new-israeli-government-sweep-tel-aviv",
+      "summary": "هزاران نفر روز شنبه در دو تجمع جداگانه در تل‌آویو، در حمایت از دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت و در مخالفت با آن شرکت کردند. این اعتراض‌ها که در دومین روز کامل فعالیت دولت جدید برگزار شد، به درگیری میان معترضان و نیروهای پلیس انجامید.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T08:39:37+00:00",
+      "published_epoch": 1797151177,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "8a7cc9f03992ee28",
+      "title": "🔳 نگارش فیلمنامه Bad Boys 5 با کمک هوش مصنوعی در کمتر از یک ماه انجام شد",
+      "link": "https://t.me/MatinSenPaii/6090",
+      "summary": "🔳 نگارش فیلمنامه Bad Boys 5 با کمک هوش مصنوعی در کمتر از یک ماه انجام شد",
+      "source_id": "tg_MatinSenPaii",
+      "source_name": "@MatinSenPaii",
+      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
+      "category": "telegram",
+      "published_at": "2026-12-13T08:23:01+00:00",
+      "published_epoch": 1797150181,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "27d00f61e3fbc4ac",
+      "title": "Tiger that escaped Indian zoo safely recaptured, minister says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
+      "summary": "Tiger that escaped Indian zoo safely recaptured, minister says    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T08:20:02+00:00",
+      "published_epoch": 1797150002,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "11bae2a3e8d4bbe9",
+      "title": "بحران انرژی در ایران؛ گاز ایران‌مال، پالادیوم و ۵۰ مرکز آموزشی تهران قطع شد",
+      "link": "https://www.radiofarda.com/a/33918837.html",
+      "summary": "در ادامه تشدید بحران تأمین انرژی در ایران، مدیرعامل شرکت گاز استان تهران از قطع گاز دو مرکز بزرگ تجاری ایران‌مال و پالادیوم و همچنین چهار دانشگاه و ۴۶ مدرسه در پایتخت خبر داد.\nعلیرضا اعوانی روز یکشنبه ۲۲ آذر در گفت‌وگو با رسانه‌های داخلی، علت قطع گاز این دو مرکز تجاری را «رعایت نکردن دستورالعمل‌های مدیریت مصرف گاز» اعلام کرد و گفت تاکنون بیش از دو هزار و ۷۰۰ مورد بازرسی از مراکز تجاری انجام شده اس...",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-13T07:54:16+00:00",
+      "published_epoch": 1797148456,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/BA3AA702-EF2A-45E6-9853-893546409CBD_w800_h450.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "478f2a22dc57903a",
+      "title": "انفجار مرگبار در کارخانه مواد منفجره؛ صربستان سه روز عزای عمومی اعلام کرد",
+      "link": "https://parsi.euronews.com/2026/12/13/deadly-explosion-at-explosives-factory-serbia-declares-three-days-of-national-mourning",
+      "summary": "علت انفجار هنوز مشخص نشده است. وزیر دفاع دولت موقت، براتیسلاو گاشیچ، گفت که احتمال «خرابکاری» را منتفی نمی‌داند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T07:12:53+00:00",
+      "published_epoch": 1797145973,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "a29183af3a98ecd3",
+      "title": "سرطان روده و لوزالمعده؛ امید تازه در درمان به روایت رئیس انکولوژی شاریته",
+      "link": "https://parsi.euronews.com/2026/12/13/hope-for-bowel-and-pancreatic-cancer-what-the-head-of-charite-oncology-says",
+      "summary": "رئیس بخش انکولوژی بیمارستان برلینر شاریته از موفقیت‌ها در درمان تومورهای سرطانی تهاجمی گزارش می‌دهد و پروفسور سباستیان شتینتسینگ توضیح می‌دهد بیماران چه باید انجام دهند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T07:06:25+00:00",
+      "published_epoch": 1797145585,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "3f354805622f1884",
+      "title": "چت‌جی‌پی‌تی در مرگ دو نوجوان چه نقشی داشت؟ هشدار پزشکان درباره خطرات هوش مصنوعی",
+      "link": "https://www.bbc.com/persian/articles/cje394w3kd4yo?at_medium=RSS&at_campaign=rss",
+      "summary": "پزشکان ارشد درباره استفاده مردم از هوش مصنوعی برای دریافت توصیه‌های مربوط به سلامت جسمی یا روانی هشدار داده و از «نگرانی‌های جدی» خود در این زمینه سخن گفته‌اند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T06:55:34+00:00",
+      "published_epoch": 1797144934,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "0c76da7b77f382f2",
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk \n Comments URL: https://news.ycombinator.com/item?id=50873458 \n Points: 51 \n # Comments: 24",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T06:54:47+00:00",
+      "published_epoch": 1797144887,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "010fba83127e6c2b",
+      "title": "وزیر کار در سمت خود ابقا شد؛ فشارها بر دولت پزشکیان ادامه دارد",
+      "link": "https://www.radiofarda.com/a/33918820.html",
+      "summary": "به گزارش ایسنا، استیضاح وزیر کار ایران با ۱۴۴ رای مخالف و ۱۱۶ رای موافق از مجموع ۲۷۷ نماینده حاضر رأی نیاورد.",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-13T06:49:16+00:00",
+      "published_epoch": 1797144556,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/0602bc10-d47d-4988-a033-243b3f7af2b0_w800_h450.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "cef3ad0c5fd550ff",
+      "title": "تظاهرات مخالفان دولت جدید اسرائیل در تل‌آویو به درگیری با پلیس انجامید",
+      "link": "https://www.radiofarda.com/a/33918817.html",
+      "summary": "هزاران تن از موافقان و مخالفان دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت، شامگاه شنبه ۲۱ آذر در تل‌آویو تظاهرات کردند که به درگیری مخالفان دولت با پلیس و بازداشت دست‌کم ۱۶ نفر انجامید.\nبه گزارش خبرگزاری فرانسه، صدها تن از هواداران بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، یکی از بزرگراه‌های اصلی تل‌آویو را مسدود کردند و پلیس برای متفرق کردن آنان از خودروهای آب‌پاش استفاده کرد. چهار مأمور پلیس ...",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-13T06:23:34+00:00",
+      "published_epoch": 1797143014,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/19e58253-78eb-47e7-9645-0694dae84d83_w800_h450.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "02721ddcb8cbb6ab",
+      "title": "بحران انرژی؛ گاز دو مرکز خرید و ده‌ها نهاد آموزشی در تهران قطع شد",
+      "link": "https://www.dw.com/fa-ir/بحران-انرژی؛-گاز-دو-مرکز-خرید-و-ده‌ها-نهاد-آموزشی-در-تهران-قطع-شد/live-80211047?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "مدیرعامل شرکت گاز استان تهران از قطع شدن گاز دو مجتمع تجاری \"ایران‌مال\" و \"پالادیوم\" به دلیل \"رعایت نکردن الزام‌های مدیریت مصرف گاز\" خبر داد. علیرضا اعوانی گفت که گاز چهار دانشگاه و ۴۶ مدرسه نیز قطع شدند.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T06:20:00+00:00",
+      "published_epoch": 1797142800,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "9802c1934af4a80b",
+      "title": "شمع‌های حنوکا در دوحه روشن شد؛ درباره جامعه یهودیان قطر چه می‌دانیم؟",
+      "link": "https://www.bbc.com/persian/articles/cqvg2x1942k5o?at_medium=RSS&at_campaign=rss",
+      "summary": "جامعه یهودیان قطر برای نخستین بار مراسمی عمومی برای روشن کردن شمع‌های عید حنوکا برگزار کرد؛ اقدامی که نشان‌دهنده تغییر در نحوه برگزاری برخی مراسم مذهبی این جامعه است که پیش‌تر به صورت خصوصی انجام می‌شدند، اما اکنون در انظار عمومی برگزار می‌شوند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T05:24:19+00:00",
+      "published_epoch": 1797139459,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bf8/live/cf5c0360-f587-11f1-9a25-eb54c6bfc352.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "6723442511371583",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary": "Article URL: https://safe-c-project.github.io/ \n Comments URL: https://news.ycombinator.com/item?id=50873078 \n Points: 206 \n # Comments: 109",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T05:21:47+00:00",
+      "published_epoch": 1797139307,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "6ecf9bb050e5df4b",
+      "title": "به گزارش شبکه خبری «آی۲۴»، تجمع اعتراضی در تل‌آویو علیه دولت جدید اسرائیل به ریاست گادی آیزنکوت، شنبه‌شب ۲۱ آذر به درگیر...",
+      "link": "https://t.me/VahidOnline/79449",
+      "summary": "به گزارش شبکه خبری «آی۲۴»، تجمع اعتراضی در تل‌آویو علیه دولت جدید اسرائیل به ریاست گادی آیزنکوت، شنبه‌شب ۲۱ آذر به درگیری با نیروهای پلیس و بازداشت ۳۰ معترض منجر شد. به گفته پلیس اسرائیل، ماموران برای متفرق کردن معترضانی که بزرگراه ایالون را مسدود کرده بودند از ماشین‌های آب‌پاش استفاده کردند و در جریان این درگیری‌ها چهار مامور پلیس زخمی و به مراکز درمانی منتقل شدند. تصاویر منتشرشده همچنین نشان می‌دهد ایتامار بن‌گویر، وزیر پیشین امنیت ملی اسرائیل که در این تجمع سخنرانی کرده بود، با نیروهای پلیس درگیر شده است. همزمان بنیامین نتانیاهو با حمایت از این تظاهرات، دولت جدید اسرائیل را «خطرناک‌ترین دولت در تاریخ این کشور» توصیف کرد و گفت: «تازه شروع کرده‌ایم. به انبوه مردم اسرائیل که امروز به خیابان آمدند افتخار می‌کنم. امشب مبارزه برای بازگرداندن کشور اسرائیل به ملت یهود و شرکای وفادارش آغاز شد.»\n@ VahidOOnLine \n\n 📡 @VahidOnline",
+      "source_id": "tg_VahidOnline",
+      "source_name": "@VahidOnline",
+      "source_name_fa": "@VahidOnline (وحید آنلاین)",
+      "category": "telegram",
+      "published_at": "2026-12-13T05:05:44+00:00",
+      "published_epoch": 1797138344,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/aU3xdpKPsooTFO2p9tduFrYPOEiykXZx57J9yIU9FdNe_7ussKfh8CYfc9r1VH5ga8aOoGWO68k-bi7a7W108xcQ4Bf1UvS0xXe8Uq1URILwr2uA0cWG1W7Mjsg49Q9-MBNSqnHiFuYCxrAco9w-NG4RCxts8VjKFvEWxwjlcEyq_eVQML3k0nm2BOB8CCCY2hkBVK14kjrpXxqcvy8kvohBTAVA58sRTnXJKAh8M_7MpaZ_mqVrRinD8kIqNlZ-puQHarvDi1a3He72jBKQkCeffaxpQOV1ZOTMW9o52sCY0mhemyGKij5Wc3KqneB1DseTOcfJM7OYJsgL6pEZKQ.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "4125364ae56855f9",
+      "title": "OriDomi – fold the DOM like paper",
+      "link": "https://oridomi.dmotz.net/",
+      "summary": "Article URL: https://oridomi.dmotz.net/ \n Comments URL: https://news.ycombinator.com/item?id=50873021 \n Points: 48 \n # Comments: 6",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T05:05:25+00:00",
+      "published_epoch": 1797138325,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "1267e850ac8e7740",
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "summary": "Article URL: https://www.mattmontag.com/music/nokia-chippy-soundbank \n Comments URL: https://news.ycombinator.com/item?id=50872944 \n Points: 39 \n # Comments: 5",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T04:45:55+00:00",
+      "published_epoch": 1797137155,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "ce6040cfb7f1b1f1",
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "summary": "Article URL: https://github.com/rokartur/rscode \n Comments URL: https://news.ycombinator.com/item?id=50872936 \n Points: 90 \n # Comments: 55",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T04:45:00+00:00",
+      "published_epoch": 1797137100,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "e0d0662f948a2903",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md \n Comments URL: https://news.ycombinator.com/item?id=50872883 \n Points: 116 \n # Comments: 8",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T04:34:55+00:00",
+      "published_epoch": 1797136495,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "625b4eef8d28f76d",
+      "title": "Ask HN: What are you optimistic about?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) \n\n Comments URL: https://news.ycombinator.com/item?id=50872798 \n Points: 232 \n # Comments: 440",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-13T04:16:47+00:00",
+      "published_epoch": 1797135407,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "70c8b6b75b01cad6",
+      "title": "ویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت",
+      "link": "https://t.me/MatinSenPaii/6089",
+      "summary": "ویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت \n\nیه نفر ویدئوی فوتبال مصر و آرژانتین رو داده به مدل و گفته آنالیز کن مشکل از کجا بوده که گل خوردن؛ مدل هم این ویدیوی کامل رو ساخته: بازیکن‌ها رو ردیابی می‌کنه، اسمشون رو می‌نویسه، مسیر حرکت و پاس رو با فلش نشون می‌ده و لحظه‌ی گل رو باز می‌کنه.\n\n ایمان عزیز که این رو توییت کرده می‌گه انتظار انفجار یوتیوب و اینستاگرام رو داشته باشید؛ یعنی همین سبک آنالیز ویدیویی که تا دیروز کار تیم آنالیز بود، حالا با یه پرامپت درمیاد.\n\n 🙂 منبع \n 🙂 t.me/MatinSenPaii",
+      "source_id": "tg_MatinSenPaii",
+      "source_name": "@MatinSenPaii",
+      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
+      "category": "telegram",
+      "published_at": "2026-12-13T04:05:09+00:00",
+      "published_epoch": 1797134709,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn1.telesco.pe/file/Ta4NdcoHiE7if2adff95yKKfYWzshbQ2jhsb6yiGpnlgdyphS15X6_Z1GqgDT87OqCjzyHH8YCIgzacfooOu5PEWyJxMqriUh6kNLKRSVXqI_wHJRJxKAB5kZCs8LtJ52XsH7HFz5xBFWremmFwwO2X2YTBiuZzyaykUGL3ZuOLjdY65dQM19Dal_ax3gA5vhUss6LeqZalKtySvfAv9KgKfIYCc7WVyN0DQUbWORdEp0Z10dep9mgvYTyldYK0E86-38qPfbl94DQpj0R0umPm14JaAGBsahfCkIpacxa35b1fT2yLRLq2XBAOmRDnGPXuygVnSE62sQdxHZX-K8A"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "968fcbf2cb67c893",
+      "title": "سه روز عزای عمومی در صربستان؛ انفجار در کارخانه تولید مهمات ۱۱ کشته و بیش از ۱۸۰۰ زخمی به جا گذاشت",
+      "link": "https://www.bbc.com/persian/articles/cv0l35724dlwo?at_medium=RSS&at_campaign=rss",
+      "summary": "در پی انفجاری مهیب در یک کارخانه تولید مواد منفجره در منطقه مسکونی باریچ، در نزدیکی بلگراد، پایتخت صربستان، دست‌کم ۱۱ نفر کشته و بیش از هزار و ۶۰۰ نفر زخمی شده‌اند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T03:53:37+00:00",
+      "published_epoch": 1797134017,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/874b/live/dab01800-f631-11f1-bbc1-63997c6f5d9c.png"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "5095eeeb5ee86ac8",
+      "title": "حساب‌هایتان را قفل کنید 🔐",
+      "link": "https://t.me/Rostamchannel/8587",
+      "summary": "حساب‌هایتان را قفل کنید 🔐 \n\nیک رمز لو رفته یا یک کد پیامکی کافی است تا تلگرام، واتس‌اپ یا اینستاگرامتان دست دیگری بیفتد. اپراتورهای موبایل در ایران زیر نظر حکومت‌اند و کد پیامکی همیشه فقط به دست شما نمی‌رسد. با این ۵ قدم، در ۱۵ دقیقه یک قفل دوم روی حساب‌هایتان بگذارید:\n\n۱. رمز بلند و یکتا: دست‌کم ۱۵ نویسه، چند کلمهٔ بی‌ربط، و برای هر حساب یک رمز جدا. رمزها را در یک اپ آفلاین مثل KeePassXC یا KeePassDX نگه دارید.\n۲. تأیید دومرحله‌ای:\nتلگرام: تنظیمات ← حریم خصوصی و امنیت ← تأیید دومرحله‌ای\nواتس‌اپ: تنظیمات ← حساب کاربری ← تأیید دومرحله‌ای\n۳. اپ کد به‌جای پیامک: Aegis یا 2FAS را نصب کنید و در اینستاگرام از مرکز حساب‌ها ← رمز عبور و امنیت ← احراز هویت دومرحله‌ای، «اپ احراز هویت» را انتخاب کنید. کدهای پشتیبان را روی کاغذ بنویسید.\n۴. فریب نخورید: کد ورود را به هیچ‌کس ندهید و لینک پیامک‌های «ابلاغیه»، «یارانه» و «جایزه» را باز نکنید. اپ و فیلترشکن را فقط از منبع رسمی بگیرید.\n۵. دستگاه‌های ناشناس را بیرون کنید: تلگرام ← تنظیمات ← دستگاه‌ها، و گوشی و اپ‌ها را به‌روز نگه دارید.\n\nاین پست را ذخیره کنید و برای خانواده و دوستانتان بفرستید.\nپرسش دارید؟ t.me/rostamsupport یا دایرکت همین صفحه\n\nجریان آزاد اطلاعات حق همه است.",
+      "source_id": "tg_Rostamchannel",
+      "source_name": "@Rostamchannel",
+      "source_name_fa": "@Rostamchannel (کانال رستم (دور زدن فیلترینگ))",
+      "category": "telegram",
+      "published_at": "2026-12-13T03:24:51+00:00",
+      "published_epoch": 1797132291,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn5.telesco.pe/file/VQf5N7zaTSOsKuatfo45TwjvO0GpiIxEGH_0LLikIVF-kX3mNY-0XBYYpy46G-5oRqVdR-3XeBM9Pk-PUR2ix5GEb2ex9MqvidAyeW_0KtsdaHXlFV-Nr4MNjGAs1-67fPBrh49KJmOG4P6GBS7qATDxGf1dg2BCM00kcgaxh_oQu-edMTrp9TQnrnL03MJjFjwWPPp6mZk75lf-SRqGoSA3dLiuUxypGkwWPCq2OU8PYGR9OwuxvQ5kDa9CUgLS9bIvX2Mz0hmr1mztiFeJNQa1DZfw8tTcqB6zVCS6Qwxnh_iGDLdPnbCa3DHgD-AZF1LB9Rn8Ot7PBKZy4P0Lig.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "2212ad272dac1b56",
+      "title": "Ohio State’s Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1Z5TzlBWW5SWEkzRVk1aWNhRHlYSXhCaEdlVGFFSjJWWU1VYVBCWTQ5SGtNVEQ5eUJXS2lmQVBNVFA2REtXeTBvQVdmcWlYbm90WF94cXhaSDE3Q2R3Wkd4ZnBKOTBNS1FWZzZyNmVMQjNJWmlwMWlXRnloVDJWUldpektBM3MwYzFFZXEtVFdnWEV5aThYaERR?oc=5",
+      "summary": "Ohio State’s Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy    AP News",
+      "source_id": "ap_news_wire",
+      "source_name": "AP News Wire",
+      "source_name_fa": "اسوشیتد پرس",
+      "category": "wire",
+      "published_at": "2026-12-13T03:14:00+00:00",
+      "published_epoch": 1797131640,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "eeaebb2b34713dd6",
+      "title": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly shooting - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2ZRWWtwVC0zTEFnWWtOTWJndXpPTjBQU3ppLUpYV24xc1Vja0V1RnBJYUJOd0tnN1NsQ0pjZzk4dWloblM2bnZub3k0RlJfVW0xRWhYejBCczM3bXFNRV9TMUVTenNQbUlPeEthdTZseWJiUTVMT00tTE9wamNNemozZWZTSlBNYXdqWFJlaDZXTEFVOUY5dUZNWXlhOGNmSk5kZFhoN0VBZGdDYnJMeWxKaEl2T1ZILXNv?oc=5",
+      "summary": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly shooting    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T03:08:09+00:00",
+      "published_epoch": 1797131289,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "dfac23ef72c54b00",
+      "title": "📅 برنامه‌های رستم مدیا | یکشنبه ۲۲ آذر:",
+      "link": "https://t.me/Rostamchannel/8586",
+      "summary": "📅 برنامه‌های رستم مدیا | یکشنبه ۲۲ آذر:\n\nکتاب یک سال در میان ایرانیان\nهنر مرزبندی، پیش نیاز داشتن روابط سالم\nبا خشم و حسرت به گذشته نگاه نکنید\nجهان چگونه مدرن شد\nمستند سریالی جفری اپستین\nهمه رئیس‌جمهورهای آمریکا در ۹۰ دقیقه\nخلاصه اخبار وب‌سایت‌های خبری\n\n 👨‍💻 تیم پشتیبانی رستم‌مدیا آماده پاسخ‌گویی به سوالات شماست.\n\n @rostamsupport \n\n 💻 نسخه ویندوز نرم‌افزار \n 📱 نسخه اندروید نرم‌افزار",
+      "source_id": "tg_Rostamchannel",
+      "source_name": "@Rostamchannel",
+      "source_name_fa": "@Rostamchannel (کانال رستم (دور زدن فیلترینگ))",
+      "category": "telegram",
+      "published_at": "2026-12-13T02:49:17+00:00",
+      "published_epoch": 1797130157,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn1.telesco.pe/file/QjdDdjVcPMb8LHLQChdJoa-Y1v7oyAazG365vJkKjWAfApkOpr1OBKM3dtutYZ5OzRQFKRmIk5VpcVdKqBu0pYJNqxEz04dio2U5-gmtnlodhm5_TF-u5D3zxprxVI5H292WTCqiyUNrFeEA0tMhSGWsAgokCeHAtMvovl12r2tzNQulVl-x0tbtgTY3ZD9oO0ZCHAR2CTiGbZXd5ilPfXdp-GIYBuBs5iugsheJ1li8Hw2qMIp34-oz8EfT7VLMSmRNBmsqsm9iLAbXet3lXxk5_IMhxX8A1zggHNkooQgtt1lx82nNUd9jrvMzUOH5sNM0nIJ_XB3v22rP8rkNug.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "1a2893a7249802a3",
+      "title": "صدها هزار نفر در سراسر آمریکا در اعتراض به قتل یک مهاجر چینی تظاهرات کردند",
+      "link": "https://www.bbc.com/persian/articles/cq62p91y0yk9o?at_medium=RSS&at_campaign=rss",
+      "summary": "صدها هزار نفر در سراسر آمریکا در اعتراض به قتل یک سرآشپز مهاجر چینی در جریان حمله‌ای در متروی نیویورک راهپیمایی کردند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T01:13:40+00:00",
+      "published_epoch": 1797124420,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a93/live/b911c8b0-f690-11f1-a177-cdd300155b36.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "d37efccd579da5df",
+      "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+      "summary": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770    AP News",
+      "source_id": "ap_news_wire",
+      "source_name": "AP News Wire",
+      "source_name_fa": "اسوشیتد پرس",
+      "category": "wire",
+      "published_at": "2026-12-13T01:03:00+00:00",
+      "published_epoch": 1797123780,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "ae2bc25dc8d4cd0d",
+      "title": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5",
+      "summary": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-13T00:08:32+00:00",
+      "published_epoch": 1797120512,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "00369c34447798d5",
+      "title": "خانه فضانوردان در ماه؛ ناسا چگونه برای زندگی انسان در ماه آماده می‌شود؟",
+      "link": "https://www.bbc.com/persian/articles/c6x29kdjj18zo?at_medium=RSS&at_campaign=rss",
+      "summary": "توافقی برای ساخت نخستین «خانه» فضانوردان در ایتالیا به دست آمده است؛ خانه‌ای که قرار است در پایگاه آینده ناسا در ماه مورد استفاده قرار گیرد. این پایگاه برای زندگی و انجام پژوهش‌های فضانوردان طراحی شده و قرار است به ماموریت‌های آینده اکتشاف در اعماق فضا نیز کمک کند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-13T00:05:54+00:00",
+      "published_epoch": 1797120354,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/092d/live/8e9e4990-f4a7-11f1-8a37-6ddfb44ce7fc.png"
+      ],
+      "local_media_path": null
     },
     {
       "hash": "0fba718de0747fd5",
@@ -134,55 +1257,6 @@
       "local_media_path": null
     },
     {
-      "hash": "b8db7a4c387e10f7",
-      "title": "Why JRR Tolkien never goes out of date",
-      "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date \n Comments URL: https://news.ycombinator.com/item?id=50870982 \n Points: 7 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T23:24:58+00:00",
-      "published_epoch": 1797117898,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "8b69ca8a1c399704",
-      "title": "زن‌کشی در کرمانشاه و اراک؛ پلیس یک مظنون را بازداشت کرد",
-      "link": "https://www.iranintl.com/202612120210",
-      "summary": "پلیس کرمانشاه اعلام کرد پس از کشته شدن سمیرا جلکاره، زن ۳۵ ساله، داماد او را بازداشت کرده است. در پرونده‌ای جداگانه در اراک، پلیس گفت بررسی‌های اولیه نشان می‌دهد مردی ۴۲ ساله همسرش را کشته و پس از اقدام به خودکشی در بیمارستان جان باخته است.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T23:09:45+00:00",
-      "published_epoch": 1797116985,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/c3f00d7acefb9ec5c586dfb5cf27a160fe33454c-768x512.webp?rect=0,55,768,402&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/d4134a662b893b0a.jpg"
-    },
-    {
-      "hash": "82057f18d726d2a5",
-      "title": "ویدیوهای منتشر‌شده نشان می‌دهد هزاران شهروند اسرائیل، شنبه ۲۱ آذر، در تل‌آویو در حمایت از دولت جدید گادی آیزنکوت تجمع کر...",
-      "link": "https://t.me/IranintlTV/371236",
-      "summary": "ویدیوهای منتشر‌شده نشان می‌دهد هزاران شهروند اسرائیل، شنبه ۲۱ آذر، در تل‌آویو در حمایت از دولت جدید گادی آیزنکوت تجمع کردند. هم‌زمان مخالفان دولت نیز به دعوت بنیامین نتانیاهو تجمع جداگانه‌ای برگزار کردند. آیزنکوت پیش‌تر با ۵۸ رای موافق، ۵۰ مخالف و ۱۱ ممتنع از کنست رای اعتماد گرفت.\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T23:05:13+00:00",
-      "published_epoch": 1797116713,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/c6SZg73LbKPLKB6RG0j10aD_ln9tB1X9WicRA5j6eKXUk0168hBwsdbYyZHDY0ADZV9zlkFVFYf3Buo8gAHnW2u9qOktcDm-a4403x384HIPGVhXBK_hIUpnFQ8_yRUzOcP5DxjxXMrRCOV1aBeRnrPtiDCViAoC_0axzcNxVZVyPbiiRW3YxZSJEzpsgJgHLnmzr5QkhjsMqaTBpCX7CwpvW-aoSjeBsO2-wRj5AnmocqOyuwOi2414ZA4xd_k7xvjwS7TYEKjgQiFzFWou14rcbUuBqATUxMJ41SEldT6uy8OhtT_GsR2eLhkQ_uB_9FXOfAuErcwiAYABJx-rCg"
-      ],
-      "local_media_path": "media/2026-12-12/f139eaa26226ffd7.jpg"
-    },
-    {
       "hash": "64a1194f8d0f6fc6",
       "title": "از شکست در کنست تا سودای بازگشت؛ نتانیاهو چه برنامه‌ای دارد؟",
       "link": "https://www.bbc.com/persian/articles/c3vg2qgn9vn4o?at_medium=RSS&at_campaign=rss",
@@ -197,124 +1271,13 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/42ea/live/07c7d590-f57d-11f1-a11e-7d1d67700488.png"
       ],
-      "local_media_path": "media/2026-12-12/07fb1d320f43b083.jpg"
-    },
-    {
-      "hash": "947610aea747c84c",
-      "title": "پا جای پای پدر؟ پیام مکتوب مجتبی خامنه‌ای: حاضر به قبول مرجعیت نیستم",
-      "link": "https://parsi.euronews.com/2026/12/13/following-fathers-footsteps-mojtaba-khamenei-written-message-not-accepting-marja-status",
-      "summary": "در پیامی مکتوب که روز شنبه به نام مجتبی خامنه‌ای منتشر شد، آمده است که او حاضر به پذیرش مرجعیت شیعه نیست. این پیام ۱۰ روز پس از آن منتشر شد که هیات رئیسه مجمع عمومی جامعه مدرسین حوزه علمیه قم مرجعیت او را اعلام کرد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T23:02:05+00:00",
-      "published_epoch": 1797116525,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "72a7068e666f67ba",
-      "title": "عبدالفتاح السیسی، رییس‌جمهوری مصر، اعلام کرد کشورش همچنان به توافق صلح سال ۱۹۷۹ با اسرائیل و دستیابی به «راه‌حلی عادلانه...",
-      "link": "https://t.me/IranintlTV/371235",
-      "summary": "عبدالفتاح السیسی، رییس‌جمهوری مصر، اعلام کرد کشورش همچنان به توافق صلح سال ۱۹۷۹ با اسرائیل و دستیابی به «راه‌حلی عادلانه برای مسئله فلسطین» پایبند است.\n\nالسیسی در بیانیه‌ای به مناسبت نخست‌وزیری گادی آیزنکوت گفت: «بر تعهد مستمر خود به برقراری صلح و ثبات در خاورمیانه، بر پایه توافق‌های صلح مصر و اسرائیل که نزدیک به ۵۰ سال پیش امضا شد، تاکید می‌کنیم.»\n\nاو گفت: «ما برای دستیابی به راه‌حلی عادلانه برای مسئله فلسطین و اجرای طرح دونالد ترامپ، رییس‌جمهوری آمریکا، برای غزه تلاش می‌کنیم؛ طرحی که شامل آتش‌بس، ورود کمک‌های بشردوستانه بیشتر و آغاز سریع روند بهبود و بازسازی با هدف تضمین صلح و ثبات در منطقه است.»\n https://iranintl.com/202612121135",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T22:58:41+00:00",
-      "published_epoch": 1797116321,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/M2tH6B44KMbMPy513r7P2I12M0Eml3HzVc5OmsGNmXJG0pcVgmUlWI8WBWNi2L2Fdswc3CQqOt8AUupDw44TcBQqlaLCBw38JeXMyGzVVQCwoDaNXGUgesBd6Qh2wUXL7X5BvwnWZfqTkbNgjDQxyBr6ya0B4MJ2PsLr-HNJ1J8B1viVKARTgTAZLZKGSdblGvYt1-_nvmoqjeDJhySLpxlOXNaeTtjuPk8v5yJkCDe7Gz1waakUevqo2rhq9J0DKALgPqf0Vlyov6ig_t0RWlWNBSBC8_zqCSm5GG2a2CWbosDwyAw51cAgizB23fCvqQie-KMLU3w9zXBR0WEBFA.jpg"
-      ],
-      "local_media_path": "media/2026-12-12/edc368d6803a35f8.jpg"
-    },
-    {
-      "hash": "8d71fdfaaef0f691",
-      "title": "احمد علوی، استاد دانشگاه و اقتصاددان، گفت مشکلات معیشتی ایران را نمی‌توان به رفتن یا ماندن یک وزیر نسبت داد. به گفته او،...",
-      "link": "https://t.me/IranintlTV/371234",
-      "summary": "احمد علوی، استاد دانشگاه و اقتصاددان، گفت مشکلات معیشتی ایران را نمی‌توان به رفتن یا ماندن یک وزیر نسبت داد. به گفته او، ساختار رانتی اقتصاد و فساد گسترده از عوامل اصلی این بحران‌اند و استیضاح وزیر کار نیز در چارچوب رقابت جناح‌های حاکم برای سهم‌خواهی بیشتر قابل بررسی است.\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T22:51:28+00:00",
-      "published_epoch": 1797115888,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/m9-6HWtagw8zhks2GwPXXkh7kReF7ryuqYS8yJ3Bmv68EeWg-X2Q236-VoAgaoa4KKuP243Ef1o9UkI5g9fBvJdDiOpJyy0Bad9kvfxIgD3y_PSos_npAsd7KDSEQilBqV6Q5dvBFbGxHlsBe4xLrqGhi-2UDxRGpudJjS9JMHZASna3gAwq-mO4UqwSjRXo9jzELlo6f18S06Nd98IS7geQZSUfZn7PyzeBtym-tKc_4Q5qu6XWqnSkNNtfCgay7gY2Z2qvlXJHqgSRQtQo0LTLm5riI5oRJSGbPGhAW-kU-K1QktIyTWMvtZPSAKXTwULt7bsYkQoSv15hKISlyw"
-      ],
-      "local_media_path": "media/2026-12-12/f1479520eecf625a.jpg"
-    },
-    {
-      "hash": "026bb47e6445fecf",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "link": "https://math.mit.edu/~drew/erh/",
-      "summary": "Article URL: https://math.mit.edu/~drew/erh/ \n Comments URL: https://news.ycombinator.com/item?id=50870672 \n Points: 19 \n # Comments: 1",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T22:48:46+00:00",
-      "published_epoch": 1797115726,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "7aee77e0356a8d69",
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf \n Comments URL: https://news.ycombinator.com/item?id=50870425 \n Points: 8 \n # Comments: 1",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T22:26:36+00:00",
-      "published_epoch": 1797114396,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "250b878bcc15a468",
-      "title": "اسکات بسنت، وزیر خزانه‌داری آمریکا، گفت محاصره دریایی صادرات نفت ایران به چین را عملا متوقف کرده است. هم‌زمان، فایننشال‌...",
-      "link": "https://t.me/IranintlTV/371233",
-      "summary": "اسکات بسنت، وزیر خزانه‌داری آمریکا، گفت محاصره دریایی صادرات نفت ایران به چین را عملا متوقف کرده است. هم‌زمان، فایننشال‌تایمز از اختلال در انتقال نفت از فجیره در پی حملات جمهوری اسلامی به شناورها خبر داد. واشینگتن هشدار داد به این حملات پاسخی قاطع و ویرانگر خواهد داد.\n\nگفت‌وگو با کامبیز توانا، عضو تحریریه ایران ‌اینترنشنال\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T22:18:44+00:00",
-      "published_epoch": 1797113924,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/fEEd__4sAm00PWd_6Gr2WzjskUfDT42JstJP-vhHVfhsBO0Y1t0Ye0dofqgybwgVwSTovk59RD2j1hOugfM2ej-L5c6QIHGR3WeVKXGXQQ6Tg-Ym1-tYYjOPueLC5t46vcRicRFAgN99qh73dZZ31Z0-qXe6RzEv3M-4Zg_Ybwt9zRdesDnDpgNzzrVou2VlvgNRK8vRjHTTOpbA8YtkdhZweowFANCMOot6cMf891P4ax1W6e5l6XwzATDwsZwY6eImFfBhUhAko6p6OBQy_PiyozcLY8rbbm1LJBecoMUa-sTNLH2cY6G4EoPpqfPEmXMjp2jpNr3Q90-nXYKNhQ"
-      ],
-      "local_media_path": "media/2026-12-12/06c99fd47fe2f39b.jpg"
-    },
-    {
-      "hash": "c255bf1007d175a6",
-      "title": "BMDS – Bare Metal Do Stuff",
-      "link": "https://github.com/jthwho/bmds",
-      "summary": "Article URL: https://github.com/jthwho/bmds \n Comments URL: https://news.ycombinator.com/item?id=50870327 \n Points: 10 \n # Comments: 2",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T22:17:45+00:00",
-      "published_epoch": 1797113865,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
       "hash": "a76ea67588845c14",
       "title": "متاسفانه مشاهده شده کلاد و جمینای و ... برخی از ip های سایفون رو شناسایی کردن و در حال حاضر استفاده از ایپی های سایفون ب...",
       "link": "https://t.me/patt_channel_x/255",
-      "summary": "متاسفانه مشاهده شده کلاد و جمینای و ... برخی از ip های سایفون رو شناسایی کردن و در حال حاضر استفاده از ایپی های سایفون به صورت شانسی باعث دور زدن تحریم ها میشه.\n\nهمچنین چندین گزارش از اشکالاتی در هسته xray و هسته جدید اتر داشتم.\n\nمتاسفانه ظاهرا سرویس freesocks هم از کار افتاده، firefox vpn اما هنوز بدرستی کار میکنه.\n\nخلاصه چیزی که تغییری نداشته فایروال ایران بوده که حتی شل تر هم شده، ولی گذر از تحریم ها سخت تر شده و همچنین اشکالاتی در هسته ها وجود داره که باید رفع شه ...",
+      "summary": "متاسفانه مشاهده شده کلاد و جمینای و ... برخی از ip های سایفون رو شناسایی کردن و در حال حاضر استفاده از ایپی های سایفون به صورت شانسی باعث دور زدن تحریم ها میشه.\n\nهمچنین چندین گزارش از اشکالاتی در هسته xray و هسته جدید اتر داشتم.\n\nخلاصه چیزی که تغییری نداشته فایروال ایران بوده که حتی شل تر هم شده، ولی گذر از تحریم ها سخت تر شده و همچنین اشکالاتی در هسته ها وجود داره که باید رفع شه ...",
       "source_id": "tg_patt_channel_x",
       "source_name": "@patt_channel_x",
       "source_name_fa": "@patt_channel_x (کانال پترنی‌ها)",
@@ -322,232 +1285,6 @@
       "published_at": "2026-12-12T22:12:07+00:00",
       "published_epoch": 1797113527,
       "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "52bdd80861f7531d",
-      "title": "مارسکا: همه جزئیات کوچک به ضرر منچسترسیتی رقم می‌خورند، اما این وضعیت تغییر می‌کند",
-      "link": "https://www.iranintl.com/202612123285",
-      "summary": "انزو مارسکا، سرمربی منچسترسیتی، پس از تساوی با چلسی گفت: «صحبت کردن درباره این بازی بسیار دشوار است. معتقدم برای پیروزی به اندازه کافی تلاش کردیم. معمولا وقتی سه گل می‌زنید، برنده می‌شوید. همه جزئیات کوچک به ضرر ما رقم می‌خورند. گل‌هایی دریافت کردیم که باید از آنها جلوگیری کنیم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T22:03:21+00:00",
-      "published_epoch": 1797113001,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/01ddb35e58fcf66aa850a83422aee85393be89fd-2266x1520.jpg?rect=0,167,2266,1186&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/b8e3897bb924dc9a.jpg"
-    },
-    {
-      "hash": "11295a965dcee905",
-      "title": "هانسی فلیک درباره احتمال قهرمانی بارسلونا: هنوز راه درازی در پیش است",
-      "link": "https://www.iranintl.com/202612124351",
-      "summary": "هانسی فلیک، سرمربی بارسلونا پس از پیروزی مقابل مالاگا درباره اختلاف ۱۱ امتیازی با رئال مادرید گفت: «صدرنشینی و فاصله امتیازی ما، رئال مادرید و اتلتیکو مادرید را تحت فشار می‌گذارد، اما آنها تیم‌های فوق‌العاده‌ای هستند. هنوز راه درازی مانده و این فاصله فعلا تعیین‌کننده نیست.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T21:53:35+00:00",
-      "published_epoch": 1797112415,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/cf973fa244345c58408fbc385ba5a847674182b4-4306x2858.jpg?rect=0,303,4306,2253&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/beb607830eca87fb.jpg"
-    },
-    {
-      "hash": "fe7bb18475ab2638",
-      "title": "I found re-used images in Alzheimer's papers",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
-      "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ \n Comments URL: https://news.ycombinator.com/item?id=50870018 \n Points: 180 \n # Comments: 80",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T21:44:48+00:00",
-      "published_epoch": 1797111888,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "c1df8e5403b5017e",
-      "title": "سرخط خبرهای یکشنبه ۲۲ آذر",
-      "link": "https://t.me/IranintlTV/371232",
-      "summary": "سرخط خبرهای یکشنبه ۲۲ آذر\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T21:38:12+00:00",
-      "published_epoch": 1797111492,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/Z7YmGeRVL6CXdIqWSXo9_e0uk-BngYK_Stbf9yaKJWPHEmYELsrNX-xK4XXtlnnlfayb-ZFLTNNthni3z0faz0sSxfPuqKRXC1XRbtzmSx535FUNupiaMztolZwZIaz6mP1eEKYtNQVtzqLbdfuCn36E8zX5400lF_dXiSpi1FqfYROan-H36zcNFzIUavt7BU1ACUHfz2Deba4nyKtZ3_PedTUo04I_zse4FDWLe0rGRoxs-yG4prsGaikUbxcJJEr8UoN3k3KM3yv89hM-lMUFIIT2hvqM72fCl68sz4OYOwyx7iiPBkPL_oZnyXg2zyP74ZMrLg0klYlea-Qukw"
-      ],
-      "local_media_path": "media/2026-12-12/24f744841fb90a95.jpg"
-    },
-    {
-      "hash": "e88374232f9f35ac",
-      "title": "🔻️ محمدرضا زنوزی، مالک باشگاه تراکتور پس از حواشی بازی با فجرسپاسی در استادیوم پارس شیراز گفت: «امروز به این نتیجه رسیده...",
-      "link": "https://t.me/IranintlTV/371231",
-      "summary": "🔻️ محمدرضا زنوزی، مالک باشگاه تراکتور پس از حواشی بازی با فجرسپاسی در استادیوم پارس شیراز گفت: «امروز به این نتیجه رسیده‌ام که اصرار برای حضور در چنین فضایی بی‌دلیل است. دیگر نمی‌خواهم در نقش مالک در فوتبال ایران فعالیت کنم.»\n\n 🔹️ او گفت: «بهتر است کسانی که مدیریت فوتبال را در دست دارند، خودشان بیایند تراکتور را اداره کنند و هزینه‌هایش را هم بپردازند. من علاقه‌ای به فعالیت در فضایی که فحاشی در آن حرف اول را می‌زند، ندارم.»\n\n 🔹️ مالک باشگاه تراکتور گفت: «پیش از مسابقه، عده‌ای به‌صورت هماهنگ‌شده به اعضای تیم تراکتور و قومیت ما توهین کردند، اما هیچ واکنش مؤثری از سوی داور و ناظر مسابقه صورت نگرفت. مشخص نیست چرا مسئولان برگزاری مسابقات در برابر چنین اتفاقاتی وظایف خود را انجام نمی‌دهند.»\n\n 🔹️ او همچنین با اشاره به محرومیت ناظر مسابقه و محرومیت هواداران فجر گفت: «موضوع تعجب‌برانگیز، احضار مدیرعامل، کاپیتان و سرمربی تیم ما به کمیته انضباطی است. آیا آن‌ها به‌جز اعتراض به فحاشی‌های ناموسی، کار دیگری انجام داده‌اند؟ چرا باید آن‌ها را احضار کنند؟»\n\n @iranintltvsport",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-12T21:37:39+00:00",
-      "published_epoch": 1797111459,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/o6xMkXZ0tMbrfJjcC8wTzLK_rMbEaGa2HiKdzosudIUNAAlxbBRVNKIrTqdGRemWs1AIhdXLpi6Mf0s2hAoTswRmVI9eH_7gMPSvkKUK62JvqEA-12x1JozphHxSi_2zv5SD48TFlSWtWl5dInDjvaWGfOyZ6pICgiHFbdTBIJkKDhXERiJruBqZeNJK8XS51dZqcFPTJhIeW04sbv0QurCSucNH_oUs7FfME60lwBr3yr-87Hpcf3F1B96kqRS0_TaJiZr4mCvkRRrul5I-a1VEmDmW7oO05-V5an-aMDSfbY3aDdarw_KVzQYliaCZbon8ndDDFhbPVThYEb3HIA.jpg"
-      ],
-      "local_media_path": "media/2026-12-12/9f9e79546fb78e05.jpg"
-    },
-    {
-      "hash": "f3cef73806e9462f",
-      "title": "Ask HN: How unsafe are old devices?",
-      "link": "https://news.ycombinator.com/item?id=50869932",
-      "summary": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads ...",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T21:36:41+00:00",
-      "published_epoch": 1797111401,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "137936fb7426bbd2",
-      "title": "خودداری مجتبی خامنه‌ای از اعلام مرجعیت؛ یک گام به عقب، دو گام به پیش",
-      "link": "https://www.iranintl.com/202612123013",
-      "summary": "مجتبی خامنه‌ای در متنی که به او نسبت داده شده، درخواست‌ها برای پذیرش مرجعیت را در حالی رد کرده که در هفته‌های گذشته بخش قابل توجهی از دستگاه تبلیغاتی جمهوری اسلامی و شماری از آخوندهای گماشته و برخوردار از مناصب و امتیازات حکومتی، سرگرم فراهم کردن مقدمات اعلام مرجعیت او بودند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T21:29:12+00:00",
-      "published_epoch": 1797110952,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/dfcfa34812aeb3692936b72efb5bac598ca2b476-1308x687.png?rect=0,2,1308,685&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/aaf678c3c0c44ef5.jpg"
-    },
-    {
-      "hash": "d4740caef33f4577",
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ \n Comments URL: https://news.ycombinator.com/item?id=50869674 \n Points: 57 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T21:13:04+00:00",
-      "published_epoch": 1797109984,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "799cfcd831202191",
-      "title": "منچسترسیتی ۳-۳ چلسی؛ گل‌به‌خودی کولویل مانع شکست خانگی سیتی شد",
-      "link": "https://www.iranintl.com/202612129349",
-      "summary": "تیم‌های فوتبال منچسترسیتی و چلسی در هفته پانزدهم لیگ برتر انگلیس به تساوی ۳-۳ رسیدند. سیتی در این مسابقه دو بار از حریف عقب افتاد، اما گل‌به‌خودی لوی کولویل در دقیقه ۸۴ مانع شکست این تیم شد.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T21:10:02+00:00",
-      "published_epoch": 1797109802,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/a60f298b8ae07cc27a821f11e3cb8612736e7722-2772x1848.jpg?rect=0,199,2772,1451&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/f70889376e631598.jpg"
-    },
-    {
-      "hash": "af35e8ade349292c",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "summary": "Article URL: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98 \n Comments URL: https://news.ycombinator.com/item?id=50869544 \n Points: 70 \n # Comments: 33",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T21:00:02+00:00",
-      "published_epoch": 1797109202,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "066f544b8f862139",
-      "title": "در کمتر از ۲۴ ساعت پس از انتصاب؛ محمد نوازی از داماش گیلان استعفا داد",
-      "link": "https://www.iranintl.com/202612125952",
-      "summary": "محمد نوازی شنبه ۲۱ آذر اعلام کرد به دلیل فراهم نبودن «حداقل شرایط لازم برای فعالیت» در باشگاه داماش گیلان، تصمیم گرفته است به همکاری خود با این باشگاه پایان دهد. این درحالی است که نوازی روز گذشته به عنوان سرمربی داماش گیلان معرفی شده بود.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T20:59:57+00:00",
-      "published_epoch": 1797109197,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/07d6ac50f2aa0d59c8ad3d633dbc691e9db1b2e2-1100x744.jpg?rect=0,147,919,481&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/703f1e6c651094e2.jpg"
-    },
-    {
-      "hash": "e7054a9742895595",
-      "title": "The Making of a Market Maker (2025)",
-      "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
-      "summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ \n Comments URL: https://news.ycombinator.com/item?id=50869526 \n Points: 10 \n # Comments: 1",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T20:57:52+00:00",
-      "published_epoch": 1797109072,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "3c9c09071292bd02",
-      "title": "زنوزی: نمی‌خواهم در فوتبال ایران مالک باشم؛ تراکتور را خودشان اداره کنند",
-      "link": "https://www.iranintl.com/202612129448",
-      "summary": "محمدرضا زنوزی، مالک باشگاه تراکتور پس از حواشی بازی با فجرسپاسی در استادیوم پارس شیراز گفت: «امروز به این نتیجه رسیده‌ام که اصرار برای حضور در چنین فضایی بی‌دلیل است. دیگر نمی‌خواهم در نقش مالک در فوتبال ایران فعالیت کنم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T20:36:49+00:00",
-      "published_epoch": 1797107809,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/76a93be2cc5ba5358bfbdb078b0ec3f31876b3ca-2579x3225.jpg?rect=0,642,2579,1350&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-12/05f1ce80e1968ade.jpg"
-    },
-    {
-      "hash": "3d41be22ece6dd7f",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "link": "https://github.com/Pauli1Go/a12z-linux",
-      "summary": "Article URL: https://github.com/Pauli1Go/a12z-linux \n Comments URL: https://news.ycombinator.com/item?id=50869295 \n Points: 11 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-12T20:33:39+00:00",
-      "published_epoch": 1797107619,
-      "rtl": false,
       "raw_media_urls": [],
       "local_media_path": null
     },
@@ -566,7 +1303,7 @@
       "raw_media_urls": [
         "https://gdb.rferl.org/1a420992-bab7-4755-8908-9757e06eea41_w800_h450.jpg"
       ],
-      "local_media_path": "media/2026-12-12/0c5d186ed6dd7ed7.jpg"
+      "local_media_path": null
     },
     {
       "hash": "ac5e94c4eb005ca5",
@@ -597,40 +1334,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://cdn1.telesco.pe/file/XLkECfpdkmZpW8qcFz-TyGEJIocgj2SdirtS-KGMnOskSB6yUw3eIkR1ZTQNeD8gtQ4tPRXEXXc9vwotgdj6V6B_kmTRz68Vb5o_M8YCWT6k-B9O26WRCyFZ621m-cazssBzCHTiRvCsHqC9ook99BtOAL8z-A-Trj0RY0WwjkqDd_Cx-48DXmymyr4iGPQqvSeUCcNc9vX6sfBHRbvFK3n_TlTVDDAlolcpecViXhneVbK6mkrp5zv5xob-Qp1rmIjm_ppYLjutFMUZqmDDnmgFiQR4PU4V-JlCAxxvsPf3L1L6gl9RxnsQn0jqaSjm7TzojlxUMEooHnokzwh19A.jpg"
-      ],
-      "local_media_path": "media/2026-12-12/fdc9e07f09303ca8.jpg"
-    },
-    {
-      "hash": "fcaadc4a6347ec21",
-      "title": "یاسر آسانی: به زودی با استقلال تمدید می‌کنم",
-      "link": "https://www.iranintl.com/202612122280",
-      "summary": "یاسر آسانی، وینگر استقلال پس از بازی با شمس‌آذر گفت که به زودی قرارداد خود را با استقلال تمدید می‌کند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T19:49:06+00:00",
-      "published_epoch": 1797104946,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/b131eddd11c2ccb19bc535f74765b5859f28642d-2048x1365.jpg?rect=0,147,2048,1072&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "7ecda3eaed3760aa",
-      "title": "مالاگا ۰-۶ بارسلونا؛ شانزدهمین برد بارسا در لالیگا با دبل فرمین و ژسوس",
-      "link": "https://www.iranintl.com/202612121743",
-      "summary": "تیم فوتبال بارسلونا در هفته شانزدهم لالیگا با پیروزی ۶ بر صفر مقابل مالاگا، شانزدهمین برد خود را در فصل جاری لالیگا به دست آورد و با ۴۸ امتیاز در صدر جدول باقی ماند. فرمین لوپز و گابریل ژسوس هر کدام دو گل زدند و رافینیا و کریم آدیمی دیگر گل‌های بارسلونا را به ثمر رساندند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-12T19:46:21+00:00",
-      "published_epoch": 1797104781,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/f49b10b17ddfcfde7f86628fa9dc2c6de8f42cde-5239x3471.jpg?rect=0,365,5239,2742&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
       ],
       "local_media_path": null
     },
@@ -735,53 +1438,6 @@
       "local_media_path": null
     },
     {
-      "hash": "b1fb1e564e733a30",
-      "title": "از لیسبون تا رم؛ اعتراض‌ها به بحران مسکن و افزایش هزینه‌های زندگی دوباره به خیابان‌ها بازگشت",
-      "link": "https://parsi.euronews.com/2026/12/12/from-lisbon-to-rome-protests-over-housing-crisis-and-rising-cost-of-living",
-      "summary": "هزاران نفر در پرتغال و ایتالیا در اعتراض به بحران مسکن، افزایش اجاره‌بها و بالا رفتن هزینه‌های زندگی به خیابان‌ها آمدند. معترضان در این دو کشور خواستار مداخله دولت‌ها برای مهار قیمت مسکن، مقابله با سفته‌بازی در بازار املاک و اتخاذ سیاست‌هایی برای حمایت از اقشار کم‌درآمد شدند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T18:19:14+00:00",
-      "published_epoch": 1797099554,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "261bc8642dcecd76",
-      "title": "استقبال از رفتن نتانیاهو، تردید درباره آیزنکوت؛ روزنامه‌های ایران تغییر قدرت در اسرائیل را چگونه دیدند؟",
-      "link": "https://www.bbc.com/persian/articles/ckx28j5d28j3o?at_medium=RSS&at_campaign=rss",
-      "summary": "روزنامه‌های صبح ایران در روز ۲۱ آذرماه/ ۱۲ دسامبر، با تیترهایی چون «پایان ویرانگر» و «دومینوی سقوط» از پایان دوران نخست‌وزیری بنیامین نتانیاهو استقبال کردند، اما در ارزیابی روی کار آمدن گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، جانب احتیاط را نگه داشتند. تصاویر نتانیاهو و خبر پایان زمامداری او در صفحات روزنامه‌ها بازتاب گسترده‌ای داشت، اما در پس این استقبال، پرسش‌هایی درباره آینده سیاست‌های اسرائیل، ب...",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T17:37:59+00:00",
-      "published_epoch": 1797097079,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c1e/live/16196e90-f62e-11f1-a11e-7d1d67700488.png"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "02e6e56868d088bd",
-      "title": "لهستان فروش شبانه مشروبات الکلی و تبلیغات آن را ممنوع می‌کند",
-      "link": "https://parsi.euronews.com/2026/12/12/poland-bans-late-night-alcohol-sales-and-advertising",
-      "summary": "رئیس‌جمهوری لهستان قانونی را امضا کرده است که بر اساس آن فروش شبانه مشروبات الکلی در سراسر کشور ممنوع می‌شود و تبلیغات و فعالیت‌های ترویجی برای فروش این محصولات نیز با محدودیت‌های گسترده‌ای روبه‌رو خواهد شد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T17:36:18+00:00",
-      "published_epoch": 1797096978,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "1c6ccf0048d6b073",
       "title": "با بهترین مدل متن‌باز تولید موسیقی جهان آشنا بشید!",
       "link": "https://t.me/Linuxor/6595",
@@ -799,21 +1455,6 @@
       "local_media_path": null
     },
     {
-      "hash": "043c67497b20fbaf",
-      "title": "مجله خبری| ۲۱ آذر ۱۴۰۵ (۱۲ دسامبر ۲۰۲۶) - شامگاهی",
-      "link": "https://parsi.euronews.com/video/2026/12/12/mglh-khbri-athr-dsambr-shamgahi",
-      "summary": "آخرین تحولات اروپا و جهان را دنبال کنید ۲۱ آذر ۱۴۰۵ (۱۲ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T17:00:30+00:00",
-      "published_epoch": 1797094830,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "da854f4d9859297c",
       "title": "ایده جالب برای صفحه لاگین :)",
       "link": "https://t.me/Linuxor/6594",
@@ -827,23 +1468,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/ic6MOZcnzXWBojz5mGntzB3ZmLehjm6gF0TyNces2OgDvKALmxfzkAqR3tZs3830uXfT48DO7-5F3VZnavT0bdKufCG4D-kAhvVbLCsUN8lhSDen_5AmLx_Jjvdya9nLzS-pp-Q6gd2--pTSK6cZ8C-Gef1AauxWAnTr7RQCIx5tZeEfUcypirwpBewnAPZyn-eATOoqupnSjs1nARecUNQ2IRdCsyollMEX9U-Tbg-M5SMGJrDBRzJkiaVlx_ihf9g15WpOAEFyvg2G_9S5ZCx8xN6XtsPafF8MlmTlqtYRmTgbx7MChj8s49MR__-D9I7WIVYA7lXOw-K-7DvV8A"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "bac42d925334a2eb",
-      "title": "عضو کمیسیون امنیت ملی مجلس: ایران در حملات سایبری مشارکت دارد اما مسئولیت آنها را نمی‌پذیرد",
-      "link": "https://www.bbc.com/persian/articles/c98r7nmy47ero?at_medium=RSS&at_campaign=rss",
-      "summary": "احمد بخشایش اردستانی، عضو کمیسیون امنیت ملی و سیاست خارجی مجلس ایران، می‌گوید که ایران «قطعا» در حملات سایبری مشارکت دارد، اما مسئولیت آنها را نمی‌پذیرد. او همچنین خواستار ساخت چندین بمب هسته‌ای شده است. هم‌زمان حسین صمصامی، دیگر نماینده مجلس ایران، درباره ساخت سلاح هسته‌ای گفته است: «ما امکاناتش را داریم و داریم این کار را می‌کنیم.»",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:48:50+00:00",
-      "published_epoch": 1797094130,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1161/live/02ff13c0-f64a-11f1-a11e-7d1d67700488.jpg"
       ],
       "local_media_path": null
     },
@@ -865,23 +1489,6 @@
       "local_media_path": null
     },
     {
-      "hash": "968fcbf2cb67c893",
-      "title": "انفجار مرگبار در کارخانه تولید مهمات در صربستان: ۱۱ کشته و بیش از ۱۶۰۰ زخمی",
-      "link": "https://www.bbc.com/persian/articles/cv0l35724dlwo?at_medium=RSS&at_campaign=rss",
-      "summary": "در پی انفجاری مهیب در یک کارخانه تولید مواد منفجره در منطقه مسکونی باریچ، در نزدیکی بلگراد، پایتخت صربستان، دست‌کم ۱۱ نفر کشته و بیش از هزار و ۶۰۰ نفر زخمی شده‌اند.",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:36:32+00:00",
-      "published_epoch": 1797093392,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/874b/live/dab01800-f631-11f1-bbc1-63997c6f5d9c.png"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "f7307dcf8217be94",
       "title": "⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!",
       "link": "https://t.me/Linuxor/6592",
@@ -899,36 +1506,6 @@
       "local_media_path": null
     },
     {
-      "hash": "8eead9c7ba45e8d7",
-      "title": "مانوئلا شوِزیگ نامزد رهبری دوگانه حزب سوسیال‌دموکرات آلمان شد",
-      "link": "https://www.dw.com/fa-ir/مانوئلا-شوِزیگ-نامزد-رهبری-دوگانه-حزب-سوسیال‌دموکرات-آلمان-شد/a-80209217?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "هیأت ‌رئيسه حزب سوسیال‌دموکرات آلمان مانوئلا شوزیگ، نخست‌وزیر ایالت مکلنبورگ ـ فورپومرن آلمان را نامزد ریاست دوگانه حزب کرده است. قرار است که خود او فرد دوم برای ریاست مشترک حزب را پیشنهاد دهد.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:25:00+00:00",
-      "published_epoch": 1797092700,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "1b144c05f271c1d1",
-      "title": "تظاهرات در شهرهای آلمان؛ اعتراضات سراسری علیه حزب راست‌گرای «آلترناتیو برای آلمان»",
-      "link": "https://parsi.euronews.com/2026/12/12/proteste-gegen-afd-demonstrationen-in-deutschen-stadten",
-      "summary": "در پی انتخاب نخستین نخست‌وزیر ایالتی از حزب آلترناتیو برای آلمان (AfD)، اعتراض‌ها به این حزب و جریان راست افراطی در این کشور شدت گرفته است. قرار بود روز شنبه در بیش از ۴۰ شهر آلمان تظاهراتی علیه افراط‌گرایی راست‌گرا و در حمایت از دموکراسی برگزار شود.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:20:46+00:00",
-      "published_epoch": 1797092446,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "b36480e0c2b58955",
       "title": "۱۰۰۰ دلار کردیت رایگان برای API هوش مصنوعی! 🤖 💸",
       "link": "https://t.me/M4tinBeigi/643",
@@ -943,66 +1520,6 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/qJkMSIokvZW9cYjluoDuMmht9s5hTkl3-NZYnxHq8wnlY4SUWP_ZdB-7Yz2_MZGZZitwrKRH-0ZB9yS-f7JRvI3cs5HuQBRmc11jd8tP3yij1pPSlhalFOXY36YD7rtbcq6VivQcHu3RpwzeKIdA1Eumt0RtwJZFvEY5vn0BZBZHVKV4pWhPHU5vxYJc4TPfS8vCj7QpD15YFjZkuj6nmxZuG3YyqXtoYpQVVT5zIP3fHg4WcHuVY51HnFFlXssazeJF_2X8LWHnt2p4qTvA5QNP__gJGBD8OoOT1szBfCTXGL-xNqcoGFZeijmc8F3eZyddWAGrwQNXtXuTSwDXCQ.jpg"
       ],
-      "local_media_path": null
-    },
-    {
-      "hash": "99bedaf951ddbf37",
-      "title": "اعتراضات گسترده در رم و برلین علیه دولت ایتالیا و راست افراطی آلمان",
-      "link": "https://parsi.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
-      "summary": "هزاران نفر در خیابان‌های رم و برلین دست به تظاهرات زدند؛ علیه دولت جورجا ملونی در ایتالیا و انتخاب نخستین نخست‌وزیر ایالتی راست‌افراطی آلمان از زمان جنگ جهانی دوم.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:10:43+00:00",
-      "published_epoch": 1797091843,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "f1eefc6e334f0ab8",
-      "title": "اتحادیه اروپا: آتش‌بس در کریسمس و سال نو می‌تواند راه صلح پایدار بین روسیه و اوکراین را بگشاید",
-      "link": "https://parsi.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
-      "summary": "آنتونیو کوستا، رئیس شورای اروپا، اعلام کرد که آتش‌بس در کریسمس و سال نو می‌تواند راه را برای صلح پایدار باز کند. او پنج‌شنبه آینده میزبان ولودیمیر زلنسکی در بروکسل خواهد بود تا درباره گام‌های بعدی حمایت از اوکراین با وی گفت‌وگو کند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T16:03:20+00:00",
-      "published_epoch": 1797091400,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "206d3fd92a5bdccd",
-      "title": "دولت بلژیک پس از پذیرش استعفای نخست‌وزیر توسط پادشاه فروپاشید",
-      "link": "https://parsi.euronews.com/2026/12/12/belgian-government-collapses-after-king-accepts-prime-ministers-resignation",
-      "summary": "بارت دو وِوِر (Bart De Wever) پیش‌تر به دلیل ناتوانی در تدوین بودجه جدید با شرکای ائتلافی‌اش پیشنهاد استعفا داده بود، اما فیلیپ، پادشاه بلژیک، آن را نپذیرفته و نخست‌وزیر تا پایان سال به خود مهلت داده بود تا به توافق برسد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T15:14:54+00:00",
-      "published_epoch": 1797088494,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "56048892340528ee",
-      "title": "اسپانیا؛ استقبال ایستاده از پوجدمون در بازگشت به پارلمان کاتالونیا",
-      "link": "https://parsi.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-the-catalan-parliament",
-      "summary": "رهبر استقلال‌طلب کاتالونیا، کارلس پوجدمونت، شنبه ۱۲ دسامبر ۲۰۲۶، نه سال پس از فرارش به‌دنبال شکست تلاش استقلال، به بارسلون بازگشت. رئیس‌جمهور پیشین کاتالونیا در نطق خود در پارلمان منطقه‌ای بار دیگر خواستار استقلال شد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T14:59:06+00:00",
-      "published_epoch": 1797087546,
-      "rtl": true,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -1087,547 +1604,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/SkHbQ2Z2COz6XUXz_z7IcSVM3Sfinf8tySnwIveYsE1QrEx-Naj7A2-x6xEnv-h-n95rkB4dX2prAS-Sza0isyEQ4R0mRNXAaj3f0tVqPMLawuwgaTzw3fBQFI_Tpb3KENJVEHGW2yflVriL20Fuic12xFnYi0PMjpU7ULlvT286mdm8jdQud4_LmWiFqr2eHj7LpvwzycQPjajwqjlaZEm1dUop9pLzraXQy1hK8TryqDtHH81kNnJuOtnyceeQ2aP5P2yx0VF_TuPqArlitqPf6RUAy3NAYVsiYZ544knQAG-Szby-lmmXHZJ0YpWIZ6lzKBzsICbee8StGIom4A.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "20731f7fd6ed796e",
-      "title": "ژان‌لوک ملانشون: برای ماکرون در تور عذرخواهی‌هایش آرزوی موفقیت می‌کنم",
-      "link": "https://parsi.euronews.com/2026/12/12/jean-luc-melenchon-i-wish-macron-success-on-his-apology-tour",
-      "summary": "امانوئل ماکرون، رئیس جمهوری فعلی فرانسه، ژان‌لوک ملانشون و مارین لوپن در آستانه انتخابات ۲۰۲۷ راهی سرزمین‌های فرادریایی فرانسه شده‌اند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T14:06:44+00:00",
-      "published_epoch": 1797084404,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "b54d7f9d50015756",
-      "title": "مسن‌ترین انسان جهان در ۱۱۷ سالگی درگذشت",
-      "link": "https://www.dw.com/fa-ir/مسن‌ترین-انسان-جهان-در-۱۱۷-سالگی-درگذشت/a-80208431?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "اتل کیترهام، شهروند بریتانیایی که به گفته سازمان لانجوی کوئست، مسن‌ترین انسان جهان بود در سن ۱۱۷ سالگی درگذشت. این سازمان می‌گوید، کترهام دقیقا ۱۱۷ سال و ۱۱۱ روز عمر کرد.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T14:06:00+00:00",
-      "published_epoch": 1797084360,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "6adbf789deecd1ea",
-      "title": "«همه هزینه‌‌های ایران در سوریه را پس می‌گیریم»",
-      "link": "https://www.bbc.com/persian/articles/ck879qv2pd9qo?at_medium=RSS&at_campaign=rss",
-      "summary": "سرنگونی بشار اسد در دو سال پیش، در شرایطی صورت گرفت که مقامات تهران تاکید داشتند دمشق هزینه‌های سنگین ایران در سوریه را، با اعطای امتیازات اقتصادی سخاوتمندانه جبران خواهد کرد. مدافعان چنین روایتی، برای جا انداختن آن، به ترویج گسترده ادعاهایی از قبیل سود بردن ایران از بنادر و منابع زیرزمینی سوری‌ها یا انحصار شرکت‌های ایرانی بر بازار و بازسازی سوریه در دوران پس از جنگ پرداخته بودند. از سوی دیگر، منت...",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T13:10:36+00:00",
-      "published_epoch": 1797081036,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57ca/live/f02021f0-f4bd-11f1-a11e-7d1d67700488.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "b758c0b1f82159d7",
-      "title": "انفجارهای مهیب در کارخانه مواد منفجره صربستان بیش از ۱۰ کشته و ۱۷۰۰ مصدوم بر جا گذاشت",
-      "link": "https://www.radiofarda.com/a/serbia-explosives-factory-blasts-seven-dead-1300-injured/33918487.html",
-      "summary": ".",
-      "source_id": "radio_farda",
-      "source_name": "Radio Farda",
-      "source_name_fa": "رادیو فردا",
-      "category": "persian",
-      "published_at": "2026-12-12T13:06:10+00:00",
-      "published_epoch": 1797080770,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://gdb.rferl.org/d5ebfc4b-4629-4186-9aa3-0c0fc6022ab0_cx0_cy8_cw0_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "6bff983adea1c979",
-      "title": "جروزالم پست: نتانیاهو می‌خواهد با کنار زدن رقبا رهبری لیکود را حفظ کند",
-      "link": "https://www.dw.com/fa-ir/جروزالم-پست-نتانیاهو-می‌خواهد-با-کنار-زدن-رقبا-رهبری-لیکود-را-حفظ-کند/a-80208163?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "روزنامه جروزالم پست می‌نویسد، بنیامین نتانیاهو مصمم است رهبری حزب لیکود را در دوران حضور در اپوزیسیون حفظ کند و ممکن است انتخابات رهبری حزب را جلو بیندازد تا کار را برای رقبای احتمالی خود دشوارتر سازد.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T12:50:00+00:00",
-      "published_epoch": 1797079800,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "f2d1ad6b22256309",
-      "title": "🎮 ویدیوی جدید اومدششش! 🥹",
-      "link": "https://t.me/whitedns/2379",
-      "summary": "🎮 ویدیوی جدید اومدششش! 🥹 \n\nاین بار وایت گیم 🎮 رو نصب و تست کردم و باهاش کلش رویال رو تست کردم !\n\nحریفام خیلی قوی بودن, اما... 😡 \n\n 🎥 تماشای ویدیو در یوتیوب \n\n·:¨༺ @BlueKnight_Net ༻¨:·",
-      "source_id": "tg_whitedns",
-      "source_name": "@whitedns",
-      "source_name_fa": "@whitedns (وایت دی‌ان‌اس (DNS و ضدسانسور))",
-      "category": "telegram",
-      "published_at": "2026-12-12T12:44:05+00:00",
-      "published_epoch": 1797079445,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/FojJ1viV_eJtdzvq4yXJFBZJ7o1a5KN02xj1YJl0yK21Wbdc5K5ko1bnu4SRNQpHDc1puAPuNWtuBXptZCCppCAwnS6eKHxuWsgdaHdOyMAIMRqyG2OuZoLDSr0KBDdkv6bUCjZC5rO_idgEK2YfOBF8_5zB0jDsdqN_swJQr07ZvuyLIYaHl3gBdds5gvDzkHSONT3O7fjC3zNjZHZsE9iN3sBDUT5ttTqnTo8LrbBJeaoCm22PkXJxJDsk4dA0PUtv-PSJQB4mkK3ZxaiGBoravBX-W3BaKN65qDX6NZfdO1wy_wTtjE5R_cIokElyH2EScXySKMBuZ8Ueyv30Tg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "5684871bac9319be",
-      "title": "یه نفر نسخه ایرانی پپسی من رو ساخته: آبعلی مَرد",
-      "link": "https://t.me/Linuxor/6591",
-      "summary": "یه نفر نسخه ایرانی پپسی من رو ساخته: آبعلی مَرد\n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-12T12:26:25+00:00",
-      "published_epoch": 1797078385,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/YTMtsqfQCP-A6OuQo-LDhk_OVVxH2Yul8tJr7gG_nhqH2oV3GFamuxsBv5g4lzl0Pe5HoiHVZIOnE2kiir0VcKoIW6bR2hsboJVOw_F6wb53Pyw9E19SLnqDxYKvlPiIjHfQvGnNKeP2zl845MK3DUTSFBXGbYmZTnK-OtrgoiZ8SFlKyzeC0xYClzR6YM2vbrD_tBQKfLVgFSaJMEJC-CpkU41LwyDwwQMDrO2L7wTKrRrCsVpdHIs1IXmlMLt-p_vyZE8_z4yaqF2mUUvshiedfLN2tYW8866uXFn9dI-xC0_BSYV043l2pz5Tn_6exyo3FWinAgoiyww18JO8Tg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "40a777a91b1372af",
-      "title": "ایران گزارش آکسیوس درباره پیشنهاد آمریکا برای ارسال دارو و بنزین را تکذیب کرد",
-      "link": "https://www.bbc.com/persian/articles/c60evj9eg9pjo?at_medium=RSS&at_campaign=rss",
-      "summary": "اسماعیل بقائی، سخنگوی وزارت خارجه ایران، گزارش وب‌سایت خبری آکسیوس درباره پیشنهاد دولت دونالد ترامپ برای ارسال محموله‌های دارویی و بنزین به ایران و مخالفت سپاه پاسداران با این پیشنهاد را تکذیب کرد. انتشار این گزارش و واکنش آقای بقایی به آن هم‌زمان با تشدید نگرانی‌ها درباره کمبود و افزایش قیمت دارو و شیوع آنفلوانزا در ایران است.",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T12:15:14+00:00",
-      "published_epoch": 1797077714,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0c2/live/5ecffaa0-f624-11f1-a11e-7d1d67700488.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "3020f8d71c6a3db4",
-      "title": "کاسبان جنگ؛ چرا جبهه پایداری با توافق مخالف است؟",
-      "link": "https://www.dw.com/fa-ir/کاسبان-جنگ؛-چرا-جبهه-پایداری-با-توافق-مخالف-است؟/a-80207821?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "در حالی که جنگ و تحریم اقتصاد ایران را فرسوده کرده‌اند، جبهه پایداری همچنان از \"تشدید مقاومت\" دفاع می‌کند. آیا مخالفت با توافق صرفا ایدئولوژیک است یا شرایط جنگی، منافعی سیاسی و اقتصادی برای این جریان به همراه دارد؟",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T11:39:00+00:00",
-      "published_epoch": 1797075540,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "cd20cc3990520c9d",
-      "title": "اقتصاد آمریکا کجا ایستاده؟ نرخ پایین بیکاری همراه با تورم و کاهش قدرت خرید",
-      "link": "https://www.bbc.com/persian/articles/cqd01xd05djzo?at_medium=RSS&at_campaign=rss",
-      "summary": "اداره آمار کار آمریکا پنجشنبه ۱۰ دسامبر اعلام کرد که نرخ تورم سالانه این کشور در ماه نوامبر ۳.۷ درصد بوده است. شاخص قیمت مصرف‌کننده، که تغییرات قیمت کالاها و خدمات مورد نیاز خانوارها را اندازه‌گیری می‌کند، برای نخستین بار در چند ماه گذشته نسبت به ماه قبل یک دهم درصد کاهش داشته است. این کاهش عمدتاً ناشی از افت قیمت بنزین در پی کاهش بهای نفت در هفته‌های اخیر بوده است. با این حال، هزینه‌های زندگی در ...",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T11:35:38+00:00",
-      "published_epoch": 1797075338,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/497b/live/09d61480-f61f-11f1-86ec-f5133ef2b269.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "f4daf21a58f9574b",
-      "title": "مدل جدید GPT-6.3 Astra مشکل توسعه بازی رو حل کرد!",
-      "link": "https://t.me/Linuxor/6590",
-      "summary": "مدل جدید GPT-6.3 Astra مشکل توسعه بازی رو حل کرد!\n\nیه نفر این پروژه رو توی 1 ساعت و 11 دقیقه ساخته. یه دنیای سه‌بعدی کامل که مستقیماً داخل مرورگر اجرا می‌شه و تمامش توی یک فایل HTML با حجم کمتر از 15 مگابایت جا شده. بدون استفاده از هیچ فایل یا دارایی خارجی!\n\nدیگه توی این مرحله، تنها محدودیتی که وجود داره خلاقیت شماست! (البته جیب ددی هم بی تاثیر نیست برای خرید توکن)\n\nلینک بازی:\n\n sunwind-cycling-h7k9.tokengremlin.chatgpt.site \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-12T11:31:02+00:00",
-      "published_epoch": 1797075062,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/ccU6X7ptCnLhbHMg_bq8WaVzhLadOaZrjhkFMDUwz6kBMqvg8VVHdoqyhbDw0LX4rDWANs7jio2LoRxfjB1Ro3CY7G2d8WWk7Y0wSX7f-LglTCYslGICPr8lHhtQCG0vhlluemueEcUXuhjGXb27C6RQS7OFgWKNiZsZQ5UpjDMvYy6eZi-c_VME5W2UDgT0mcP-Xp0CpnrFh6OugT0pmGRo0MJCqoX4WZb0ki5TwQ9vFTLkpHKMBBOw0HOMT3R8nWtNJTGbCUMzf6AuSLdHvE6DWjG67OPHIofLy48Djo287V0A1v6wcIHGc3oatPHkXw_eGcXSeUMDRKP_9Ep3Ug"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "04fbd4dc15cb6d5e",
-      "title": "ادعای ساخت سلاح هسته‌ای در ایران و تأیید مشارکت در حملات سایبری از سوی دو نماینده مجلس",
-      "link": "https://www.radiofarda.com/a/iran-mp-says-iran-working-to-build-nucler-weapon/33918460.html",
-      "summary": "دو نماینده مجلس شورای اسلامی در اظهاراتی جداگانه از تلاش جمهوری اسلامی برای ساخت سلاح هسته‌ای و مشارکت ایران در حملات سایبری سخن گفتند",
-      "source_id": "radio_farda",
-      "source_name": "Radio Farda",
-      "source_name_fa": "رادیو فردا",
-      "category": "persian",
-      "published_at": "2026-12-12T11:15:54+00:00",
-      "published_epoch": 1797074154,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://gdb.rferl.org/1fac091e-29c6-4d86-5b9e-08decd277110_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "193923c28588cd0b",
-      "title": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه",
-      "link": "https://t.me/MatinSenPaii/6083",
-      "summary": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه \n\nیعنی خروجی یه فایل SVGـه که می‌تونید بخونیدش و دستی ادیتش کنید؛ شکل‌ها می‌شن path، متن می‌شه text و حرکت هم با transform ساخته می‌شه. قشنگ‌ترین بخشش صداست: صدا به یه سری ضریب کسینوسی تبدیل می‌شه که همون توی مرورگر دیکد می‌شه و توی مثال خودشون ۱۰۷ خط کد، ۷۳ هزار سمپل صدا رو بازسازی می‌کنه.\n\nمزیتش برای شما اینه که اگه یه رنگ یا یه حرکت رو دوست نداشتید، لازم نیست کل کار رو از اول جنریت کنید؛ همون یه خط کد رو عوض می‌کنید. برای موشن گرافیک و طراحی یعنی کنترل خروجی دست خودتونه. به قول کاوه ، عکس و ویدیو و صدا بالاخره یه زبون مشترک پیدا کردن.\n\nفقط فعلا مدل و کد قابل اجرا منتشر نشده؛ روی گیت‌هاب فقط پیپر و نمونه فایل‌هاست و خودشون هم گفتن این تازه نقطه شروعه.\n\n 🔗 ریپو \n ✉️ t.me/MatinSenPaii",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-12T10:16:01+00:00",
-      "published_epoch": 1797070561,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/aaNmIFPv_OlhBx5hC4JnXsQHMviBlYti0yjYQFJ2pVF4xQvGm6m-nxPzCgN3bqtvZB_G4Q38NGAqVkNrl2nkZANE4dmmytgAyrFq0FfDORPfJtd-MayJse9oNP-4631q4h06xBVsUX1ColYVZk1Pk5Ii_P2AekCIyeTee7wOTCHoQ1YZu7uQERQU-u8kdDLlPg4AqI_x2cs5Xg4rjiYciO5BweprGA-GiXIAHzmujKAiS5o8dTofXjMg_PnVqzPtGC53pd36io8bAzs7WZ110vQOxENeoTLW6GSIizir67Af8_yIhMaoHf9gLzPVGLLDkxNzdXXtP8deUUFu-Ob5Rw.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "4d1ee1eaa4b7cae7",
-      "title": "ترامپ در پی موج حملات سایبری دستور تقویت امنیت شبکه‌های دولتی آمریکا را صادر کرد",
-      "link": "https://www.radiofarda.com/a/trump-signs-national-security-memo-requiring-upgrades-to-federal-cyber-networks/33918424.html",
-      "summary": "ترامپ با امضای یک یادداشت امنیت ملی، به نهادهای دولتی آمریکا دستور داد استفاده از فناوری‌های هوشواره را برای شناسایی آسیب‌پذیری‌های امنیتی و مقابله با حملات سایبری گسترش دهند.",
-      "source_id": "radio_farda",
-      "source_name": "Radio Farda",
-      "source_name_fa": "رادیو فردا",
-      "category": "persian",
-      "published_at": "2026-12-12T09:59:05+00:00",
-      "published_epoch": 1797069545,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://gdb.rferl.org/8825f5a6-8055-4e84-a85f-29aeb0f39363_cx10_cy16_cw89_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "4a668b8eb1fc9ede",
-      "title": "۲۱ آذر، هشتادمین سالروز نجات آذربایجان و پاسداری از تمامیت ارضی ایران را گرامی می‌داریم.",
-      "link": "https://t.me/OfficialRezaPahlavi/1924",
-      "summary": "۲۱ آذر، هشتادمین سالروز نجات آذربایجان و پاسداری از تمامیت ارضی ایران را گرامی می‌داریم.\n\nپس از پایان جنگ جهانی دوم، شوروی از اجرای تعهد خود برای خروج به‌موقع نیروهایش از ایران سر باز زد و با تشکیل فرقه دموکرات آذربایجان، در پی جدایی این خطه از پیکره ایران بود. اما با پایمردی مردم غیور آذربایجان، ایستادگی و عزم راسخ پدرم در پاسداری از تمامیت ارضی ایران، تدبیر چهره‌های ملی و رشادت سربازان و افسران ارتش شاهنشاهی ایران، این توطئه شکست خورد و حاکمیت ملی ایران بر آذربایجان برقرار شد.\n\nآذربایجان، در شاهنامه فردوسی «جای بزرگان و آزادگان» است؛ جایگاه آتشکده آذرگشسب، از بزرگ‌ترین نیایشگاه‌های ایران باستان، و سرزمین ستارخان‌ها و باقرخان‌ها.\n\nپدرم همواره عشق و دلبستگی ویژه‌ای به آذربایجان و مردمانش داشت. نام این دیار قهرمان‌خیز با تاریخ، هویت و سربلندی ایران گره خورده است. ۲۱ آذر گواهی ماندگار بر پیوند ناگسستنی آذربایجان با ایران و عزم ملت ما در پاسداری از استقلال و یکپارچگی میهن است.\n\nپاینده ایران،\nرضا پهلوی\n\n @OfficialRezaPahlavi",
-      "source_id": "tg_OfficialRezaPahlavi",
-      "source_name": "@OfficialRezaPahlavi",
-      "source_name_fa": "@OfficialRezaPahlavi (کانال رسمی شاهزاده رضا پهلوی)",
-      "category": "telegram",
-      "published_at": "2026-12-12T09:51:11+00:00",
-      "published_epoch": 1797069071,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/uhXbQ5lNl_86tQ1i2-SArCykJM1HJT0HdJKivIMiIF0Ii9ZEFAPTXm3rvCWVIsbkBWIB9ZDdCARn6EK6K6Z4SjQvJhVmvQGCWOhfYrADhw0XDE4FpQmA95SxB5XPslSJtzfh2bV-G3emhS1mzNjQnn28E8zlohzWSQ3mFc2xBWaCAKj-Q2f3wv5MFicjScT5E48b7jII3jy2kgRfoCWzvBn6j-TwO82O2lsTrntJYSbGjB6U9hbZRep5geDw2pfmAHFaO4TblONA1dxm-0b2nMggNFKwzWgD6MBbqxic9wOSfw3Z2srQOQ8G18yNhFljarZjBua98RCAWujTuf9byA.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "7baea5c6b0a9e108",
-      "title": "تصمیم اتحادیه اروپا برای محدودیت ورود سیگار از سایر کشورهای عضو",
-      "link": "https://www.dw.com/fa-ir/تصمیم-اتحادیه-اروپا-برای-محدودیت-ورود-سیگار-از-سایر-کشورهای-عضو/a-80207367?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "در حال حاضر می‌توان با خود تا ۸۰۰ نخ سیگار را از سایر کشورهای اتحادیه اروپا به آلمان آورد. اما قرار است این کار در آینده دیگر امکان‌پذیر نباشد. وزیران دارایی اتحادیه اروپا در این باره تصمیم گرفته‌اند.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T09:36:00+00:00",
-      "published_epoch": 1797068160,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "c97fe2cb51cb73d2",
-      "title": "...",
-      "link": "https://t.me/patt_channel_x/254",
-      "summary": "...",
-      "source_id": "tg_patt_channel_x",
-      "source_name": "@patt_channel_x",
-      "source_name_fa": "@patt_channel_x (کانال پترنی‌ها)",
-      "category": "telegram",
-      "published_at": "2026-12-12T09:05:18+00:00",
-      "published_epoch": 1797066318,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "bc22e8fa4427c42c",
-      "title": "کنگره آمریکا بدون تصویب بودجه اضافی برای جنگ با ایران، به تمدید بودجه دولت رأی داد",
-      "link": "https://www.radiofarda.com/a/33918379.html",
-      "summary": "مجلس سنای ایالات متحده که در کنترل جمهوری‌خواهان است، روز جمعه ۲۰ آذر در حالی به تمدید بودجه دولت و جلوگیری از تعطیلی آن رأی مثبت داد که تلاش دولت دونالد ترامپ برای دریافت بیش از ۲۰۰ میلیارد دلار بودجه اضافی برای تأمین هزینه‌های جنگ با ایران به نتیجه نرسید.\nاختلافات جمهوری‌خواهان و دموکرات‌ها، از جمله بر سر نحوه تأمین مالی جنگ با ایران، مانع تصویب بسته جامع بودجه‌ای شد و کنگره در نهایت به تمدید مو...",
-      "source_id": "radio_farda",
-      "source_name": "Radio Farda",
-      "source_name_fa": "رادیو فردا",
-      "category": "persian",
-      "published_at": "2026-12-12T08:27:22+00:00",
-      "published_epoch": 1797064042,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://gdb.rferl.org/75455c87-4259-4b76-9372-e8f6a8e552e1_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d95a1dc6b66091ed",
-      "title": "آتلانتیک: ترامپ در فکر صدور فرمان حمله به کوبا",
-      "link": "https://www.dw.com/fa-ir/آتلانتیک-ترامپ-در-فکر-صدور-فرمان-حمله-به-کوبا/a-80207055?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "مجله آمریکایی آتلانتیک از بررسی طرحی در دولت ترامپ برای عملیات نظامی با هدف برکناری حکومت کوبا خبر داده است. به گفته منابع آگاه، صدور مجوز این عملیات ممکن است تا پایان دسامبر انجام شود.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T07:50:00+00:00",
-      "published_epoch": 1797061800,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "1e185d575c7df443",
-      "title": "پیشرفت Astra توی سه ماه؛ همون صحنه، این بار صددرصد با کد",
-      "link": "https://t.me/MatinSenPaii/6081",
-      "summary": "پیشرفت Astra توی سه ماه؛ همون صحنه، این بار صددرصد با کد \n\nپیتر گوستف سه ماه پیش با GPT-6 Astra صحنه‌ی معروف کریگ فدریگی توی اپل پارک رو توی بلندر بازسازی کرده بود؛ خروجی محو و شبح‌مانند بود. حالا با GPT-6.3 Astra دوباره سراغ همون صحنه رفته، ولی این بار بدون بلندر و صددرصد با کد C++ رندر گرفته.\n\nویدیوی اول مال سپتامبره، ویدیوی دوم مال امروز. خودتون مقایسه کنید چقدر به اصل صحنه نزدیک‌تر شده؛ شیشه‌ها، بازتاب‌ها و جزئیات اتاق خیلی بهتر درومدن، هرچند خود شخصیت هنوز بافت شطرنجی داره.\n\n 🔗 منبع \n ✉️ t.me/MatinSenPaii",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-12T07:41:02+00:00",
-      "published_epoch": 1797061262,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/pq-NqHCXAUuQBFXYryretaGFE_s1iL_hhAXjo3UaeG5xjpJOveVjjnOXOyYk4lph6tMdNEpKWDkxCD9CSpsv-JnKvxa6tzBOWdl5RZ48qIUpgoi5ZQ27qEm3G2HIzswtvIKI-6yIO66hpA3k787sxNR5m4dVz6Ei1ZckG-BczBlOKQHxDMYCIVbXIfbS0W47UU23Q5osQDX7oY17JeP3872X65VPjJB7JuZpKwZa5VpO2ZeCgV98yvlse3Ul6iemTmPYtu942h0tSl01nKAMrB_w5Ded7oHIy_i_ulbBXHMEOd9QAxRhi0BEH9_V-rPGAYICYjifdAkzgohs3d9BJg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "2341fda2359130fc",
-      "title": "مجتبی خامنه‌ای اعلام کرد که مرجعیت شیعه را نمی‌پذیرد",
-      "link": "https://www.dw.com/fa-ir/مجتبی-خامنه‌ای-اعلام-کرد-که-مرجعیت-شیعه-را-نمی‌پذیرد/live-80206590?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در پیامی مکتوب از سوی رسانه‌های حکومتی منتشر شد، اعلام کرد که با وجود درخواست شماری از روحانیون، حاضر به پذیرش جایگاه مرجع تقلید شیعه نیست.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T06:43:00+00:00",
-      "published_epoch": 1797057780,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "744e3a31dd1f52a1",
-      "title": "هارنس سنگین مدل ضعیف‌تر رو نجات می‌ده، مدل قوی رو خفه می‌کنه",
-      "link": "https://t.me/MatinSenPaii/6080",
-      "summary": "هارنس سنگین مدل ضعیف‌تر رو نجات می‌ده، مدل قوی رو خفه می‌کنه \n\nتوی r/AI_Agents خلاصه‌ی مقاله Freehand v2 از Microsoft Research رو گذاشتن؛ ۵ تا بنچمارک و ۱۹۱ دور ارزیابی. طرز کارش این شکلیه که هارنس سبک فقط یه ابزار bash داره و پرامپتش حدود ۲۰۰ کلمه‌ست، در برابر هارنس‌های رسمی با هزاران کلمه دستور و بیشتر از ۲۰ تا ابزار.\n\nروی Terminal-Bench 4 مدل‌های رده پایین با هارنس رسمی ۵٫۱ تا ۶٫۷ امتیاز(از ۱۰۰) جلوتر بودن؛ مثلا کلاد کد با Sonnet 5.5 شد ۴۱٫۶٪ در برابر ۳۴٫۹٪.\n\nولی روی مدل‌های frontier ورق برمی‌گرده: Freehand توی هر ۱۱ حالت برده، میانگین ۵٫۱ امتیاز جلوتر و هزینه‌ی هر تسک ۴۵٪ کمتر؛ ۳٫۸۹ دلار در برابر ۷٫۱۴ دلار.\n\nفعلا همه‌ی تست‌ها توی کانتینر با دسترسی shell بوده و استک بدون shell هنوز تست نشده.\n\n 🔗 منبع \n ✉️ t.me/MatinSenPaii",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-12T06:33:01+00:00",
-      "published_epoch": 1797057181,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/XidWqh44Aie_wHDe81Yysu6KOZl24UA4D9r_i7_cb30W2X47iTC1F6gT7AX92LCjPPp2UejMICrNlMhJ6ILWs_J3OAvQ2UwmgVLaYaECPu2183HB6Jh9KEchhxwiesRnti5geDdokuWBFmb5uEDJ909qWpF7hzs1Nzc0fTicKNA5Nq6KrTosE1TJo4Hp2HvLLY8Wlf8GBbAr9NzQsFgpkomVWGf2caJyj7yA1Xc0Gy8kL_vEPWc4eZx7KKT46cn2H8w4PZCoYzMt_xO0BjqFcufEbiwM6Dw5pI1jgx3b1dz09eiT8zW5ERvCZgcFQdbpL4zdlgE1dFm59zVdbjjEUA.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d117d3941d132e6a",
-      "title": "📅 برنامه‌های رستم مدیا | شنبه ۲۱ آذر:",
-      "link": "https://t.me/Rostamchannel/8585",
-      "summary": "📅 برنامه‌های رستم مدیا | شنبه ۲۱ آذر:\n\nنفت و مشروطه\nبازگشت مخالفان سرشناس به ایران؟ مستند دویچه وله فارسی\nمحسن سازگارا؛ همراه خمینی چگونه به یک مخالف تبعیدی تبدیل شد\nمستند همه به دنبال این مرد هستند\nکتاب خاطرات من و فرح پهلوی\nمردم هنوز به تغییر رژیم امیدوارند\nخلاصه اخبار وب‌سایت‌های خبری\n\n 👨‍💻 تیم پشتیبانی رستم‌مدیا آماده پاسخ‌گویی به سوالات شماست.\n\n @rostamsupport \n\n 💻 نسخه ویندوز نرم‌افزار \n 📱 نسخه اندروید نرم‌افزار",
-      "source_id": "tg_Rostamchannel",
-      "source_name": "@Rostamchannel",
-      "source_name_fa": "@Rostamchannel (کانال رستم (دور زدن فیلترینگ))",
-      "category": "telegram",
-      "published_at": "2026-12-12T03:44:19+00:00",
-      "published_epoch": 1797047059,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/h6oKC0OBO3i3sScke4GlmV__JLNETvNb_uBSs8yKJZHIij1EaGZEdlcxeb7_S4GZu_W9y64ILt9hE2CaX61r6eR4LaXbZEp0XOyNDbL0IH3sYTiyP1OntCDE-QOK1s2S_5ju7hGMHt02xkk4znPnvS0PvcKkff91woMrUUxfS-XOWJ-_5xjRPOXenL2ATtFGd74_aVzJdOvGp3slWktGXRREOxpZu_ZV8ChPDVm0KgkPLdyO9DEx25UIfH0gRZSF-NpYeRlnsLnXMwcFghYVTt79NcAW-6VZNQ0gcPRqXl6DGgfzoplupIC5EW77LLQzPiIsK8Q2PsaAM87HWbBxhg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "28fe8c8c4ece4c68",
-      "title": "هشدار امنیتی: نفوذ به سایت‌های وردپرسی با افزونه Woodmart Plus ⚠️",
-      "link": "https://t.me/M4tinBeigi/642",
-      "summary": "هشدار امنیتی: نفوذ به سایت‌های وردپرسی با افزونه Woodmart Plus ⚠️ \n\nاگه روی سایتت افزونه Woodmart Plus داری، این هشدار رو جدی بگیر.\n\nچند روزه گزارش‌هایی منتشر شده که سایت‌های وردپرسی با این افزونه نفوذ شدن؛ مهاجم فایل‌های PHP مخرب توی public_html می‌ذاره، فایل‌هایی شبیه wc-xxxx.php، که می‌تونن سایت رو از کار بندازن و خطای ۴۰۴ بدن.\n\nکاری که باید بکنی:\n۱) افزونه رو به‌روز کن یا تا اطلاع ثانوی غیرفعالش کن.\n۲) توی public_html دنبال فایل‌های مشکوک PHP بگرد و حذفشون کن.\n۳) فقط حذف فایل کافی نیست؛ اگه حفره بسته نشه، حمله تکرار می‌شه. کدهای مخرب رو پاک‌سازی کن و رمزها رو عوض کن.\n\nو یه نکته جدا: قالب WoodMart هم تو نسخه‌های قبل از 8.6.8 یه آسیب‌پذیری تزریق SQL داره؛ قالب رو هم به 8.6.8 یا بالاتر آپدیت کن.",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-12T01:11:06+00:00",
-      "published_epoch": 1797037866,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/EMEQHpAGynjdA9rngEaWY_QFTR1ACpcIodXcjK69vJs5BixdlZdfCyZkPfMI2bdcwfO6DTtVcY6WdhLDijPY3N2rpGj-wmr6Chd-6YZS2NiVoCXzwLi4nD056S4RnE049VKV9zOL-obDYJeifLKdO5HUgvNAS9YxX_GolRy2AcKhknrSk6y6bHX6Mvd6IMuBT7tLch-IovQAwvbcvHkMKrFSdj4RZ6SDAta2vQB1Q_cYoxPrWmYPC62geT8jaTCSCR_wZaFyNBt28dkwa5sVykp7_OLF1OlFJePjfqb0kDRxkmnq1ePzHNO-gAJhIttdBbJunc1pYJsjMF4zd7yAbA.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "b8de91648397a099",
-      "title": "آیا توانایی ایران برای اعمال فشار از طریق تنگه هرمز رو به کاهش است؟",
-      "link": "https://www.bbc.com/persian/articles/cmn5090dzrnno?at_medium=RSS&at_campaign=rss",
-      "summary": "افزایش گزارش‌های نظامی ایران درباره برخورد نفتکش‌ها با مین و استفاده از ادبیاتی هرچه شدیدتر در این گزارش‌ها نشان می‌دهد که تهران در پی تقویت این تصور است که کنترل تنگه هرمز را در دست دارد و همچنان می‌تواند از آن به‌عنوان اهرم فشار راهبردی استفاده کند.",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-12T00:18:55+00:00",
-      "published_epoch": 1797034735,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9c4/live/14f051c0-f587-11f1-a11e-7d1d67700488.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "e81a482983cdaebf",
-      "title": "آنتروپیک شرکت 5 ساله هوش مصنوعی در مسابقه دو با زدن یک پس گردنی به کمپانی تسلا از آن جلو زد و با ارزش بازار 1.5 تریلیون ...",
-      "link": "https://t.me/Linuxor/6589",
-      "summary": "آنتروپیک شرکت 5 ساله هوش مصنوعی در مسابقه دو با زدن یک پس گردنی به کمپانی تسلا از آن جلو زد و با ارزش بازار 1.5 تریلیون دلار به مقام 10 ام رسید.\n\nکمپانی تسلا هنوز گیج است و نفهمیده پس گردنی را از چه کسی خورده!\n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-11T22:56:30+00:00",
-      "published_epoch": 1797029790,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "ff732aa38fc79893",
-      "title": "خب، باید بگم که کم کم دوباره داره از هرمس خوشم میاد",
-      "link": "https://t.me/MatinSenPaii/6079",
-      "summary": "خب، باید بگم که کم کم دوباره داره از هرمس خوشم میاد",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-11T22:51:33+00:00",
-      "published_epoch": 1797029493,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/mgufjhpzmZjtL92wdxsd94NUWWDU5JNsKzCSf0jMgJUCpDDJC9Qo06SqYg_hRgs5WYcCg2-x6UzfWG0BXt1E1MvJ4Z-7qCy1bEvjhwrk7jEEl_lxLf97YDVts_Vq6vqobf8vBiohQUmqZMiTGCYccTfQ5fbSUFf6-1MY6xCTLg0Xx1r83ck9taFY54J7bsj-ljPu2i0prVrElykeWKk0TxPMjjAoGf_-fmEAsdbxSM7S2PcV7bH5bl9RX11dbdzP6ZBP6TGjsWgr_zUhI9iSZIg7--pKQV1Jyncy0kpouMeg1jW3tWkqvxEIfYMznPozjkmHI0AURB9dM0xiaUkwkg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "0234c87a78edb38f",
-      "title": "این وسط GPT 6.3 Astra هم اومده و باحاله",
-      "link": "https://t.me/MatinSenPaii/6078",
-      "summary": "این وسط GPT 6.3 Astra هم اومده و باحاله",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-11T22:44:50+00:00",
-      "published_epoch": 1797029090,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "ae3dcd82927ae1bd",
-      "title": "طراحیش واقعا چشم‌نواز شده و خفن",
-      "link": "https://t.me/MatinSenPaii/6077",
-      "summary": "طراحیش واقعا چشم‌نواز شده و خفن",
-      "source_id": "tg_MatinSenPaii",
-      "source_name": "@MatinSenPaii",
-      "source_name_fa": "@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))",
-      "category": "telegram",
-      "published_at": "2026-12-11T22:33:35+00:00",
-      "published_epoch": 1797028415,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/F-mpVyluPJDQaBwsGJxCCNFdqAPKoGJ_VS-XdMVuGox4_lkl94VXjdta0GrFcH4ngzFUFbHryA_B_oDfU6oiVMZPin7SWOZ_bMqsbeKWrfYxPOnL1OOx-W5TfZd372yYOqK5_wNTb-p26aZnXRw3UqM4S2DFXVqIDkka5M1i_TZfBcsjlvh9JhDLDCZYCIyGiuqr3XDufUNrwxKwyiNydS0fRqpH2G595L3FiqStnlA4bW7Yy9JmYmuJLp93T70QLh355qSDL1rJVNu238zWBKexnIc9Y2vPP0Sy36MI5mevC5aS8ltAbAzboAJISqtk9VsXY2VMtJZD-m3cQn7Kpg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "db5fecea23371cb2",
-      "title": "طراحی جدید هرمس دسکتاپ 🤌🏻",
-      "link": "https://t.me/M4tinBeigi/641",
-      "summary": "طراحی جدید هرمس دسکتاپ 🤌🏻",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-11T21:38:15+00:00",
-      "published_epoch": 1797025095,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/v_LMngiUSM8XIXOkAoUOIXk6yLSsQ3rN_dPOgUgKQC9atox7H5JAvl5DeIiqkKcFpdg1tTcPferDtWOHWaCh87judBNi6kMznH3g29bioEeKKsWF7Fu0d0YBxXJGeJWHEpcPfcBsgfRYJr-WDYgK2J1Yn6BnL6lmy4pNsyI7WQcgyGjuOaaAUH0wWnQMIEcm1m1aNlH7zQxri0NbT00mjjZDkAvveFu_46-5lubJ_j2PS-ytZXx4dvBu0c_y-sH5fWwCrv3kiXEA0NVCNX9W2VkZk8Lb65ofOoTfNCgzhEica3C3Oku1G2xrpODFDHvveyjWegsdHlNqFsVc5Slc2g"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "996a5644952ab1a3",
-      "title": "انیمیشن جدید سازندگان Arcane معرفی شد",
-      "link": "https://t.me/M4tinBeigi/640",
-      "summary": "انیمیشن جدید سازندگان Arcane معرفی شد\nاز دنیای ولورانت\nValorant: Operation Nightfal",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-11T21:37:17+00:00",
-      "published_epoch": 1797025037,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/Lwb2MQAOuUIx1WTDLBcensQWR95qwfjLTxVi3PhsijUdUBxlGc8Kj7iIJWxGqRi0shte1XrHYQyV4dceeLgwSEJLuLKPszP7WHTSehclKQFOW4Roq2mjQO03ZHSorpV12J0BE9i5ZIKawpqfoqBZAr2KPTXyYoYGzRTnrxovnaPxaBDyCzABYp22HMSnSp7kZejDYNV4eAMZBfbLYQL5KuwS0twz9jwZ4__eSLIPejhCMNh4V4fuVNLMni0jZ7z77rWo0Hdljhxidevdd4Nh7-wYHMAoJAbv3xE0ocdLwj2M8oYgHEq0oJWmWTI3LX2LNn_OMAdyKJH4_5pxUwF_rQ"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "9997d4d686b2f055",
-      "title": "واکنش بسنت به بحران سلامت در ایران؛ اکسیوس: سپاه با ارسال داروهای آمریکایی مخالفت کرد",
-      "link": "https://www.radiofarda.com/a/medicine-crisis-in-iran-bessent-axios/33918130.html",
-      "summary": ".",
-      "source_id": "radio_farda",
-      "source_name": "Radio Farda",
-      "source_name_fa": "رادیو فردا",
-      "category": "persian",
-      "published_at": "2026-12-11T20:51:50+00:00",
-      "published_epoch": 1797022310,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://gdb.rferl.org/673801ac-2936-466c-86ee-03112b58da57_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "6f487ecd73863be8",
-      "title": "هک نستله؛ باج ۸۰ میلیون دلاری با بیت‌کوین! 🍫 ⚠️",
-      "link": "https://t.me/M4tinBeigi/639",
-      "summary": "هک نستله؛ باج ۸۰ میلیون دلاری با بیت‌کوین! 🍫 ⚠️ \n\nنستله، غول صنایع غذایی دنیا، تایید کرد هک شده؛ دسترسی غیرمجاز به اطلاعات کارمندها، مصرف‌کننده‌ها و شرکای تجاری.\n\nگروه هکری Emperador می‌گه حدود ۳۶۰ هزار فایل، ۵۱ گیگابایت، دزدیده؛ از پرونده‌های کارمندا و عکس‌های شناسایی تا لاگ‌های پرداخت. ۸۰ میلیون دلار بیت‌کوین یا مونرو می‌خوان، وگرنه ۲۶ دسامبر همه‌چیز رو منتشر می‌کنن.\n\nیه نکته مهم: خود نستله حجم و محتوای دزدیده‌شده رو تایید نکرده، و تو سایت نشت گروه عدد ۱۷ گیگ دیده می‌شه؛ پس این ارقام فعلاً ادعای هکرهاست.\n\nاگه نستله پرداخت کنه، این بزرگ‌ترین باج کریپتویی تاریخ می‌شه؛ رکورد قبلی ۷۵ میلیون دلار بود.",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-11T20:20:10+00:00",
-      "published_epoch": 1797020410,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/E2N5KKX1NF9LiGbDvxlbmzqFz-uxOjdevQgu1AGfkd0O79WEDbHTh9TBL6Gm3xzf8PO4mdW2nZh-aVLh4KlKGxntIacYuJZqtm_16BmssIIAJh2qiQjplxnLW5gggDozUbKXrsu24-pBIXbRwb8ssL1eGKqssXWZhGzTCYKAELyCY74dYfw5g8pZNWyIkrA3dDNGwQ2ZD1k8fgxhyOIwG4OYDqUKlxh3MGXl99xBtnTumcdko1hEpsIza_y2fI85GYl-ip0RYwkEBGCkJH6ey6h2Q0T8gjjF5D3vNSeiqEBrnEAE1-nKciYEIir8v90TKQL7fQkPRuz3_dnBm5yzyw.jpg"
       ],
       "local_media_path": null
     }
