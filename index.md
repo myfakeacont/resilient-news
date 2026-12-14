@@ -2,7 +2,7 @@
 
 سامانه مانیتورینگ چندرسانه‌ای خودکار از منابع مستقل فارسی، کانال‌های تلگرام، توییتر و خبرگزاری‌های مادر بین‌المللی با **هزینه صفر (Zero LLM Tokens)** و سازگار با محدودیت‌های شدید اینترنت ملی در ایران.
 
-⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-14 07:46 IRST`
+⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-15 01:39 IRST`
 
 ### 🚀 راه‌های دسترسی سریع در شرایط فیلترینگ و اینترنت ملی:
 1. **فایل متنی سبک (Raw Markdown):** دریافت مستقیم [`news/latest.md`](news/latest.md) از طریق CDN گیت‌هاب با حجم اندک.
@@ -13,69 +13,77 @@
 
 ## 📌 مهم‌ترین سرخط‌های جاری
 
-- **`بی‌بی‌سی فارسی`** [پوتین به دعوت ترامپ در اجلاس گروه ۲۰ به طور مجازی شرکت می‌کند](https://www.bbc.co.uk/persian/live/c6jd7vz401v7t?at_medium=RSS&at_campaign=rss) — `07:46 IRST` / `04:16 UTC`
-  > کرملین تایید کرده که ولادیمیر پوتین به دعوت دونالد ترامپ در اجلاس گروه ۲۰ که به زودی در فلوریدا آغاز خواهد شد، به صورت مجازی شرکت خواهد کرد. این خبر موجب واکنش رهبران شرکت‌کننده شده و در حالی که برخی از ترک جلسه در صورت حضور آقای پوتین سخن گفته‌اند، اندی برنام، نخست وزیر بریتا...
-
-  ![Media](media/2026-12-14/36a5ac8841484054.jpg)
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ آیزنکوت برای دیدار با ترامپ به آمریکا می‌رود](https://www.bbc.co.uk/persian/live/c6d91wpwy2wdt?at_medium=RSS&at_campaign=rss) — `07:46 IRST` / `04:16 UTC`
+- **`بی‌بی‌سی فارسی`** [انتقاد تند پوتین از اروپا در نشست گروه ۲۰؛ برنام: پوتین می‌تواند کشتار را پایان دهد](https://www.bbc.co.uk/persian/live/c6jd7vz401v7t?at_medium=RSS&at_campaign=rss) — `01:39 IRST` / `22:09 UTC`
+  > ولادیمیر پوتین با ارتباط ویدئویی به نشست سران گروه ۲۰ پیوست و در سخنرانی‌ خود به تندی از اروپا انتقاد کرد. در مقابل اندی برنام، نخست‌وزیر بریتانیا هم گفت که پوتین «می‌تواند همین حالا به کشتار پایان دهد.» علیرغم حضور برخی کشورهای غیر عضو، اوکراین به این نشست دعوت نشده است.
+- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ آیزنکوت برای دیدار با ترامپ به آمریکا می‌رود](https://www.bbc.co.uk/persian/live/c6d91wpwy2wdt?at_medium=RSS&at_campaign=rss) — `01:39 IRST` / `22:09 UTC`
   > مقام‌های آمریکایی و اسرائیلی تایید کرده‌اند که گادی آیزنکوت، نخست‌وزیر اسرائیل، هفته آینده در فلوریدا با دونالد ترامپ، رئیس‌جمهور آمریکا، دیدار می‌کند. آقای آیزنکوت در روزهای اخیر با گرفتن رای اعتماد از کنست توانسته دولت جدید اسرائیل را تشکیل دهد و به دوران رهبری بنیامین نتانی...
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 محسن قدیمی، برادر جاویدنام مهدی قدیمی، فوتبالیست ۲۶ ساله‌ای که ۱۹ دی ۱۴۰۴ در فریدون‌کنار به دست نیروهای سرکوب جمهوری ا...](https://t.me/IranintlTV/371509) — `01:25 IRST` / `21:55 UTC`
+  > 🔻 محسن قدیمی، برادر جاویدنام مهدی قدیمی، فوتبالیست ۲۶ ساله‌ای که ۱۹ دی ۱۴۰۴ در فریدون‌کنار به دست نیروهای سرکوب جمهوری اسلامی کشته شد، ویدیویی از خود در کنار مزار مادر و برادرش در اینستاگرام منتشر کرد و گفت: «دست مادرم را می‌بوسم که چنین شیر پسری را تربیت کرد.»
 
-  ![Media](media/2026-12-14/8fe56fa9c41ca095.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [اخبار نیم‌روزی | یکشنبه ۲۲ آذر](https://t.me/IranintlTV/371378) — `07:39 IRST` / `04:09 UTC`
-  > اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+ 🔹️ او پیش از ...
+
+  ![Media](media/2026-12-14/c19305f4cdef2c28.jpg)
+- **`بی‌بی‌سی فارسی`** [مدیرعامل آنتروپیک می‌گوید «خود ما هم نمی‌دانیم» مدل‌های هوش مصنوعی چگونه کار می‌کنند](https://www.bbc.com/persian/articles/c9rkg33kjdnzo?at_medium=RSS&at_campaign=rss) — `01:17 IRST` / `21:47 UTC`
+  > آمودی به شبکه خبری سی‌بی‌اس، شریک خبری بی‌بی‌سی در آمریکا، گفت: «این کار بیشتر شبیه پرورش یک گیاه است تا طراحی یک پل.»
+
+  ![Media](media/2026-12-14/9e9de428ba95e278.jpg)
+- **`ایران اینترنشنال`** [یوونتوس ۱-۲ مونزا؛ شکست غیرمنتظره بانوی پیر در خانه با گل به خودی](https://www.iranintl.com/202612140417) — `01:12 IRST` / `21:42 UTC`
+  > تیم فوتبال یوونتوس در هفته پانزدهم رقابت‌های سری آ ایتالیا با نتیجه ۲ بر یک مقابل مونزا شکست خورد تا سه امتیاز این دیدار را از دست بدهد.
+
+  ![Media](media/2026-12-14/1d4033e547e95248.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [ترجمه ماشین:](https://t.me/VahidOnline/79474) — `01:09 IRST` / `21:39 UTC`
+  > ترجمه ماشین:
+ترامپ: خب، من با آن گفته موافقم. همه جنگ‌ها باید پایان یابند. از این حرف خوشم می‌آید. اما گاهی باید برای پایان دادن به یک جنگ، وارد جنگ شد.
+
+برای مثال، در مورد ایران، آنها نباید سلاح هسته‌ای داشته باشند. ما ضربه بسیار سختی به آنها زدیم. آنها دیگر آن کشور سابق نیست...
+
+  ![Media](media/2026-12-14/d15467e3b698c6ef.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [محسن رضایی، دبیر شورای عالی امنیت ملی در جمهوری اسلامی، شامگاه دوشنبه ۲۳ آذر ۱۴۰۵، دونالد ترامپ، رییس‌جمهور آمریکا و گاد...](https://t.me/VahidOnline/79473) — `01:04 IRST` / `21:34 UTC`
+  > محسن رضایی، دبیر شورای عالی امنیت ملی در جمهوری اسلامی، شامگاه دوشنبه ۲۳ آذر ۱۴۰۵، دونالد ترامپ، رییس‌جمهور آمریکا و گادی آیزنکوت، نخست‌وزیر جدید اسراییل را تهدید کرد و گفت در صورت آغاز جنگ از سوی آمریکا، تهران ترامپ را «به خاک سیاه می‌نشاند».
+رضایی در مصاحبه با صداوسیما گفت: ...
+
+  ![Media](media/2026-12-14/341d3d0e0ad585ca.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید با قطع شدن برق و خاموش شدن وسایل گرمایشی مجبور شده‌اند اجاق گاز ...](https://t.me/IranintlTV/371508) — `01:03 IRST` / `21:33 UTC`
+  > یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید با قطع شدن برق و خاموش شدن وسایل گرمایشی مجبور شده‌اند اجاق گاز را روشن کنند تا کمی از سرما کم شود: «جمهوری اسلامی جز گنده‌گویی، فریب، دزدی، دروغ و لاف چیزی نیست.»
+
+  ![Media](media/2026-12-14/5d3a8f684805a262.jpg)
+- **`Hacker News`** [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) — `00:42 IRST` / `21:12 UTC`
+  > Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ 
+ Comments URL: https://news.ycombinator.com/item?id=50897197 
+ Points: 9 
+ # Comments: 0
+- **`AP News Wire`** [G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5) — `00:40 IRST` / `21:10 UTC`
+  > G20 summit opens with leaders split on AI governance, trade and Ukraine    AP News
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، دوشنبه ۲۳ آذر در پاسخ به پرسشی درباره اظهارات ملانیا ترامپ مبنی بر ضرورت پایان یافتن ه...](https://t.me/IranintlTV/371507) — `00:34 IRST` / `21:04 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، دوشنبه ۲۳ آذر در پاسخ به پرسشی درباره اظهارات ملانیا ترامپ مبنی بر ضرورت پایان یافتن همه جنگ‌ها، گفت: «همه جنگ‌ها باید پایان یابند، اما گاهی برای پایان دادن به یک جنگ باید وارد جنگ شد.» 
+
+ترامپ درباره جمهوری اسلامی افزود: «آن‌ها نمی‌توانند سلا...
+
+  ![Media](media/2026-12-14/dbe4b8c13d48d575.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [هم‌زمان با لغو مذاکرات هوش مصنوعی آمریکا و چین بر سر محدودیت صادرات تراشه‌های پیشرفته، رهبران دو کشور قرار است درباره آت...](https://t.me/IranintlTV/371505) — `00:20 IRST` / `20:50 UTC`
+  > هم‌زمان با لغو مذاکرات هوش مصنوعی آمریکا و چین بر سر محدودیت صادرات تراشه‌های پیشرفته، رهبران دو کشور قرار است درباره آتش‌بس تجاری و همکاری در حوزه هوش مصنوعی گفت‌وگو کنند.
+
+گفت‌وگو با سحر تحویلی، پژوهشگر حوزه فناوری اطلاعات و هوش مصنوعی
  @iranintltv
 
-  ![Media](media/2026-12-14/05cb34550781cffe.jpg)
-- **`Reuters Wire`** [Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5) — `07:11 IRST` / `03:41 UTC`
-  > Australian prime minister urges human control of AI amid wave of cyberattacks    Reuters
-- **`یورونیوز فارسی`** [سپاه: به مرکز ارتباطات هدایت رادیویی پهپادها در پایگاه آمریکا در کویت حمله کردیم](https://parsi.euronews.com/2026/12/14/irgc-we-attacked-radio-communications-center-for-guiding-drones-at-us-base-in-kuwait) — `07:09 IRST` / `03:39 UTC`
-  > سپاه پاسداران بامداد دوشنبه در اطلاعیه‌ای اعلام کرد که با حملات موشکی و پهپادی، مرکز ارتباطات رادیویی برای هدایت پهپادهای آمریکایی را در پایگاه «علی السالم» کویت هدف قرار داده است. سپاه اعلام کرد که این اقدام را در پاسخ به حمله آمریکا در شب گذشته به یک دکل مخابراتی در جزیره هن...
-- **`@VahidOnline (وحید آنلاین)`** [سپاه پاسداران انقلاب اسلامی بامداد دوشنبه ۲۳ آذر با انتشار بیانیه‌ای اعلام کرد که نیروی هوافضای سپاه در حملات موشکی و په...](https://t.me/VahidOnline/79468) — `07:08 IRST` / `03:38 UTC`
-  > سپاه پاسداران انقلاب اسلامی بامداد دوشنبه ۲۳ آذر با انتشار بیانیه‌ای اعلام کرد که نیروی هوافضای سپاه در حملات موشکی و پهپادی، مرکز ارتباطات و هدایت رادیویی پهپادهای آمریکایی در پایگاه علی‌السالم کویت را هدف قرار داده و منهدم کرده است.
-سپاه اعلام کرد که این حملات در پاسخ به حمل...
+  ![Media](media/2026-12-14/e98899b8a5d1c3f6.jpg)
+- **`Reuters Wire`** [US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0RPV1VEYmZLeUZWZk5SQnRkeTlGa3ZxMC1QcWlnelByMGpudE5FWU5JeGhiOTNKX3l5UHZ5QmswaWV0dnphVzBES3BpRTdJTXQ0X2N5aDRVUGtOMXlsUFVCTkxJeV83dkJhU2xDMmoxWHJXM3VMa25LWTR1TU81MnJlT012Y1MyaHlTT1ZPMjNFSE5CRHBUSF9NV3pDVzJIQjFZTEJkZjBOMmxnY3c?oc=5) — `00:19 IRST` / `20:49 UTC`
+  > US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey    Reuters
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [اکسیوس گزارش داد ترامپ درباره مشارکت دولت جدید اسرائیل در حمله احتمالی دوباره به جمهوری اسلامی با گادی آیزنکوت گفت‌وگو ک...](https://t.me/IranintlTV/371504) — `00:18 IRST` / `20:48 UTC`
+  > اکسیوس گزارش داد ترامپ درباره مشارکت دولت جدید اسرائیل در حمله احتمالی دوباره به جمهوری اسلامی با گادی آیزنکوت گفت‌وگو کرده است. قرار است دو طرف در مارالاگو درباره نحوه برخورد با تهران دیدار کنند.
 
-  ![Media](media/2026-12-14/d2107c96bd8e81bb.jpg)
-- **`Reuters Wire`** [China's Xi says EU's trade diversification push should not mean excluding China - Reuters](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5) — `06:57 IRST` / `03:27 UTC`
-  > China's Xi says EU's trade diversification push should not mean excluding China    Reuters
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وال‌استریت ژورنال گزارش داد آمریکا پس از نگرانی درباره طرح احتمالی حمله به پایگاه فیرفورد در بریتانیا، ۱۲ بمب‌افکن بی-۱ ...](https://t.me/IranintlTV/371377) — `06:53 IRST` / `03:23 UTC`
-  > وال‌استریت ژورنال گزارش داد آمریکا پس از نگرانی درباره طرح احتمالی حمله به پایگاه فیرفورد در بریتانیا، ۱۲ بمب‌افکن بی-۱ را از آنجا خارج کرد. مقام‌های آمریکایی این طرح را بخشی از گسترش اهداف جمهوری اسلامی در غرب دانسته‌اند، اما بریتانیا درباره توان عاملان برای اجرای حمله تردید ...
+گفت‌وگو با آروین خشنود، کارشناس روابط بین‌الملل
+ @iranintltv
 
-  ![Media](media/2026-12-14/316a381c4e20ac1c.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، در میامی گفت جمهوری اسلامی بر اثر محاصره دریایی و عملیات نظامی آمریکا در «وضعیت بسیار ...](https://t.me/IranintlTV/371376) — `06:26 IRST` / `02:56 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، در میامی گفت جمهوری اسلامی بر اثر محاصره دریایی و عملیات نظامی آمریکا در «وضعیت بسیار بدی» قرار دارد و تورم ایران به ۳۰۰ درصد رسیده است. او افزود رهبری جمهوری اسلامی از میان رفته و «واقعا تغییر حکومت» رخ داده است.
-
-ترامپ از برنامه دموکرات‌ها ب...
-
-  ![Media](media/2026-12-14/4183451cebd71ea1.jpg)
-- **`@VahidOnline (وحید آنلاین)`** [اکانت ارتش کویت، ترجمه ماشین:](https://t.me/VahidOnline/79467) — `06:25 IRST` / `02:55 UTC`
-  > اکانت ارتش کویت، ترجمه ماشین:
-پدافند هوایی کویت در حال مقابله با حملات پهپادی دشمن است.
-
-ستاد کل ارتش کویت اعلام می‌کند که صداهای انفجار، در صورت شنیده شدن، ناشی از رهگیری حملات دشمن توسط سامانه‌های پدافند هوایی است.
-
-از همگان خواسته می‌شود دستورالعمل‌های امنیتی و ایمنی صادرشد...
-
-  ![Media](media/2026-12-14/e856d96d79304fce.jpg)
-- **`ایران اینترنشنال`** [وال‌استریت ژورنال: طرح نافرجام حمله به فیرفورد از مرحله‌ای تازه در جنگ پنهان ایران خبر داد](https://www.iranintl.com/202612146785) — `06:17 IRST` / `02:47 UTC`
-  > به گزارش وال‌استریت ژورنال، آمریکا پس از خنثی شدن طرح حمله به پایگاه فیرفورد در بریتانیا، ۱۲ بمب‌افکن بی‌ـ۱ خود را از آنجا خارج کرد. مقام‌های آمریکایی می‌گویند تهران دامنه اهداف خود در غرب را گسترش داده است.
-
-  ![Media](media/2026-12-14/c7aaa454d15e5401.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.](https://t.me/IranintlTV/371375) — `06:11 IRST` / `02:41 UTC`
-  > در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.
-بهترین بازیکن و مربی ۲۰۲۶ را هم شما انتخاب کنید.
-
-  ![Media](media/2026-12-14/0c60dccd68cc898b.jpg)
-- **`یورونیوز فارسی`** [ترامپ در دیدار با وزیر دفاع عربستان: شاید با حمله به ایران کار را یکسره کنیم](https://parsi.euronews.com/2026/12/14/trump-saudi-defense-minister-iran-we-may-go-offensive-finish-it-up) — `06:06 IRST` / `02:36 UTC`
-  > دونالد ترامپ شامگاه یکشنبه، در آستانه اجلاس گروه ۲۰ در فلوریدا، با خالد بن سلمان، وزیر دفاع عربستان سعودی، دیدار و درباره جنگ با ایران و حملات حوثی‌ها گفتگو کرد. ترامپ در گفتگو با خبرنگاران از احتمال حمله مجدد به ایران سخن گفت و اقدامات دموکرات‌ها برای پایان دادن به این جنگ را...
-- **`Reuters Wire`** [Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5) — `05:46 IRST` / `02:16 UTC`
-  > Trump says he may veto defense spending bill if it restricts military action in Iran    Reuters
-- **`Reuters Wire`** [India's IndiGo says systems back up after Microsoft outage disrupts flights - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5) — `05:34 IRST` / `02:04 UTC`
-  > India's IndiGo says systems back up after Microsoft outage disrupts flights    Reuters
+  ![Media](media/2026-12-14/eeb3d75a8ffab67c.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ولادیمیر پوتین، رییس‌جمهوری روسیه، روز دوشنبه ۲۳ آذر در پیامی تصویری به نشست گروه ۲۰ در دورال فلوریدا گفت روسیه آماده اس...](https://t.me/IranintlTV/371503) — `00:15 IRST` / `20:45 UTC`
+  > ولادیمیر پوتین، رییس‌جمهوری روسیه، روز دوشنبه ۲۳ آذر در پیامی تصویری به نشست گروه ۲۰ در دورال فلوریدا گفت روسیه آماده است برای دستیابی به توافق صلح در اوکراین با اوکراین، آمریکا و اروپا همکاری کند. او با قدردانی از دونالد ترامپ، رییس‌جمهوری آمریکا، از «سهم قابل‌توجه» او در نزد...
 
 ---
 
 ## 🗄 آرشیو بولتن‌های ۳۰ دقیقه‌ای (Interval Archive)
 
+- 📅 [2026-12-14 - ساعت 22:00](news/2026-12-14/22-00.md)
 - 📅 [2026-12-14 - ساعت 04:00](news/2026-12-14/04-00.md)
 - 📅 [2026-12-13 - ساعت 12:30](news/2026-12-13/12-30.md)
 - 📅 [2026-12-12 - ساعت 23:30](news/2026-12-12/23-30.md)
@@ -135,7 +143,6 @@
 - 📅 [2026-11-20 - ساعت 02:30](news/2026-11-20/02-30.md)
 - 📅 [2026-11-19 - ساعت 21:00](news/2026-11-19/21-00.md)
 - 📅 [2026-11-19 - ساعت 12:30](news/2026-11-19/12-30.md)
-- 📅 [2026-11-19 - ساعت 03:00](news/2026-11-19/03-00.md)
 
 ---
 توسعه‌یافته برای استقرار سبک و مداوم بر روی اوبونتو ARM64.
