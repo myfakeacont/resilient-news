@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-17 23:07 IRST` | `2026-12-17 19:37 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-18 02:57 IRST` | `2026-12-17 23:27 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -35,16 +35,97 @@
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻️ بی‌بی‌سی گزارش داده است که مدیران چند باشگاه لیگ برتر انگلیس به امکان فعالیت منچسترسیتی در پنجره نقل‌وانتقالات ژانویه...](https://t.me/IranintlTV/371963) — `02:47 IRST` / `23:17 UTC`
+  > 🔻️ بی‌بی‌سی گزارش داده است که مدیران چند باشگاه لیگ برتر انگلیس به امکان فعالیت منچسترسیتی در پنجره نقل‌وانتقالات ژانویه اعتراض کردند. این باشگاه با وجود محکومیت در پرونده نقض مقررات مالی، تا زمان رسیدگی به درخواست تجدیدنظر و تعیین مجازات می‌تواند بازیکن بخرد و بفروشد.
+
+ 🔹 یکی...
+
+  ![Media](../media/2026-12-17/73160c49fce589d6.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سنای آمریکا با ۹۸ رای موافق و یک مخالف، وتوی دونالد ترامپ درباره انتشار اسناد بیشتر پرونده جفری اپستین را لغو کرد. با هم...](https://t.me/IranintlTV/371962) — `02:33 IRST` / `23:03 UTC`
+  > سنای آمریکا با ۹۸ رای موافق و یک مخالف، وتوی دونالد ترامپ درباره انتشار اسناد بیشتر پرونده جفری اپستین را لغو کرد. با همراهی دو حزب در مجلس سنا و نمایندگان، مصوبه کنگره به قانون تبدیل شد.
+
+گفت‌وگو با کامبیز توانا، عضو تحریریه ایران‌اینترنشنال
+ @iranintltv
+
+  ![Media](../media/2026-12-17/5a17d27398f59ed3.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دادگاه مرکزی کیفری لندن، مصطفی سپهوند را به ۹ سال و فرهاد جوادی‌منش را به ۴سال زندان محکوم کرد. این دو شهروند ایرانی به ...](https://t.me/IranintlTV/371961) — `02:30 IRST` / `23:00 UTC`
+  > دادگاه مرکزی کیفری لندن، مصطفی سپهوند را به ۹ سال و فرهاد جوادی‌منش را به ۴سال زندان محکوم کرد. این دو شهروند ایرانی به همکاری با سپاه برای جاسوسی از خبرنگاران ایران‌اینترنشنال و زمینه‌سازی حمله به آن‌ها مجرم شناخته شدند.
+
+جزییات بیشتر با تاج‌الدین سروش، خبرنگار ایران‌اینترنشن...
+
+  ![Media](../media/2026-12-17/17d1c52c8016a374.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [در حالی که احتمال حمله دوباره آمریکا و اسرائیل به جمهوری اسلامی افزایش یافته، آیزنکوت برای دیدار با ترامپ به فلوریدا می‌...](https://t.me/IranintlTV/371960) — `02:26 IRST` / `22:56 UTC`
+  > در حالی که احتمال حمله دوباره آمریکا و اسرائیل به جمهوری اسلامی افزایش یافته، آیزنکوت برای دیدار با ترامپ به فلوریدا می‌رود. 
+هم‌زمان عراقچی از تغییر شروط تهران در برابر فشارهای واشینگتن و نبود مذاکرات جدی خبر داد. 
+
+گفت‌وگو با سمیرا قرایی و امیر گیتی، خبرنگاران ایران‌اینترنشن...
+
+  ![Media](../media/2026-12-17/e1cfb57a090014df.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یائیر لاپید، وزیر خارجه اسرائیل، پنج‌شنبه ۲۶ آذر در جریان سفر به امارات متحده عربی و هم‌زمان با تداوم جنگ با ایران، از ت...](https://t.me/IranintlTV/371959) — `02:25 IRST` / `22:55 UTC`
+  > یائیر لاپید، وزیر خارجه اسرائیل، پنج‌شنبه ۲۶ آذر در جریان سفر به امارات متحده عربی و هم‌زمان با تداوم جنگ با ایران، از تلاش اسرائیل برای تشکیل ائتلافی از کشورهای میانه‌رو در خاورمیانه سخن گفت.
+
+لاپید در شبکه اجتماعی ایکس نوشت: «اسرائیل اکنون به‌دنبال توافق بعدی و متحد بعدی است...
+
+  ![Media](../media/2026-12-17/830f9f5d9952f577.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مسعود از رشت: «اپوزیسیون واقعی ایران مردم ایران هستند»](https://t.me/IranintlTV/371958) — `02:12 IRST` / `22:42 UTC`
+  > مسعود از رشت: «اپوزیسیون واقعی ایران مردم ایران هستند»
+
+«یک ایران صدای شما را می‌شنود»
+
+دوشنبه تا پنجشنبه ۱۱ شب تهران
+
+از تلویزیون ایران اینترنشنال
+
+تماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:
+
+ https://youtu.be/RkjDZg1xTvA 
+ @iranintltv
+
+  ![Media](../media/2026-12-17/6064892d2c09af32.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برش...](https://t.me/IranintlTV/371957) — `02:09 IRST` / `22:39 UTC`
+  > عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برشمرد: دل بستن واشینگتن به تحریم‌ها و آنچه او «آشفتگی» در کاخ سفید خواند.
+
+او افزود که به‌ویژه پس از انتخابات «همچنان مشخص نیست که اصلاً چی‌کار می‌خوان بکنند» ...
+
+  ![Media](../media/2026-12-17/e6a351222a85c815.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برش...](https://t.me/IranintlTV/371956) — `02:09 IRST` / `22:39 UTC`
+  > عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برشمرد: دل بستن واشینگتن به تحریم‌ها و آنچه او «آشفتگی» در کاخ سفید خواند.
+
+او افزود که به‌ویژه پس از انتخابات «همچنان مشخص نیست که اصلاً چی‌کار می‌خوان بکنند» ...
+
+  ![Media](../media/2026-12-17/500e0e84343f4a28.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برش...](https://t.me/IranintlTV/371955) — `02:09 IRST` / `22:39 UTC`
+  > عباس عراقچی، ‌‌وزیر امور خارجه جمهوری اسلامی، گفت در حال حاضر روند جدی مذاکره با آمریکا وجود ندارد و دو دلیل برای آن برشمرد: دل بستن واشینگتن به تحریم‌ها و آنچه او «آشفتگی» در کاخ سفید خواند.
+
+او افزود که به‌ویژه پس از انتخابات «همچنان مشخص نیست که اصلاً چی‌کار می‌خوان بکنند» ...
+
+  ![Media](../media/2026-12-17/d9c1b68816bb4a2d.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [بلومبرگ پنج‌شنبه ۲۶ آذر گزارش داد نفتکش «المو»، که تحت تحریم آمریکا قرار دارد، پس از ورود به یکی از بنادر ایران در اوایل...](https://t.me/IranintlTV/371954) — `02:02 IRST` / `22:32 UTC`
+  > بلومبرگ پنج‌شنبه ۲۶ آذر گزارش داد نفتکش «المو»، که تحت تحریم آمریکا قرار دارد، پس از ورود به یکی از بنادر ایران در اوایل ماه جاری میلادی، چهارشنبه در حالی که سامانه ردیابی آن روشن بود، از تنگه هرمز عبور کرد.
+
+این نفتکش اکنون در نزدیکی بندر شناص عمان به سر می‌برد، اما همچنان مش...
+
+  ![Media](../media/2026-12-17/35b57a2e6c78693e.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [تنها راز فروش بالا تولید محتواست، یه پیج داشته باشی محتوا تولید کنی در راستای اون محتوا هرچی بفروشی ازت میخرن.](https://t.me/Linuxor/6722) — `01:39 IRST` / `22:09 UTC`
+  > تنها راز فروش بالا تولید محتواست، یه پیج داشته باشی محتوا تولید کنی در راستای اون محتوا هرچی بفروشی ازت میخرن.
+
+شاید بپرسید دیجی کالا پس محتواش کجاست؟ دیجی کالا که جدیدا رفته سمت یه چیزی شبیه به اینستاگرام داخلی ولی جدای از اون هر صفحه محصولش کلی محتوای جالب توشه کامنت های خند...
+- **`@VahidOnline (وحید آنلاین)`** [دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران از کاهش ۲۵ تا ۳۰ درصدی تقاضا برای خرید گوشت مرغ نسبت به سال گذشته خبر د...](https://t.me/VahidOnline/79500) — `01:09 IRST` / `21:39 UTC`
+  > دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران از کاهش ۲۵ تا ۳۰ درصدی تقاضا برای خرید گوشت مرغ نسبت به سال گذشته خبر داد.
+
+ رضا مبصری با اشاره به تأثیر کاهش درآمد خانوارها بر الگوی مصرف مواد غذایی گفت: «زمانی که درآمد خانوار کاهش پیدا می‌کند، خانوار ترجیح می‌دهد از مصرف پروت...
+
+  ![Media](../media/2026-12-17/aaefde00ed907fc0.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران...](https://t.me/VahidOnline/79499) — `01:08 IRST` / `21:38 UTC`
+  > پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند. 
+
+ این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور م...
+
+  ![Media](../media/2026-12-17/00a3517384400684.jpg)
 - **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [کمیسیون اروپا تیک‌تاک رو به دلیل طراحی اعتیادآور این پلتفرم، به پرداخت 1.91 میلیارد یورو جریمه محکوم کرد. اسکرول بی‌نهای...](https://t.me/Linuxor/6721) — `22:43 IRST` / `19:13 UTC`
   > کمیسیون اروپا تیک‌تاک رو به دلیل طراحی اعتیادآور این پلتفرم، به پرداخت 1.91 میلیارد یورو جریمه محکوم کرد. اسکرول بی‌نهایت، پخش خودکار ویدئوها و الگوریتم پیشنهاد محتوا از جمله مواردی هستن که اتحادیه اروپا نسبت به تأثیر اون‌ها بر سلامت روان کودکان و نوجوانان ابراز نگرانی کرده.
 
 ...
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عباس عراقچی، وزیر خارجه جمهوری اسلامی، پنج‌شنبه ۲۶ آذر گفت ما و به‌خصوص بخش خصوصی در سال‌های گذشته در دور زدن تحریم‌ها «...](https://t.me/IranintlTV/371941) — `22:41 IRST` / `19:11 UTC`
-  > عباس عراقچی، وزیر خارجه جمهوری اسلامی، پنج‌شنبه ۲۶ آذر گفت ما و به‌خصوص بخش خصوصی در سال‌های گذشته در دور زدن تحریم‌ها «به‌شدت ورزیده» شده و با وجود محدودیت‌های آمریکا، راه‌های تامین نیازهای کشور را آموخته است.
-
-عراقچی این سخنان را در پاسخ به پرسشی درباره موانع بانکی، مشکلات ح...
-
-  ![Media](../media/2026-12-17/fd25806e441d3767.jpg)
 - **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [این سبک چیت شیت ها و آموزش هایی که با هوش مصنوعی ساخته می‌شن هم جالبه ها، این آموزش بهتون مفاهیم سیستم‌عامل رو به‌صورت ب...](https://t.me/Linuxor/6720) — `22:29 IRST` / `18:59 UTC`
   > این سبک چیت شیت ها و آموزش هایی که با هوش مصنوعی ساخته می‌شن هم جالبه ها، این آموزش بهتون مفاهیم سیستم‌عامل رو به‌صورت بصری و تصویری یاد می‌ده و 55 درس آموزشی داره نکته خوبش اینه برخلاف قبلیا که گذاشتم این زبان فارسی هم داره:
 
@@ -52,209 +133,142 @@
 
  @Linuxor
 
-  ![Media](../media/2026-12-17/d97c5360e2d9ba41.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [این مدل مثل یک دستیار هوشمند می‌تونه صفحه مرورگر رو ببینه و بر اساس چیزی که ازش می‌خوای، تصمیم بگیره چه کاری انجام بده؛ ...](https://t.me/Linuxor/6719) — `22:14 IRST` / `18:44 UTC`
-  > این مدل مثل یک دستیار هوشمند می‌تونه صفحه مرورگر رو ببینه و بر اساس چیزی که ازش می‌خوای، تصمیم بگیره چه کاری انجام بده؛ از جستجو و کلیک گرفته تا پر کردن فرم‌ها و انجام کارهای مختلف داخل وب‌سایت‌ها.
-
-اسمش MolmoWeb 2 (2B) هستش؛ محصول جدید Allen AI که با استفاده از افزونه کروم، ب...
-
-  ![Media](../media/2026-12-17/500918908cded2cb.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [۲۴ با فرداد فرحزاد](https://t.me/IranintlTV/371940) — `22:09 IRST` / `18:39 UTC`
-  > ۲۴ با فرداد فرحزاد
- @iranintltv
-
-  ![Media](../media/2026-12-17/f6ed79fafeceb038.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [آی‌۲۴ پنج‌شنبه ۲۶ آذر گزارش داد آویگدور لیبرمن، وزیر دفاع اسرائیل در نشست کاری خود با برد کوپر، فرمانده ستاد فرماندهی مر...](https://t.me/IranintlTV/371939) — `22:00 IRST` / `18:30 UTC`
-  > آی‌۲۴ پنج‌شنبه ۲۶ آذر گزارش داد آویگدور لیبرمن، وزیر دفاع اسرائیل در نشست کاری خود با برد کوپر، فرمانده ستاد فرماندهی مرکزی آمریکا، درباره جمهوری اسلامی و هماهنگی دو کشور در برابر آن گفت‌وگو کرد.
-
-بر اساس اعلام دفتر لیبرمن، دو طرف درباره ادامه هماهنگی اسرائیل و آمریکا در برابر...
-
-  ![Media](../media/2026-12-17/f6e7977d9797076b.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [✨ اکانت ChatGPT Business با Your Dot و Codex](https://t.me/Linuxor/6718) — `21:59 IRST` / `18:29 UTC`
-  > ✨ اکانت ChatGPT Business با Your Dot و Codex 
- 🔥 آفر ویژه تا ۳۱ دسامبر 
-
-سقف استفاده در این آفر به ۵۰ دلار می‌رسه.
- ✅ Your Dot برای پیگیری کارها حتی بعد از بستن چت
- ✅ Codex برای کدنویسی و کار روی پروژه‌ها
- ✅ عضویت در ورک‌اسپیس با ایمیل شخصی شما 
- ✅ ۱۰ روز گارانتی 
-
- 🛒 مشاهده ق...
-
-  ![Media](../media/2026-12-17/85737e7d4cbe2dfb.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [فناوری FLiTo اپل که دیروز معرفی شده می‌تونه تنها با دریافت یک تصویر، در یک مرحله اون رو به یک آبجکت سه‌بعدی تبدیل کنه. ا...](https://t.me/Linuxor/6717) — `21:44 IRST` / `18:14 UTC`
-  > فناوری FLiTo اپل که دیروز معرفی شده می‌تونه تنها با دریافت یک تصویر، در یک مرحله اون رو به یک آبجکت سه‌بعدی تبدیل کنه. این مدل با استفاده از هوش مصنوعی، اطلاعات بصری تصویر رو تحلیل می‌کنه و ازش یک بازنمایی سه‌بعدی می‌سازه؛ بدون اینکه به چندین تصویر از زوایای مختلف یا فرایندهای...
-
-  ![Media](../media/2026-12-17/cfb2b217dd321c27.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 کمیته انضباطی فدراسیون فوتبال در پی اظهارات شجاع خلیل‌زاده، کاپیتان تراکتور پس از پیروزی این تیم مقابل نساجی، او را تا...](https://t.me/IranintlTV/371938) — `21:36 IRST` / `18:06 UTC`
-  > 🔻 کمیته انضباطی فدراسیون فوتبال در پی اظهارات شجاع خلیل‌زاده، کاپیتان تراکتور پس از پیروزی این تیم مقابل نساجی، او را تا اطلاع بعدی از انجام هرگونه مصاحبه پیش و پس از مسابقات منع کرد.
-
- 🔹️ خلیل‌زاده پس از این مسابقه با انتقاد از برخی تصمیم‌های اتخاذشده درباره تراکتور گفته بود:...
-
-  ![Media](../media/2026-12-17/228a60f880978124.jpg)
-- **`@VahidOnline (وحید آنلاین)`** [پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم](https://t.me/VahidOnline/79498) — `21:36 IRST` / `18:06 UTC`
-  > پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم 
-
-«مسعود پزشکیان» رییس دولت چهاردهم در نشست با فعالان سیاسی و اجتماعی استان فارس آنچه در روزهای ۱۸ و ۱۹دی۱۴۰۴ در خیابان‌های ایران اتفاق افتاد را «اشتباه‌ها و غافلگیری‌های» حکومت توصیف کرد و گفت: «مرتکب اشتباه‌ها و ...
-
-  ![Media](../media/2026-12-17/102dd1cbba32d91e.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن 😁](https://t.me/Linuxor/6716) — `21:29 IRST` / `17:59 UTC`
-  > اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن 😁 
-
- @Linuxor
-
-  ![Media](../media/2026-12-17/94ad987af7d0f84b.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یائیر لاپید، وزیر خارجه اسرائیل، پنج‌شنبه ۲۶ آذر به امارات متحده عربی رفت و با عبدالله بن زاید آل نهیان، وزیر خارجه این ...](https://t.me/IranintlTV/371937) — `21:24 IRST` / `17:54 UTC`
-  > یائیر لاپید، وزیر خارجه اسرائیل، پنج‌شنبه ۲۶ آذر به امارات متحده عربی رفت و با عبدالله بن زاید آل نهیان، وزیر خارجه این کشور، دیدار کرد.
-
-لاپید پس از پایان این سفر در شبکه ایکس نوشت دو طرف توافق کردند برای احیای مجمع «نقب» و مجمع اقتصادی و راهبردی هند، اسرائیل، امارات متحده عر...
-
-  ![Media](../media/2026-12-17/7ada0ad9b7481ef6.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [جهان ما؛ نگاهی به رویدادهای فرهنگی، هنری و اجتماعی در گوشه‌وکنار جهان](https://t.me/IranintlTV/371936) — `21:14 IRST` / `17:44 UTC`
-
-  ![Media](../media/2026-12-17/34c3ecb52e43eade.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر با مصرف کردن 30 درصد از محدودیت هفتگیش با GPT Astra 6.3 یه بازی به سبک اکشن ماجراجویی سه‌بعدی ساخته که مستقیماً د...](https://t.me/Linuxor/6715) — `21:14 IRST` / `17:44 UTC`
-  > یه نفر با مصرف کردن 30 درصد از محدودیت هفتگیش با GPT Astra 6.3 یه بازی به سبک اکشن ماجراجویی سه‌بعدی ساخته که مستقیماً داخل مرورگر اجرا می‌شه! اسم بازی VESPER هست و توش کنترل یه موجود مکانیکی غول‌پیکر رو به دست می‌گیری و می‌تونی بدوی، از دیوارها بالا بری، پرواز کنی و با دشمن‌ه...
-
-  ![Media](../media/2026-12-17/b062bcc50d0b9a0b.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [تست ساخت ویدیو با Muse متا](https://t.me/M4tinBeigi/695) — `21:02 IRST` / `17:32 UTC`
-
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [احکام زندان برای دو مرد ایرانی که در بریتانیا به جرم جاسوسی برای سپاه محکوم شدند](https://www.bbc.co.uk/persian/live/c6vg22x1x3g4t?at_medium=RSS&at_campaign=rss) — `23:07 IRST` / `19:37 UTC`
-  > دادگاهی در لندن مصطفی سپهوند و فرهاد جوادی‌منش، دو مرد ایرانی را به جرم جاسوسی برای سپاه پاسداران به ترتیب به ۹ سال و ۴ سال زندان محکوم کرد. این حکم امروز اعلام شد. دن جارویس، وزیر مشاور در امور امنیتی بریتانیا گفت که این احکام هشداری قاطع و روشن به هر شخصی است که بخواهد «کاره...
+- **`بی‌بی‌سی فارسی`** [پزشکیان: ۶۰ گروه دانشگاهی درباره وقایع خونین دی ماه تحقیق کردند، مرتکب اشتباهات و غافلگیری‌ شدیم](https://www.bbc.co.uk/persian/live/c6vg22x1x3g4t?at_medium=RSS&at_campaign=rss) — `02:57 IRST` / `23:27 UTC`
+  > مسعود پزشکیان گفته دولت ۶۰ گروه دانشگاهی را مامور تحقیق درباره وقایع خونین دی ماه کرده و نتایج کار آنها نشان داده است که حکومت «در وقایع ۱۸ و ۱۹ دی مرتکب اشتباه‌ها و غافلگیری‌هایی» شده اما «همه تقصیرها متوجه ما نبود.» دادگاهی در لندن دو مرد ایرانی را به جرم جاسوسی برای سپاه پا...
+- **`بی‌بی‌سی فارسی`** [ام‌آی۵ چگونه طرح «ترور» منتسب به ایران را در لندن خنثی کرد؟](https://www.bbc.com/persian/articles/cv2d99z66j05o?at_medium=RSS&at_campaign=rss) — `02:55 IRST` / `23:25 UTC`
+  > مصطفی سپهوند، ۴۱ ساله، و فرهاد جوادی‌منش، ۴۶ ساله، به جرم کمک به سپاه پاسداران انقلاب اسلامی ایران در بریتانیا مجرم شناخته شدند.
+
+  ![Media](../media/2026-12-17/6bc0f97ae85608ae.jpg)
+- **`ایران اینترنشنال`** [آموریم درباره میلان ۲۰۲۷: می‌خواهیم تیم قدرتمندی بسازیم](https://www.iranintl.com/202612171581) — `02:28 IRST` / `22:58 UTC`
+  > روبن آموریم، سرمربی میلان، در جشن کریسمس باشگاه و پیش از آخرین بازی سال ۲۰۲۶ در سری آ که روز شنبه مقابل کومو انجام می‌شود، گفت: «از بابانوئل پیروزی در آخرین بازی سال را می‌خواهم.»
+
+  ![Media](../media/2026-12-17/7df4ff1e1e299620.jpg)
+- **`ایران اینترنشنال`** [کنگره آمریکا وتوی ترامپ درباره اسناد اپستین را لغو کرد](https://www.iranintl.com/202612175487) — `02:20 IRST` / `22:50 UTC`
+  > کنگره آمریکا با همراهی گسترده جمهوری‌خواهان و دموکرات‌ها، وتوی دونالد ترامپ درباره لایحه انتشار اسناد جفری اپستین را لغو کرد. به نوشته رویترز،این اقدام کم‌سابقه، در کنار رویارویی سناتورهای جمهوری‌خواه با وزیر بازرگانی، نشانه‌ای از افزایش اختلاف‌ها در اردوگاه سیاسی ترامپ است.
+
+  ![Media](../media/2026-12-17/2334f007c1dcb631.jpg)
+- **`ایران اینترنشنال`** [اعتراض باشگاه‌های لیگ برتری به احتمال فعالیت منچسترسیتی در نقل‌وانتقالات نیم‌فصل](https://www.iranintl.com/202612176122) — `01:48 IRST` / `22:18 UTC`
+  > بی‌بی‌سی گزارش داده است که مدیران چند باشگاه لیگ برتر انگلیس به امکان فعالیت منچسترسیتی در پنجره نقل‌وانتقالات ژانویه اعتراض کردند. این باشگاه با وجود محکومیت در پرونده نقض مقررات مالی، تا زمان رسیدگی به درخواست تجدیدنظر و تعیین مجازات می‌تواند بازیکن بخرد و بفروشد.
+
+  ![Media](../media/2026-12-17/c7b030109ca66f3a.jpg)
+- **`ایران اینترنشنال`** [رئال آویلا ۱-۳ رئال مادرید؛ صعود شاگردان مورینیو به یک‌هشتم نهایی جام حذفی اسپانیا](https://www.iranintl.com/202612171596) — `01:28 IRST` / `21:58 UTC`
+  > تیم فوتبال رئال مادرید با پیروزی ۳ بر یک مقابل تیم دسته چهارمی رئال آویلا در مرحله یک‌شانزدهم نهایی جام حذفی اسپانیا، به مرحله یک‌هشتم نهایی این رقابت‌ها صعود کرد.
+
+  ![Media](../media/2026-12-17/b01828740018808e.jpg)
+- **`بی‌بی‌سی فارسی`** [دادگاهی در بریتانیا دو مرد ایرانی را به جرم جاسوسی برای ایران به ۹ و ۴ سال زندان محکوم کرد](https://www.bbc.com/persian/articles/c60744j9rnnjo?at_medium=RSS&at_campaign=rss) — `00:54 IRST` / `21:24 UTC`
+  > دادگاهی در لندن مصطفی سپهوند، ۴۱ ساله، و فرهاد جوادی‌منش، ۴۶ ساله، دو مرد ایرانی را به جرم جاسوسی برای سپاه پاسداران و نهادهای اطلاعاتی ایران به ترتیب به ۹ سال و ۴ سال زندان محکوم کرد.
+
+  ![Media](../media/2026-12-17/f14bc1f533f211bd.jpg)
+- **`ایران اینترنشنال`** [النصر منتقدان کریستیانو رونالدو را به اقدام قضایی تهدید کرد](https://www.iranintl.com/202612173316) — `00:51 IRST` / `21:21 UTC`
+  > سایت کووورا گزارش داده که باشگاه النصر پس از آنکه کریستیانو رونالدو به تمسخر یکی از نیروهای اجرایی پیش از دیدار اخیر مقابل الفیحا در لیگ حرفه‌ای عربستان سعودی متهم شد، اقدام علیه منتقدان ستاره پرتغالی خود را آغاز کرد.
+
+  ![Media](../media/2026-12-17/40df34e4b8b2fdc7.jpg)
+- **`ایران اینترنشنال`** [علاقه کونته به بازگشت به یوونتوس،‌ اما مدیران هنوز تماسی نگرفته‌اند](https://www.iranintl.com/202612179564) — `00:33 IRST` / `21:03 UTC`
+  > روزنامه گاتزتا دلو اسپورت ایتالیا در گزارشی از علاقه آنتونیو کونته برای بازگشت به یوونتوس خبر داده است؛ «اما مدیران این باشگاه هنوز با او تماس نگرفته‌اند.» دستمزد بالا، اختیارات مورد انتظار این مربی و لزوم موافقت مدیران ارشد باشگاه از موانع اصلی بازگشت او به تورین عنوان شده‌اند.
+
+  ![Media](../media/2026-12-17/17a373dea81b61f4.jpg)
+- **`ایران اینترنشنال`** [دادگاه آمریکا یک شهروند ایرانی‌تبار محکوم به نقض تحریم‌ها را از حبس بیشتر معاف کرد](https://www.iranintl.com/202612174898) — `00:23 IRST` / `20:53 UTC`
+  > دادگاهی در بوستون مهدی صادقی، شهروند ایرانی-آمریکایی، را که به‌دلیل تبانی برای صادرات غیرقانونی فناوری‌های قابل استفاده در پهپادهای نظامی به ایران مجرم شناخته شده بود، از تحمل حبس بیشتر معاف کرد.
+- **`ایران اینترنشنال`** [عراقچی: مذاکرات جدی با آمریکا در جریان نیست و شروط ما برای پایان جنگ سخت‌گیرانه‌تر می‌شود](https://www.iranintl.com/202612175543) — `23:48 IRST` / `20:18 UTC`
+  > عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، با تایید ادامه تبادل غیرمستقیم پیام میان تهران و واشینگتن، گفت در حال حاضر مذاکرات جدی میان دو طرف در جریان نیست و جمهوری اسلامی در واکنش به تشدید فشارهای اقتصادی آمریکا، شروط خود را برای پایان جنگ سخت‌گیرانه‌تر خواهد کرد.
+- **`ایران اینترنشنال`** [پیش و پس از حمله؛ آنچه از مراکز سرکوب باقی ماند](https://exclusive.iranintl.com/iran-repression-sites-satellite-images-fa) — `23:38 IRST` / `20:08 UTC`
+  > تصاویر ماهواره‌ای که ایران‌اینترنشنال بررسی کرده است، برای نخستین‌بار تصویری جامع و روشن از میزان آسیب‌ واردشده به دست‌کم ۲۴ مرکز نظامی و امنیتی در تهران را به دست می‌دهد. این تصاویر نشان می‌دهد ساختمان‌ها و تاسیسات شمار زیادی از این مراکز به طوری کلی ویران شده‌اند.
+- **`ایران اینترنشنال`** [به بهانه آماده‌نبودن زیرساخت‌ها؛ دربی اهواز بدون حضور تماشاگران زن برگزار می‌شود](https://www.iranintl.com/202612175188) — `23:16 IRST` / `19:46 UTC`
+  > باشگاه استقلال خوزستان شب دربی اهواز اعلام کرد بازی این تیم و فولاد خوزستان، برخلاف وعده قبلی، بدون حضور تماشاگران زن برگزار خواهد شد. این مسابقه ساعت ۱۵:۳۰ جمعه ۲۷ آذر در ورزشگاه غدیر اهواز برگزار می‌شود.
+- **`بی‌بی‌سی فارسی`** [با قاطع‌ترین رای کنگره علیه وتو ترامپ؛ لایحه دوم شفافیت اسناد اپیستین به قانون تبدیل شد](https://www.bbc.com/persian/articles/ckr5gg8nrmg5o?at_medium=RSS&at_campaign=rss) — `23:11 IRST` / `19:41 UTC`
+  > سنای آمریکا با ۹۸ رای در مقابل یک رای، وتوی دونالد ترامپ، رئیس جمهور آمریکا علیه لایحه دوم شفافیت اسناد اپستین را لغو کرد. به این ترتیب این لایحه با وجود مخالفت رئیس‌جمهور آمریکا اکنون به قانون تبدیل شده است.
 - **`یورونیوز فارسی`** [اتحادیه اروپا پس از انفجار مرگبار کارخانه مواد منفجره در صربستان ۶۰ میلیون یورو کمک اختصاص داد](https://parsi.euronews.com/2026/12/17/eu-serbia-60-million-emergency-aid-prva-iskra-explosives-factory-disaster) — `23:02 IRST` / `19:32 UTC`
   > انفجارهای مهیب یک کارخانه مواد منفجره در صربستان ۱۴ کشته و بیش از ۱۸۰۰ زخمی بر جای گذاشت. رئیس کمیسیون اروپا در بازدید از منطقه حادثه‌دیده، از اختصاص ۶۰ میلیون یورو کمک اضطراری خبر داد و هم‌زمان وعده پرداخت ۲۲۵ میلیون یوروی دیگر به صربستان را مطرح کرد.
 - **`یورونیوز فارسی`** [اسرائیل قرارداد ۴.۷ میلیارد یورویی فروش موشک به آلمان امضا کرد](https://parsi.euronews.com/2026/12/17/israel-germany-4-7-billion-euro-missile-deal-elbit-diehl-defence) — `22:47 IRST` / `19:17 UTC`
   > اسرائیل قراردادی ۴.۷ میلیارد یورویی برای فروش موشک‌های نقطه‌زن با برد ۱۵۰ کیلومتر به آلمان امضا کرد. این توافق علاوه بر تحویل تسلیحات، راه‌اندازی خطوط تولید موشک در خاک آلمان را نیز شامل می‌شود و یکی از بزرگ‌ترین قراردادهای صادرات نظامی اسرائیل است.
 - **`یورونیوز فارسی`** [سال ۲۰۲۶ در آینه واژه‌ها؛ ۵ اصطلاح یا عبارتی که جنون و اضطراب زمانه را به تصویر می‌کشند](https://parsi.euronews.com/2026/12/17/2026-in-the-mirror-of-words-5-terms-or-phrases-that-capture-the-madness-and-anxiety-of-th) — `22:32 IRST` / `19:02 UTC`
   > زبان آینه‌ای تمام‌نما از روح حاکم بر هر دوران است؛ بازتابی زنده از دغدغه‌ها، وسواس‌ها و هراس‌های مشترک جامعه بشری. سال ۲۰۲۶ با تحولات پرشتاب دنیای فناوری، فرسودگی ناشی از محتوای بی‌پایان و بحران اصالت در فرهنگ عامه، سرشار از سوژه‌های بحث‌برانگیز بود.
-- **`بی‌بی‌سی فارسی`** [مجلس نمایندگان آمریکا به لغو وتوی ترامپ در خصوص لایحه انتشار اسناد اپستین رای داد](https://www.bbc.com/persian/articles/ckr5gg8nrmg5o?at_medium=RSS&at_campaign=rss) — `22:16 IRST` / `18:46 UTC`
-  > در اقدامی کم‌سابقه و در مخالفت آشکار با تصمیم دونالد ترامپ، رئیس‌جمهور آمریکا، مجلس نمایندگان این کشور با اکثریت قاطع آرا به لغو وتوی او درباره لایحه‌ای رأی داد که با هدف فراهم کردن امکان انتشار اسناد بیشتری درباره جفری اپستین، مجرم جنسی محکوم‌شده، ارائه شده بود.
-- **`ایران اینترنشنال`** [نویدکیا پس از شکست سپاهان: باورم نمی‌شود این‌قدر بچگانه گل خوردیم](https://www.iranintl.com/202612175485) — `22:13 IRST` / `18:43 UTC`
-  > محرم نویدکیا، سرمربی سپاهان، پس از شکست مقابل آلومینیوم اراک گفت: «خیلی باخت بدی بود ما نباید به این راحتی بازی را از دست می‌دادیم. خیلی بچگانه بود. اصلاً صحنه گل را که می‌بینم، باورم نمی‌شود که این‌قدر بچگانه، خیلی راحت، روی یک اوت معمولی آمده و رفته است توی گل.»
-
-  ![Media](../media/2026-12-17/6923761f8e208a4f.jpg)
-- **`بی‌بی‌سی فارسی`** [نظرسنجی گالوپ در ایران؛ کاهش بی‌سابقه رضایت از حکومت و افزایش خشم و نگرانی](https://www.bbc.com/persian/articles/cmvg2qx12vxpo?at_medium=RSS&at_campaign=rss) — `22:08 IRST` / `18:38 UTC`
+- **`بی‌بی‌سی فارسی`** [نظرسنجی گالوپ در ایران؛ کاهش بی‌سابقه رضایت از حاکمان و اوج‌گیری خشم و نگرانی](https://www.bbc.com/persian/articles/cmvg2qx12vxpo?at_medium=RSS&at_campaign=rss) — `22:08 IRST` / `18:38 UTC`
   > نظرسنجی گالوپ از افزایش کم‌سابقه نارضایتی ایرانیان حکایت دارد. بی‌بی‌سی فارسی در گفت‌وگو با کارشناسان، ابعاد تغییر افکار عمومی و چالش‌های سنجش آن در شرایط جنگ و سرکوب را بررسی کرده است.
-
-  ![Media](../media/2026-12-17/c5d73efc3c58d317.jpg)
 - **`یورونیوز فارسی`** [تانزانیا؛ محله‌های دارالسلام زیر آب رفتند، شمار قربانیان سیل به پنج نفر رسید](https://parsi.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five) — `22:07 IRST` / `18:37 UTC`
   > بارش‌های شدید محله‌های مسکونی دارالسلام، بزرگ‌ترین شهر کشور، را زیر آب برده و صدها نفر را بی‌خانمان و مسیرهای اصلی حمل‌ونقل را مختل کرده است. مقام‌ها تلفات را تأیید کرده‌اند اما هنوز آمار دقیقی اعلام نشده است.
 - **`رادیو فردا`** [مجمع عمومی سازمان ملل سرکوب اعتراضات دی‌ماه و اعدام‌ها در ایران را محکوم کرد](https://www.radiofarda.com/a/un-general-assembly-iran-human-rights-resolution-2026/33922966.html) — `22:06 IRST` / `18:36 UTC`
   > مجمع عمومی سازمان ملل قطعنامه‌ای در محکومیت سرکوب اعتراضات دی‌ماه ۱۴۰۴ و افزایش اعدام‌ها در ایران تصویب کرد.
 
-  ![Media](../media/2026-12-17/a2255a093fb8c9c4.jpg)
-- **`یورونیوز فارسی`** [نوجوانان پرتغالی کمتر می‌خوابند و بیشتر از داروهای خواب‌آور استفاده می‌کنند](https://parsi.euronews.com/2026/12/17/portuguese-teenagers-sleep-less-and-increasingly-use-medication-to-sleep) — `21:37 IRST` / `18:07 UTC`
-  > این نتیجه‌گیری‌ها از گزارش «رشد در پرتغال، مطالعه‌ای که در چارچوب طرح رفتارهای سلامت در کودکان در سنین مدرسه (HBSC) و سازمان جهانی بهداشت (OMS) انجام شده است» به دست آمده است.
-- **`ایران اینترنشنال`** [کشته شدن ۴ صلح‌بان سازمان ملل فشارها برای خروج اسرائیل از جنوب سوریه را افزایش داد](https://www.iranintl.com/202612171767) — `21:34 IRST` / `18:04 UTC`
-  > به‌دنبال کشته شدن چهار صلح‌بان نپالی در حمله توپخانه‌ای اسرائیل، نمایندگان شماری از کشورها از جمله روسیه و فرانسه در سازمان ملل خواستار خروج نیروهای اسرائیلی از جنوب سوریه و منطقه حائل تحت نظارت سازمان ملل شدند.
-
-  ![Media](../media/2026-12-17/bebc4ffa352cc279.jpg)
-- **`بی‌بی‌سی فارسی`** [انحلال مجلس اعیان، حمل‌ونقل ارزان‌تر و آموزش‌های جنسی؛ نگاهی به برنامه ده‌ساله توسعه در بریتانیا](https://www.bbc.com/persian/articles/cx8dvve2908lo?at_medium=RSS&at_campaign=rss) — `21:28 IRST` / `17:58 UTC`
-  > اندی برنام، نخست‌وزیر بریتانیا از برنامه ۱۰ ساله خود رونمایی کرده است؛ برنامه‌ای که به گفته او، چشم‌اندازی روشن برای کشوری ترسیم خواهد کرد که «مدت‌هاست بی‌هدف و سرگردان بوده است».
-
-  ![Media](../media/2026-12-17/3d8460ed9c22cbf3.jpg)
-- **`یورونیوز فارسی`** [وزیر بازرگانی آمریکا از صدور قریب‌الوقوع کیفرخواست علیه یک زن چینی خبر داد](https://parsi.euronews.com/2026/12/17/us-commerce-secretary-lutnick-alice-huang-indictment-nvidia-china-chips) — `21:27 IRST` / `17:57 UTC`
-  > وزیر بازرگانی آمریکا اعلام کرد که آلیس هوانگ، بازرگان چینی مرتبط با پرونده انتقال تراشه‌های هوش مصنوعی انویدیا به چین، به‌زودی با کیفرخواست روبه‌رو خواهد شد. هم‌زمان سناتورهای آمریکایی عملکرد دولت ترامپ در اجرای محدودیت‌های صادرات فناوری را زیر سوال برده‌اند.
-- **`یورونیوز فارسی`** [اتحادیه اروپا به اوکراین هشدار داد که پرداخت کمک‌های مالی به ادامه اصلاحات بستگی دارد](https://parsi.euronews.com/2026/12/17/eu-warns-ukraine-reforms-conditions-90-billion-euros-aid-2027) — `21:24 IRST` / `17:54 UTC`
-  > اوکراین برای تامین هزینه‌های جنگ در سال ۲۰۲۷ به دنبال دریافت ۹۰ میلیارد یورو از اتحادیه اروپاست، اما بروکسل هشدار داده که ادامه کمک‌ها به اجرای اصلاحات بستگی دارد. تاخیر در تصویب یک قانون پیش‌تر پرداخت بیش از سه میلیارد یورو را متوقف کرده بود.
-- **`یورونیوز فارسی`** [زلنسکی پس از دیدار با مودی، روسیه را به جلوگیری از صادرات مواد غذایی از دریای سیاه متهم کرد](https://parsi.euronews.com/2026/12/17/zelenskyy-accuses-russia-blocking-black-sea-food-exports-modi-india-talks) — `21:23 IRST` / `17:53 UTC`
-  > زلنسکی پس از دیدار با نخست‌وزیر هند در بروکسل، روسیه را به جلوگیری از ایجاد مسیرهای امن صادرات مواد غذایی از دریای سیاه متهم کرد. هند، ترکیه و مصر برای حل این مشکل تلاش می‌کنند، اما دهلی‌نو هم‌زمان روابط نزدیک خود با مسکو را حفظ کرده است.
-- **`یورونیوز فارسی`** [پلیس اسپانیا در پرونده سوءاستفاده احتمالی از بودجه اتحادیه اروپا دفتر حزب ووکس را بازرسی کرد](https://parsi.euronews.com/2026/12/17/spain-police-search-vox-headquarters-eu-funds-fraud-investigation) — `21:17 IRST` / `17:47 UTC`
-  > پلیس اسپانیا دفتر مرکزی حزب راست افراطی ووکس را به ظن سوءاستفاده از بودجه اتحادیه اروپا بازرسی کرد. دادستان‌های اروپایی خواستار لغو مصونیت یکی از نمایندگان این حزب شده‌اند. ووکس اتهامات را رد کرده و هم‌زمانی عملیات با مذاکرات تشکیل دولت جدید را زیر سوال برده است.
-- **`ایران اینترنشنال`** [کمیته انضباطی شجاع خلیل‌زاده را ممنوع‌المصاحبه کرد](https://www.iranintl.com/202612175063) — `21:14 IRST` / `17:44 UTC`
-  > کمیته انضباطی فدراسیون فوتبال در پی اظهارات شجاع خلیل‌زاده، کاپیتان تراکتور پس از پیروزی این تیم مقابل نساجی، او را تا اطلاع بعدی از انجام هرگونه مصاحبه پیش و پس از مسابقات منع کرد.
-
-  ![Media](../media/2026-12-17/6b74bca4a01e44b6.jpg)
-- **`یورونیوز فارسی`** [کمیسیون اروپا زیر ذره‌بین به‌دلیل جاسوس‌افزار در تبلیغات آنلاینِ نهادهای اتحادیه اروپا](https://parsi.euronews.com/2026/12/17/commission-under-scrutiny-over-spyware-in-online-adverts-that-reached-eu-institutions) — `21:05 IRST` / `17:35 UTC`
-  > قانون‌گذاران اتحادیه اروپا پس از آن‌که پژوهشی نشان داد جاسوس‌افزار ممکن است افراد را از طریق آگهی‌های آنلاین نهادها هدف بگیرد، از کمیسیون درباره امنیت و ضعف نظارت صنعت پرسش کردند.
-- **`رادیو فردا`** [نیروهای کتائب حزب‌الله در پی دستور نخست وزیر عراق تخلیه پایگاه خود را آغاز کردند](https://www.radiofarda.com/a/dozens-of-iraqi-fighters-head-to-bases-for-reassignment-state-media/33922950.html) — `21:05 IRST` / `17:35 UTC`
-  > رسانه‌ها در عراق روز پنجشنبه گزارش دادند که ده‌ها عضو کتائب حزب‌الله، از گروه‌های مورد حمایت تهران، در آستانۀ پایان مهلت دولت، جابه‌جایی به پایگاه‌های تعیین‌شده را آغاز کرده‌اند.
-
-  ![Media](../media/2026-12-17/ef899f923c01b764.jpg)
-- **`ایران اینترنشنال`** [نامه وکیل اندونگ به ای‌اف‌سی برای بررسی مجوز حرفه‌ای استقلال](https://www.iranintl.com/202612175698) — `20:48 IRST` / `17:18 UTC`
-  > خبرگزاری تسنیم گزارش داده وکیل دیدیه اندونگ پس از ثبت شکایت ۸۹۰ هزار دلاری این بازیکن از باشگاه استقلال در فیفا، از کنفدراسیون فوتبال آسیا خواست اختلاف مالی طرفین را در روند صدور مجوز حرفه‌ای این باشگاه در نظر بگیرد.
-
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`AP News Wire`** [Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5) — `22:21 IRST` / `18:51 UTC`
+- **`Reuters Wire`** [EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUp4QjVGODNNWkhmbExqYzBYMmZOVFhYcTJvZE9MZ09GVW13NVdyWGhTOXdScXhBMGhIdDRoV1c5WnlBRS1vVU9iN2Nobk1HckVud2xYNTBHUE0zUFhpVVQxV2ppTGJqVGUtREpLWnlMbk1zRnJ3d3JfcWdNR244Tkd6STBPRnNXSklDUGpWUlJLNjZZZEItbWJTVzFVdzdtX2tzQnNHVEJpQQ?oc=5) — `01:25 IRST` / `21:55 UTC`
+  > EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office    Reuters
+- **`Reuters Wire`** [US State Department takes some systems offline following 'potential security incident,' internal memo shows - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5) — `01:10 IRST` / `21:40 UTC`
+  > US State Department takes some systems offline following 'potential security incident,' internal memo shows    Reuters
+- **`Reuters Wire`** [DOJ threatens to challenge Epstein files law, backing Trump - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5) — `01:05 IRST` / `21:35 UTC`
+  > DOJ threatens to challenge Epstein files law, backing Trump    Reuters
+- **`Reuters Wire`** [Micron forecasts second-quarter revenue above estimates on steady memory chip demand - Reuters](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5) — `00:51 IRST` / `21:21 UTC`
+  > Micron forecasts second-quarter revenue above estimates on steady memory chip demand    Reuters
+- **`Reuters Wire`** [Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5) — `00:16 IRST` / `20:46 UTC`
+  > Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein    Reuters
+- **`AP News Wire`** [Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5) — `00:11 IRST` / `20:41 UTC`
+  > Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto    AP News
+- **`AP News Wire`** [Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5) — `00:05 IRST` / `20:35 UTC`
   > Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing    AP News
-- **`AP News Wire`** [S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump - AP News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5) — `22:15 IRST` / `18:45 UTC`
-  > S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump    AP News
-- **`Reuters Wire`** [Iran hits at least eight oil tankers in a day, sources say - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5) — `22:10 IRST` / `18:40 UTC`
-  > Iran hits at least eight oil tankers in a day, sources say    Reuters
-- **`Reuters Wire`** [Nvidia shares jump as Lutnick defends China chip controls - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5) — `21:54 IRST` / `18:24 UTC`
-  > Nvidia shares jump as Lutnick defends China chip controls    Reuters
-- **`Reuters Wire`** [EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5) — `21:42 IRST` / `18:12 UTC`
-  > EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows    Reuters
-- **`Reuters Wire`** [US Justice Dept may challenge new Epstein bill, Blanche says - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5) — `21:32 IRST` / `18:02 UTC`
-  > US Justice Dept may challenge new Epstein bill, Blanche says    Reuters
-- **`Reuters Wire`** [Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5) — `21:23 IRST` / `17:53 UTC`
-  > Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia    Reuters
-- **`AP News Wire`** [Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5) — `21:21 IRST` / `17:51 UTC`
-  > Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation    AP News
-- **`Reuters Wire`** [US House votes to approve Chinese car ban, sends to Trump - Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5) — `21:17 IRST` / `17:47 UTC`
-  > US House votes to approve Chinese car ban, sends to Trump    Reuters
-- **`Reuters Wire`** [UPS orders 20 Boeing 777 freighters to support rising air cargo demand - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5) — `21:02 IRST` / `17:32 UTC`
-  > UPS orders 20 Boeing 777 freighters to support rising air cargo demand    Reuters
-- **`Reuters Wire`** [KLM to phase out loyalty programme citing climate concerns - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkxzUGM2YlNCWWRVRlBPeUdvNUhyQjVYSE1McDA5MjdOOGJDbWRZZGhjajlhbi1Lc3RQUTVWNjNGXzdBa1ZSbDVTU0pka2o5aWg0enRtMHJvR05YZEFtaEdrNGpFX0ZweDdzckd6Rkd1OG9fdEk4WEhEcFdvdEtiM1F6Q2VLRXN3TW9XV1I3RXBRWWxodFlCOFVpWUQ1VldFQWlpMUxTUzBwNmdrVDRF?oc=5) — `20:41 IRST` / `17:11 UTC`
-  > KLM to phase out loyalty programme citing climate concerns    Reuters
-- **`Reuters Wire`** [US appeals court overturns $525 million patent verdict against Amazon - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5) — `20:37 IRST` / `17:07 UTC`
-  > US appeals court overturns $525 million patent verdict against Amazon    Reuters
+- **`Reuters Wire`** [Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5) — `23:58 IRST` / `20:28 UTC`
+  > Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt    Reuters
+- **`Reuters Wire`** [Trump's Board of Peace signs Egypt deal to train new Gaza police force - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5) — `23:34 IRST` / `20:04 UTC`
+  > Trump's Board of Peace signs Egypt deal to train new Gaza police force    Reuters
+- **`Reuters Wire`** [Romania prevented multiple Russian-linked sabotage attacks, defence ministry says - Reuters](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTRuSnRCT3hEU241c3dMTjBiTER1YzRFbk5LdFRhNjFjNnFYRnZzaVI3MGZGamR5b2xVcWxzd1FvSDBLQ091dkI0OGVBeFQ1N0xPWUFpVmVYallYaWZjczhCMURkMVVrUUJSdUpxNEJvcXM5R0cteERiUlBXQjNkVVd3X1JkX1Y4YUZfRE40aGo2el83dzV6UlBobWlPM0JOWXQ3NU51TW9NMWdaMmh5azRKMi1PcmFCZkZSY0xMS1pwWVR3VG5fdFFBaFhRZEZfYnZxajhzNU1HX1U?oc=5) — `22:28 IRST` / `18:58 UTC`
+  > Romania prevented multiple Russian-linked sabotage attacks, defence ministry says    Reuters
+- **`Reuters Wire`** [Anthropic offers scientists up to $100 million in grants to test biology 'conjectures' - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5) — `22:10 IRST` / `18:40 UTC`
+  > Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'    Reuters
+- **`Reuters Wire`** [Trump fires deputy UN envoy after reports of friction at US mission - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5) — `21:51 IRST` / `18:21 UTC`
+  > Trump fires deputy UN envoy after reports of friction at US mission    Reuters
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
-- **`Hacker News`** [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/) — `22:32 IRST` / `19:02 UTC`
+- **`Hacker News`** [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) — `02:16 IRST` / `22:46 UTC`
+  > Article URL: https://github.com/FedNazar/KittenRed 
+ Comments URL: https://news.ycombinator.com/item?id=50944081 
+ Points: 10 
+ # Comments: 2
+- **`Hacker News`** [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) — `02:16 IRST` / `22:46 UTC`
+  > Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 
+ Comments URL: https://news.ycombinator.com/item?id=50944080 
+ Points: 48 
+ # Comments: 7
+- **`Hacker News`** [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) — `02:00 IRST` / `22:30 UTC`
+  > Article URL: https://lukstei.com/dsh-plugins/ 
+ Comments URL: https://news.ycombinator.com/item?id=50943885 
+ Points: 8 
+ # Comments: 0
+- **`Hacker News`** [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) — `00:30 IRST` / `21:00 UTC`
+  > Article URL: https://www.workatastartup.com/jobs/131519 
+ Comments URL: https://news.ycombinator.com/item?id=50942629 
+ Points: 0 
+ # Comments: 0
+- **`Hacker News`** [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — `00:14 IRST` / `20:44 UTC`
+  > https://cert.europa.eu/publications/security-advisories/2026... 
+
+ Comments URL: https://news.ycombinator.com/item?id=50942394 
+ Points: 203 
+ # Comments: 47
+- **`Hacker News`** [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/) — `00:00 IRST` / `20:30 UTC`
+  > Article URL: https://blog.magnolia-ca.eu/hello/ 
+ Comments URL: https://news.ycombinator.com/item?id=50942178 
+ Points: 80 
+ # Comments: 10
+- **`Hacker News`** [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/) — `23:05 IRST` / `19:35 UTC`
+  > Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each...
+- **`Hacker News`** [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) — `22:32 IRST` / `19:02 UTC`
   > Article URL: https://mojolang.org/releases/v1.3.0/ 
  Comments URL: https://news.ycombinator.com/item?id=50940786 
- Points: 6 
- # Comments: 0
+ Points: 88 
+ # Comments: 27
 - **`Hacker News`** [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — `22:03 IRST` / `18:33 UTC`
   > Article URL: https://mistral.ai/news/mistral-5/ 
  Comments URL: https://news.ycombinator.com/item?id=50940325 
- Points: 182 
- # Comments: 117
-- **`Hacker News`** [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high) — `22:00 IRST` / `18:30 UTC`
-  > Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high 
- Comments URL: https://news.ycombinator.com/item?id=50940265 
- Points:...
-- **`Hacker News`** [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c) — `21:15 IRST` / `17:45 UTC`
-  > Article URL: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c 
- Comments URL: https://news.ycombinator.com/item?id=50939470 
- Points: 47 
- # Comments: 19
-- **`Hacker News`** [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak) — `21:13 IRST` / `17:43 UTC`
+ Points: 789 
+ # Comments: 218
+- **`Hacker News`** [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — `21:13 IRST` / `17:43 UTC`
   > Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak 
  Comments URL: https://news.ycombinator.com/item?id=50939439 
- Points: 65 
- # Comments: 45
-- **`Hacker News`** [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026) — `21:10 IRST` / `17:40 UTC`
-  > Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 
- Comments URL: https://news.ycombinator.com/item?id=50939388 
- Points: 122 
- # Comments: 95
-- **`Hacker News`** [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28) — `20:38 IRST` / `17:08 UTC`
-  > Article URL: https://go.dev/doc/go1.28 
- Comments URL: https://news.ycombinator.com/item?id=50938897 
- Points: 70 
- # Comments: 39
-- **`Hacker News`** [Claude Conjectures](https://www.anthropic.com/conjectures) — `20:35 IRST` / `17:05 UTC`
-  > Article URL: https://www.anthropic.com/conjectures 
- Comments URL: https://news.ycombinator.com/item?id=50938868 
- Points: 237 
- # Comments: 113
-- **`Hacker News`** [The Shrinking Half-Life of an Inference Advantage](https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage) — `20:32 IRST` / `17:02 UTC`
-  > Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage 
- Comments URL: https://news.ycombinator.com/item?id=50938821 
- Points: 35 
- # Comments: 2
-- **`Hacker News`** [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer) — `20:30 IRST` / `17:00 UTC`
-  > Article URL: https://tasklet.ai/careers/customer-success-engineer 
- Comments URL: https://news.ycombinator.com/item?id=50938786 
- Points: 0 
- # Comments: 0
+ Points: 254 
+ # Comments: 126
 
 ---
 📂 [آرشیو ۳۰ دقیقه‌ای اخبار](../index.md) | 🌐 [مشاهده نسخه تحت وب سبک](../public/index.html)
