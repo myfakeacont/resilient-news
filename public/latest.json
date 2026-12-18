@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-18T04:45:30.131237+00:00",
-  "generated_at_tehran": "2026-12-18T08:15:30.131237+03:30",
+  "generated_at_utc": "2026-12-18T11:01:29.526440+00:00",
+  "generated_at_tehran": "2026-12-18T14:31:29.526440+03:30",
   "article_count": 100,
   "articles": [
     {
@@ -12,13 +12,13 @@
       "source_name": "BBC Persian",
       "source_name_fa": "بی‌بی‌سی فارسی",
       "category": "persian",
-      "published_at": "2026-12-18T04:45:32.474285+00:00",
-      "published_epoch": 1797569132,
+      "published_at": "2026-12-18T11:01:32.943672+00:00",
+      "published_epoch": 1797591692,
       "rtl": true,
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0b5/live/87f317e0-fa71-11f1-857b-116d6e26972c.jpg"
       ],
-      "local_media_path": "media/2026-12-18/fa077355fa4844c5.jpg"
+      "local_media_path": null
     },
     {
       "hash": "c89d839de8babb33",
@@ -29,213 +29,1008 @@
       "source_name": "BBC Persian",
       "source_name_fa": "بی‌بی‌سی فارسی",
       "category": "persian",
-      "published_at": "2026-12-18T04:45:32.474682+00:00",
-      "published_epoch": 1797569132,
+      "published_at": "2026-12-18T11:01:32.944082+00:00",
+      "published_epoch": 1797591692,
       "rtl": true,
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/a0a4fb80-fa5f-11f1-b462-6bbda1ac84cb.jpg"
       ],
-      "local_media_path": "media/2026-12-18/200898c43d63a671.jpg"
+      "local_media_path": null
     },
     {
-      "hash": "8ff5ec8fc48d9737",
-      "title": "دفتر نخست‌وزیری اسرائیل اعلام کرد گادی آیزنکوت برای دیداری چندساعته با دونالد ترامپ به فلوریدا سفر می‌کند. به گزارش وای‌...",
-      "link": "https://t.me/IranintlTV/371978",
-      "summary": "دفتر نخست‌وزیری اسرائیل اعلام کرد گادی آیزنکوت برای دیداری چندساعته با دونالد ترامپ به فلوریدا سفر می‌کند. به گزارش وای‌نت، دو طرف درباره اقدامات مشترک علیه جمهوری اسلامی گفت‌وگو خواهند کرد.\n\nجزییات بیشتر با امیر گیتی، عضو تحریریه ایران‌اینترنشنال\n @iranintltv",
+      "hash": "b5626be5703205c5",
+      "title": "مجله خبری| ۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶) - نیم‌روزی",
+      "link": "https://parsi.euronews.com/video/2026/12/18/mglh-khbri-athr-dsambr-nimrozi",
+      "summary": "آخرین تحولات اروپا و جهان را دنبال کنید ۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T11:00:47+00:00",
+      "published_epoch": 1797591647,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "d7aaf690605dfb88",
+      "title": "دو مرد که از خبرنگاران ایران‌اینترنشنال برای سپاه پاسداران جاسوسی می‌کردند، پنج‌شنبه ۲۶ آذر در دادگاه «اولد بیلی» لندن ب...",
+      "link": "https://t.me/IranintlTV/372014",
+      "summary": "دو مرد که از خبرنگاران ایران‌اینترنشنال برای سپاه پاسداران جاسوسی می‌کردند، پنج‌شنبه ۲۶ آذر در دادگاه «اولد بیلی» لندن به زندان محکوم شدند.\n\nقاضی بابی چیما-گروب، مصطفی سپه‌وند ۴۱ ساله را به ۹ سال و فرهاد جوادی‌منش ۴۶ ساله را به چهار سال زندان محکوم کرد.\nقاضی دلیل صدور حکم سبک‌تر برای جوادی‌منش را نقش و مسئولیت کمتر او در این پرونده اعلام کرد.\nهر دو نفر پس از آزادی نیز یک سال تحت نظارت قانونی قرار خواهند داشت.\nاین دو نفر در ماه نوامبر به اتهام همکاری با سرویس‌های اطلاعاتی جمهوری اسلامی مجرم شناخته شدند. سپه‌وند همچنین به اتهام جاسوسی و زیر نظر گرفتن اهداف خود با هدف فراهم کردن زمینه برای اعمال خشونت جدی علیه آن‌ها محکوم شده است.\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:43:38+00:00",
-      "published_epoch": 1797569018,
+      "published_at": "2026-12-18T11:00:38+00:00",
+      "published_epoch": 1797591638,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/IPSlv4NYzO_56AQm2y8nKHiSmqvtjUfWZ7iTl-r8lKVdITqStoLmu7FDEczQYN0GtNBR539wIREqXiJQVkUnxA6nHpaIbA6lgytvg6n63vzsSr8rDMisZ1CwxDgaOUInMetNL6m2OyEHNgXOeC9f6hlT1294TRqxrJIy18okL5ZwYlNpuoMvGOAdwMyWXrvZNtXvk3vl7IEcAgyBbcAlMIX1kQs5axq5a1hOR22lDgW4pjFrPJ7vAX8O-GF6H8jPn4-8kN-YMLN3AdQCkMSQsPbYLlre7pJwpQq1p_vS2IPgXh-SY0JSe0JO3bzaJuFZseHwwFJLKqGpka0v4crpnA"
+        "https://cdn4.telesco.pe/file/fgtf7QJ9_PZlamcfBhFkhff8jEluw6dS6Wyx6PcjlRarRb7eIOWs6lC9iZJzJ8_TTfwgIqMXCmLBba_y3zXSakQZkTbKcuEkZ7-1I2E_wl7AkfSMuUBd66_3w9wDOa1dSMFm4mi-5a1i-9gqpxu3v-B02xzm6qtW2vJJu3zUKMqBE2rXG9NZd9GOLPVyhQDliBDRhkJP95pzjz0xzFLfrV82kHGIELPTSGQI0Onnl1iT-4YKw4l45sBR8dDqreercd-ul9GhvU0qoJCj7U6yGN5XsHe_nx7WN3NPC2zYHbU9X5kDSVksGm0s5A1upVtuHrpYuPJz5pec3rjcqXCtpw"
       ],
-      "local_media_path": "media/2026-12-18/b4a0f50149e70c72.jpg"
+      "local_media_path": "media/2026-12-18/a3af82ef3a2ed5a9.jpg"
     },
     {
-      "hash": "6cb0bae980b274a0",
-      "title": "سعید قاسمی‌نژاد، مدیر پروژه شکوفایی ایران، با اشاره به کوچک‌شدن اقتصاد، کاهش صادرات و واردات، کمبود انرژی و تعطیلی صنایع...",
-      "link": "https://t.me/IranintlTV/371977",
-      "summary": "سعید قاسمی‌نژاد، مدیر پروژه شکوفایی ایران، با اشاره به کوچک‌شدن اقتصاد، کاهش صادرات و واردات، کمبود انرژی و تعطیلی صنایع گفت چشم‌انداز اقتصادی ایران در زمستان تیره است و احتمال عبور تورم از ۱۰۰ درصد تا بهار بسیار بالاست.\n\nاو همچنین افزایش ۶۰ درصدی حقوق کارکنان دولت بدون پشتوانه تولید ثروت را عاملی برای تشدید تورم دانست و گفت جمهوری اسلامی به‌جای توزیع رفاه، فلاکت را توزیع می‌کند.\n @iranintltv",
+      "hash": "bf4092ead2e3aae3",
+      "title": "ایجنت ChatGPT به اپل‌واچ رسید ⌚️",
+      "link": "https://t.me/M4tinBeigi/707",
+      "summary": "ایجنت ChatGPT به اپل‌واچ رسید ⌚️ \n\nشرکت OpenAI اولین اپ ChatGPT برای Apple Watch را منتشر کرد؛ از روی ساعت می‌شود پیام‌های ایجنت شخصی‌تان (Dot) را دید، تایپی یا صوتی جواب داد و داخل اپ با آن تماس صوتی گرفت.\n\nبعد از ورود با آیفون، ساعت با وای‌فای یا اینترنت سیم‌کارت خودش وصل می‌شود و بدون گوشی هم کار می‌کند. چت معمولی ChatGPT روی ساعت نیست؛ فقط Dot است.\n\nدر آیفون هم Dot به اپ‌هایی مثل Reminders و Home و Contacts و Alarms وصل شده و در مک می‌شود آن را به نوار منو اضافه کرد.\n\nفعلاً برای کاربران بالای ۱۸ سال پلن‌های Plus و Pro و Business با Dot فعال و watchOS 26 عرضه می‌شود.\n\nمنبع: حساب رسمی ChatGPT و یادداشت انتشار OpenAI، ۱۷ دسامبر",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T10:59:44+00:00",
+      "published_epoch": 1797591584,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/K8ZgRBF_kOn2BmgmeVdXkZMPLe1kbfVicI87Fa6mcQpFNTaBCaG9c7kW_qch8DhGEBo4CotSVRV9dypQl2MBTjGPrzSrREUgt8gQW4Rqz_E_4dDsTmdB4Km5Vr_fq6RpYBGhtuDCxB0qw4MG8O4Pl88O6fR8W3bKxbRlJWKMzSZvVKAASiwx9UH08qls4RgsMerHbvyI7tmfBs3qZ0ixTRK_0Whso5cz5chx19P0XOoRytdJ1K946e40kezyhrt_60I-Wr0WdBi0BH1vf9HGZXv1MnpLkf07I34y0AQFiP-w6fy0sq1Y6zPGxH24GbD-r1mL91MkQ2UG4zTWJzrvIA.jpg"
+      ],
+      "local_media_path": "media/2026-12-18/33fdf999cf25a417.jpg"
+    },
+    {
+      "hash": "db1d29bf6c8106c6",
+      "title": "شاید بگید برنامه نویسا اوسکولن هوش مصنوعی رو ساختن خودشون رو بیکار کردن؛ ولی برنامه نویس ها یه چیز عجیب دیگه هم قبلا ساخ...",
+      "link": "https://t.me/Linuxor/6733",
+      "summary": "شاید بگید برنامه نویسا اوسکولن هوش مصنوعی رو ساختن خودشون رو بیکار کردن؛ ولی برنامه نویس ها یه چیز عجیب دیگه هم قبلا ساختن به اسم اوپن سورس! توی هیچ صنعت دیگه ای به جز صنعت نرم افزار نمیبینی کسی کاری کنه بعد رایگان در اختیار بقیه بزارتش 😂 \n\nمثل این میمونه بخوای خونه بسازی بری سر میدون چند تا کارگر رایگان برداری ببری سر ساختمون بعد تازه سند ساختمون هم به اسم خودت نیست و هرکی خواست میتونه بیاد توش. ولی فقط کسی توی اون خونه که کسب و کار راه نندازه که خط قرمزه!\n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T10:59:01+00:00",
+      "published_epoch": 1797591541,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "741a374d02fa54a8",
+      "title": "کمک فرانسه به قزاقستان برای رهایی دائمی از اعتیاد به سوخت‌های فسیلی",
+      "link": "https://parsi.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-end-its-fossil-fuel-dependency-for-good",
+      "summary": "شرکت‌های فرانسوی با اجرای پروژه‌هایی در انرژی‌های تجدیدپذیر، صنعت و حمل‌ونقل از گذار سبز قزاقستان حمایت می‌کنند تا این کشور تا سال ۲۰۶۰ به بی‌طرفی کربنی برسد.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T10:55:39+00:00",
+      "published_epoch": 1797591339,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "6aed8d2ce1d1801b",
+      "title": "علی امینی، فرماندار زیرکوه در خراسان جنوبی جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان دست‌کم...",
+      "link": "https://t.me/IranintlTV/372013",
+      "summary": "علی امینی، فرماندار زیرکوه در خراسان جنوبی جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان دست‌کم دو کشته و ۱۰ نفر مجروح بر جای گذاشت.\n\nاو گفت فرد ضارب بازداشت و برای طی مراحل قانونی به نیروی انتظامی تحویل داده شده است.\n\nفرماندار زیرکوه افزود فرد بازداشت‌شده «مشکلات روانی» داشته است.\n https://iranintl.com/202612182016",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:38:10+00:00",
-      "published_epoch": 1797568690,
+      "published_at": "2026-12-18T10:49:55+00:00",
+      "published_epoch": 1797590995,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/hg_rjSiVK1aTvj1X67-7s3yGbL41bgcqp9rDlY3-_1oAxV_CAMMXP3Zgy-IWfsu2sMQLo04v4Lk8vMp7ZE_dzC2od6Eq8D29Fa88AsR4533J0yV9viRHzYFjWgarlXxJmteEbg_nmvuPhlPMVN6W4lPK25QMJQrN_vNhXDYxaLLQXA8WDZmmrU9RxhGGwamKCSo4u8hhTMCkGERKe0IQphNcxxWfZS-id1HBXNTAJdOvrPyDeYvvvBrljCaETGuIYD5iepbCUQx91UQMz_veDn1_T8627Q_K2ECACP74zmcJQ023VKCWDhX6C4zLK38Y7jRW8Ifk3kGbIc11C8wdqQ"
+        "https://cdn4.telesco.pe/file/gxU79cFgi4q4AymNzT8Lw9ZS69uY68ZSrfuywIF-paNdc_rBDoF0l17YaZ5pd4Rcmv2jHCrQX2hQHsfiUBWomcrri8eftFrlBxX1zZjH3uBLPa30QLI2kTnIQadfY6xtRfO-DbxjwFvf-Hauxb5SsCoSwLw5i3gmp5nD60nqMud-7s33fYAbTxq04_KEYfV9dtaUIjKJuRdQR-tDZfKWAW_wTxgYnmnuVRow0t-ZWj9FccqumYHjp4xGTXVTdyqM4Jn61jMJgRWw6hi_nTQfc4Ny3onmUXcC-KMMpfsVZpwFpHYdZ4HdyOSWNpMSNJ591TpmFvLsdYiGi2DPqtCYhQ.jpg"
       ],
-      "local_media_path": "media/2026-12-18/f30bb8faa387e55e.jpg"
+      "local_media_path": "media/2026-12-18/8a8f1296b30bd816.jpg"
     },
     {
-      "hash": "b2f8f8bd14e9044a",
-      "title": "موسسه یهودی برای امنیت ملی آمریکا اعلام کرد آمریکا و اسرائیل در جنگ ۴۰ روزه با انهدام نیروی دریایی، بخش بزرگی از پدافند ...",
-      "link": "https://t.me/IranintlTV/371976",
-      "summary": "موسسه یهودی برای امنیت ملی آمریکا اعلام کرد آمریکا و اسرائیل در جنگ ۴۰ روزه با انهدام نیروی دریایی، بخش بزرگی از پدافند و پایگاه‌های موشکی جمهوری اسلامی، توان نظامی این کشور را به‌شدت تضعیف کردند.\n\nبا این حال، نیمی از توان موشکی، ذخایر اورانیوم غنی‌شده و امکان استفاده از تنگه هرمز همچنان در اختیار جمهوری اسلامی است و اهداف راهبردی جنگ به‌طور کامل محقق نشده است.\n\nجزییات بیشتر با کامبیز توانا، عضو تحریریه ایران‌اینترنشنال\n @iranintltv",
+      "hash": "92b49a9522107898",
+      "title": "لغو وتوی رئیس جمهور توسط کنگره آمریکا؛ ترامپ: «چیزی برای پنهان کردن ندارم»",
+      "link": "https://parsi.euronews.com/video/2026/12/18/trump-says-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+      "summary": "رئیس‌جمهور آمریکا، دونالد ترامپ، از تصمیم خود برای وتوی لایحه‌ای که خواستار انتشار پرونده‌های بیشتری درباره جفری اپستین است دفاع کرد و گفت: «چیزی برای پنهان کردن ندارم.»",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T10:44:36+00:00",
+      "published_epoch": 1797590676,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "afd45ab10e42cead",
+      "title": "اپل برای یه دونه AirTag مبلغ 29 دلار می‌گیره.",
+      "link": "https://t.me/Linuxor/6732",
+      "summary": "اپل برای یه دونه AirTag مبلغ 29 دلار می‌گیره.\nاما یه فریم‌ور متن‌باز اومده که یه تراشه ESP32 با قیمت فقط 3 دلار رو تبدیل می‌کنه به یه ردیاب GPS جهانی! اونم با استفاده از شبکه اختصاصی خود اپل که شامل 2 میلیارد آیفون می‌شه؛ بدون نیاز به سیم‌کارت، بدون تراشه GPS و بدون حتی 1 دلار هزینه ماهانه!\n\nاسم این پروژه OpenHaystack هستش؛ یه پروژه متن‌باز که بهت اجازه می‌ده ردیاب بلوتوثی خودت رو بسازی و از شبکه Find My اپل برای پیدا کردن موقعیتش استفاده کنی. ماجرا اینه که آیفون‌های اطراف، سیگنال بلوتوث دستگاهت رو دریافت می‌کنن و موقعیت GPS خودشون رو به‌صورت رمزنگاری‌شده برای سرورهای اپل می‌فرستن؛ بعد فقط با کلید خصوصی خودت می‌تونی موقعیت رو رمزگشایی کنی.\n\nآیفون‌هایی که به‌صورت اتفاقی از کنار ردیابت عبور می‌کنن، بدون نیاز به نصب هیچ اپلیکیشن اضافه‌ای می‌تونن به پیدا کردنش کمک کنن! البته این پروژه تحقیقاتی و آزمایشیه و محدودیت‌هایی مثل وابستگی به آیفون‌های اطراف و نداشتن دقت UWB ایرتگ رو داره. کد منبع و آموزش راه‌اندازی هم کاملاً رایگان توی GitHub منتشر شده:\n\n github.com/seemoo-lab/openhaystack \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T10:44:02+00:00",
+      "published_epoch": 1797590642,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/F1vC-GdU22KUucu33XCa4fuH3yzvvY68i_SFN-YIOG5QyRKZex4m9np3Si61RRWxHOLdn4gxjAtF3QHdoM40orpEOYVoGooxBJQskXzWAjmZLLRK2ISLyuNmkdpgysUANgzHlXDhvn_Elk1SpNpyw74YrLkf00-7jKXH5v_T0I2eG5vKTLmjOsm4xbC4fOlpRCtrQSIABxSJUegRi0DXY7ua_pM_GNPjD60WEyppdk2Kg0fo_TYbqQ8CMDMd4SnHgtkzNmWNaxOpReU_V_GWaGPaN7t_dccPAQeajH2E2FLL7ojnm5Jg_FyBZa5HRux8erYtwRwtNEubRBMMMhNYhg"
+      ],
+      "local_media_path": "media/2026-12-18/32a68b32a5256892.jpg"
+    },
+    {
+      "hash": "f2824b99e99a221b",
+      "title": "معترضان پاریس برای سامانه پذیرش دانشگاهی فرانسه تشییع نمادین برگزار کردند",
+      "link": "https://parsi.euronews.com/video/2026/12/18/paris-protesters-hold-a-mock-funeral-for-frances-university-admissions-system",
+      "summary": "حدود ۵۰ معترض در پاریس برای سامانه «پارسورسوپ» مراسم تشییع نمادین برگزار کردند و هنگام ورود این سامانه پذیرش دانشگاهی فرانسه به آخرین دوره‌اش آن را محکوم کردند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T10:39:16+00:00",
+      "published_epoch": 1797590356,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "9787b1897b423d63",
+      "title": "شیرین عبادی، برنده جایزه صلح نوبل، جمعه ۲۷ آذر در کانال تلگرام خود نوشت جان آرزو کشور، زندانی سیاسی محبوس در زندان دولت‌...",
+      "link": "https://t.me/IranintlTV/372012",
+      "summary": "شیرین عبادی، برنده جایزه صلح نوبل، جمعه ۲۷ آذر در کانال تلگرام خود نوشت جان آرزو کشور، زندانی سیاسی محبوس در زندان دولت‌آباد اصفهان، در خطر است و خواستار آزادی فوری او و فراهم شدن امکان درمانش در کنار خانواده شد.\n\nعبادی نوشت کشور به حملات عصبی و بی‌حسی دست راست دچار شده و با وجود تایید ضرورت درمان او در خارج از زندان از سوی مسئولان بهداری، با دو ماه مرخصی درمانی‌اش مخالفت شده است.\n\nبه نوشته عبادی، این زندانی هشت روز پس از انتشار خبر محرومیتش از خدمات درمانی، اقدام به پایان دادن به زندگی خود کرد و به بیمارستان خورشید اصفهان انتقال یافت. او افزود کشور پس از چند ساعت و بدون دریافت مراقبت کافی به زندان بازگردانده شد.\n\nآرزو کشور، ۴۰ ساله و مادر یک کودک، از زمستان سال گذشته در زندان به سر می‌برد. دادگاه انقلاب اصفهان او را با اتهام «ارتباط با دولت‌های متخاصم» به ۱۲ سال زندان محکوم کرده است.\n\nعبادی مسئولیت هرگونه آسیب احتمالی به کشور را متوجه مسئولانی دانست که با مرخصی درمانی او مخالفت کرده‌اند.\n https://iranintl.com/202612185624",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:23:15+00:00",
-      "published_epoch": 1797567795,
+      "published_at": "2026-12-18T10:35:33+00:00",
+      "published_epoch": 1797590133,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/u3Pbn8ZE0La_FTL27JzESwvva0cXIGo_DJ8mFgn3z7Z3OqEMrIs-u-k1NLbZ_bZ3PrpLbyYCGzaF5H5CYUdDoLXNbMTxPEbNQksLHjuMCKsAu4IwW8UHQGUNBSEqj5upbzX2zNLFoYR8pkwISOL5VEpKEpHPP-_ZghC5RjVGObJaJcAVjx2drxqxZcK59RS_QcE28MgJNM5GPsLeuucfDPxsXvNsR-F6bZqKYugf_3EhNYrmAWJkQetosW-cehdJVEDZ8IAOsXuLSqDTUotKY_ExJNq4Pe3H5a6a9sa_g4txPaI2n6tNInnCTaHhZu0aKlrXgRZqkQEdxUiIupPUxA"
+        "https://cdn4.telesco.pe/file/HxAjlBBQ6YdkdRXYuQwQNHXWcXOWhLyS8fcWx7V_Dsb2Tl7GGzG4IQtJKeRDr1fiNtP-67iTxENxsaj2jvCBSenBvipnOcyXCGtxssb34vpspvDHWpvig1Mx5V8B2OyjMgTxYW3ij8u350IBFC_M1elcs4dcW6kFhv2vcZfD-XvfpqkMcq-XgRXv7rvYTG3ZlQcbB04ImBBj_rMBc3qmPpgR1bc-4Dvrl9YoXTqpben5r8MIT6KU3tEJPsIHsk4ex-mtvcyy1_opJQRHBm5BhZfDpqlIgv6oWzek9EfeRBddUDnH7UOw4DTY3Y9q_zHQtUicwNYyYG8nuIN9PmZqzA.jpg"
       ],
-      "local_media_path": "media/2026-12-18/297e2238d607a848.jpg"
+      "local_media_path": "media/2026-12-18/a77e3c26913c9e22.jpg"
     },
     {
-      "hash": "177ac59ccd1da02d",
-      "title": "دادگاه مرکزی کیفری لندن، مصطفی سپهوند را به ۹ سال و فرهاد جوادی‌منش را به چهار سال زندان محکوم کرد. این دو شهروند ایرانی...",
-      "link": "https://t.me/IranintlTV/371975",
-      "summary": "دادگاه مرکزی کیفری لندن، مصطفی سپهوند را به ۹ سال و فرهاد جوادی‌منش را به چهار سال زندان محکوم کرد. این دو شهروند ایرانی به جرم همکاری با سپاه پاسداران برای هدف قرار دادن دو روزنامه‌نگار ایران‌اینترنشنال مجرم شناخته شده بودند.\n\nمجتبا پورمحسن و کامبیز حسینی، دو خبرنگار ایران‌اینترنشنال، جاناتان ترنر، از بنیان‌گذاران انجمن وکلای بریتانیایی حامی اسرائیل، و یکی از فعالان حوزه تولید رسانه‌ای، اهداف این طرح بودند.\n\nگزارش تاج‌الدین سروش، ایران‌اینترنشنال\n @iranintltv",
+      "hash": "2d3f56ac6d4a6527",
+      "title": "سراج‌الدین حقانی، وزیر داخله طالبان، در دو نشست جداگانه از فرماندهان محلی شبکه حقانی تعهد گرفت که جنگجویان خود را برای ج...",
+      "link": "https://t.me/IranintlTV/372011",
+      "summary": "سراج‌الدین حقانی، وزیر داخله طالبان، در دو نشست جداگانه از فرماندهان محلی شبکه حقانی تعهد گرفت که جنگجویان خود را برای جنگ به پاکستان اعزام نکنند.\n\nگفت‌وگو با جواد همدانی، خبرنگار ایران‌اینترنشنال\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:20:25+00:00",
-      "published_epoch": 1797567625,
+      "published_at": "2026-12-18T10:29:44+00:00",
+      "published_epoch": 1797589784,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/QC2G8coQmrpEdz_9UZhKg8PjBKZvZjkWGwMmUOei3AoDwiqerryM5IG7iuXHWcBG4UhUiL_9F8nmi6DRHIqfTaU2e-9SxCU408SNZ-j41nCpFUZnak_Yg8ouOgLTn7gXPcdffQn-EQ5nJ0EuhjMt1NE2leQv_O-2Hz0KiZjpOcOkp7gd4TGhX2IN275VUL3lZh6rgJOuPSyiBPj6OL7uw-ppT4aE_IRCOY4KND08__sYDeRsvJxZ8Y3eddx00UJ6GrwfMiymALqtcl4hg-YunROTDRy5ZAoRCa8rPSmbqdH80JWiAfU0sfNjKeJ8GRC6BSpJLSDYfrd9tkJYj0Qs9A"
+        "https://cdn4.telesco.pe/file/fVjsyNihmv-uupI3sI1eyCXrJeA8ZIBWkd-AtgMpGON3zO6WHdi0HSXsRHEsKFdW4c2WXY6jto65FyW5cLbK8hzqYjddpsG1T7ikW4WfkRtF9YCu5Dpuv3O9ua-Y0BiWu-9cYmK1KaudtWoIOYq1DoJBRgxI2gL_YmtiIJKvDUtQQSJbCQmkwHNB0kKIMZO8-3kZpYyWmAjkCTmuJGAaUXbRjjXUnLEuNprg4ll2RTP2-MwLEgETneT7cGDHmACnU_DFGJkox9eC3jozvoJiyYt5V3Cz17tN26AsGxCnFtnKDAAV-GtoZq-d9nrXolzhKYGtuX0kVAz1Vkc6S1i2_g"
       ],
-      "local_media_path": "media/2026-12-18/384e3ce751351810.jpg"
+      "local_media_path": "media/2026-12-18/45e1f7db9d1bce9c.jpg"
     },
     {
-      "hash": "2c4b4f463c0eeb49",
-      "title": "رویترز به نقل از سه منبع آگاه گزارش داد استیو ویتکاف، فرستاده ویژه دونالد ترامپ، از بیم آسیب دیدن میانجی‌گری جنگ اوکراین...",
-      "link": "https://t.me/IranintlTV/371974",
-      "summary": "رویترز به نقل از سه منبع آگاه گزارش داد استیو ویتکاف، فرستاده ویژه دونالد ترامپ، از بیم آسیب دیدن میانجی‌گری جنگ اوکراین، مانع پیشرفت پرونده چهار آمریکایی بازداشت‌شده در روسیه شده است. به گفته منابع، او از رسیدن ارزیابی‌ها به مارکو روبیو، وزیر خارجه آمریکا، جلوگیری کرده است.\n\nبنیاد فولی گفت روسیه دست‌کم چهار شهروند آمریکایی و یک دارنده اقامت دائم آمریکا را بازداشت کرده و هر پنج نفر معیارهای «بازداشت ناحق» را دارند. چنین اعلامی دولت آمریکا را ملزم به پیگیری دیپلماتیک و حمایت بیشتر از خانواده‌ها می‌کند.\n\nکاخ سفید گزارش را «کاملا نادرست» خواند و دفتر فرستاده ویژه امور گروگان‌ها نیز دخالت ویتکاف را رد کرد. همسر اولگا جزلر، دارنده گرین‌کارت زندانی در روسیه، گفت وزارت خارجه رسیدگی به پرونده‌ها را وابسته به ویتکاف دانسته است. روبیو تاکنون فقط بازداشت رابرت گیلمن را ناحق اعلام کرده؛ آن هم در روز آزادی او.\n\nقانون از وزیر خارجه می‌خواهد تا حد امکان ظرف ۱۸۰ روز درباره این پرونده‌ها تصمیم بگیرد.\n https://iranintl.com/202612180180",
+      "hash": "72754eb904d3d65a",
+      "title": "〰️ تنها مرجع رسمی وایرگارد",
+      "link": "https://t.me/Linuxor/6731",
+      "summary": "〰️ تنها مرجع رسمی وایرگارد \n\n ⚡ ۴ سرور مختلف با خرید یک اشتراک! \n\n 💎 وایرگارد نامحدود حجم 🗣️ ️ \n 🔥 یک‌ماهه: فقط ۱۶۹ هزار تومان\n 🔥 سه ماهه: فقط ۳۹۹ هزار تومان\n\n 🇹🇷 ترکیه | 🇶🇦 قطر\n 🇩🇪 آلمان | 🇦🇹 اتریش | 🇳🇱 هلند\n 🇫🇷 فرانسه | 🇫🇮 فنلاند | 🇦🇱 آلبانی\n 🇱🇻 لتونی 🇬🇧 انگلستان 🇺🇸 آمریکا\n\n 🔒 خرید از فروشگاه",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T10:29:02+00:00",
+      "published_epoch": 1797589742,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn1.telesco.pe/file/tFbS39sdUoiN2w0L6MYIX2oZx1QeORKtfvoUojVVWu4bP5x6VGdpBjubzCdcJJU1bR7uciru6aXP-FtkoZVwFvtYXYtOOmIzdJXmlkenEfZqT1shIwYhIzFRHDqZllqpto-5XrHD97dLxvDFii46Bd7oZzKM4LkwNAvaRll-lAZTX7A-fUBqP7jo5g-CKTkAzHwVxr-ShCWoglsKqSuH1OFYVLwTTClymk1PEUvT6YHU1M9MhdA56vdOEpcoHlP9APJWTZztKlZ3BfW1UWKzcfZk5kiiruVJDFF1oLdGUBHdfQxGxXNeLQxtkemd8k1veiFNH6EzZ5lF-q4GIGWbUw.jpg"
+      ],
+      "local_media_path": "media/2026-12-18/638f0e83f6a159d3.jpg"
+    },
+    {
+      "hash": "8145f995f7db6960",
+      "title": "علی امینی، فرماندار زیرکوه جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان ۱۱ نفر را زخمی کرد.",
+      "link": "https://t.me/IranintlTV/372010",
+      "summary": "علی امینی، فرماندار زیرکوه جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان ۱۱ نفر را زخمی کرد.\n\nاو گفت فرد ضارب بازداشت و برای طی مراحل قانونی به نیروی انتظامی تحویل داده شده است.\n\nفرماندار زیرکوه افزود فرد بازداشت‌شده «مشکلات روانی» داشته است.\n https://iranintl.com/202612182500",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:07:14+00:00",
-      "published_epoch": 1797566834,
+      "published_at": "2026-12-18T10:17:51+00:00",
+      "published_epoch": 1797589071,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/D2tFY6HqILCkBsEKN3EmFx6a9Z5NnUhSqQrw_bS_IlQw_7XVIlGEl76PfVPJU5-FgivRU8Jfi1l0Qwgcb7H46fLWQQAHWy30AS9UhVkfVv8j_UEWaCELrr8sLXAywTdcMmBUdTB_gYVEwQawdifuMooSNvvZrwSMdKmV1stLclE8s0bAdZgjpRACQjxIWWRC1b6nokcdlMlgeye4XDvTwWpNK7PSboRq3UaeoYtl2FmxgUqSMoNGUpEuXO32LerK6wDeyoSEVFUeTy767Wrz5wtm8Ve0hUeWfEOmXyxIV0VKUjh8W8wrc_CHa8BGyIsUd332Y3SoS3o5dbE3AfHrmw.jpg"
+        "https://cdn4.telesco.pe/file/FFceSmcbo_RrmuJdtAU00shnhaksUY4TxUegcYQqN430q2HWuB-UtAkUehqcW5DUV8-CHNMqq5DH_a4Z3FTuY9jLilXtgto8FW3uFOBAO-whfyAuA0o13Y5J0Vv0gFPt4YLHiP7esB99Ds2FaqoIDChr41bf6D4TPwpLMvTwMnbe0hIIo95qr1LFcNlriUms1E50qoznOsgyiz1YLtvLW0Z6HEnUzE3V8_H8eQHOrZu6WCnc8ELF5x97SOm3HjvJwRDhLJrTaaOSKGdogkHFgtNWsSVNcUkxs-tbrDwYq9U2pyQkn11o6ln-lgOA1x1BDIqp5hGx0wZ-c070UGy4HQ.jpg"
       ],
-      "local_media_path": "media/2026-12-18/2ed2170e19ee7e3d.jpg"
+      "local_media_path": "media/2026-12-18/6567f119511b55d7.jpg"
     },
     {
-      "hash": "676a744fa0c55ac4",
-      "title": "سرخط خبرهای جمعه ۲۷ آذر",
-      "link": "https://t.me/IranintlTV/371973",
-      "summary": "سرخط خبرهای جمعه ۲۷ آذر\n @iranintltv",
+      "hash": "f1e8b4b78615ba70",
+      "title": "نهادهای امنیتی اسرائیل از شناسایی شبکه‌ای گسترده وابسته به حماس در کرانه باختری خبر دادند که از داخل زندان هدایت می‌شد.",
+      "link": "https://t.me/IranintlTV/372009",
+      "summary": "نهادهای امنیتی اسرائیل از شناسایی شبکه‌ای گسترده وابسته به حماس در کرانه باختری خبر دادند که از داخل زندان هدایت می‌شد.\n\nدر این عملیات ۲۵ مظنون بازداشت و علیه ۲۰ نفر کیفرخواست صادر شد. بر اساس کیفرخواست، این شبکه قصد داشت مسیری برای قاچاق سلاح از جمهوری اسلامی به کرانه باختری از طریق اردن ایجاد کند.\n\nجزییات بیشتر با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T04:03:41+00:00",
-      "published_epoch": 1797566621,
+      "published_at": "2026-12-18T10:12:18+00:00",
+      "published_epoch": 1797588738,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/RM6z8AjLCQ4UPQD4vI9R0O_h398QQyy9KbxB9AVXxeCDMWyKPC4Q1X_RvXdngu7lJv4B1mx-1BCmeV19K0FrsMLN9xVG3ybuq0o66o_Md_I4llZJRICTCZhKd6QC7jgqM3UUnxMuYN-w2w_vS-R37wYQ6sOHWUvE8zzo_jif5ZoFaiK7G2jXNS6G-dD_rKWHd1fE7hvG2PBEkguZOWxKATYxIAVH6QUyuwrWmwZFrzdFGgUYZAZJy32y6kQsRRYeAXFKxtIBuEnkGyQsKeSCEChEEIxETJomoiB4B2QjUzV1FAeHwcc8cAfZ0ndnt0C98oYGQP-yNnRQftwRcYUYwg"
+        "https://cdn4.telesco.pe/file/nMhhL62kl1pE7x7VP5K-9rfmSkOk6I7Zo7PJJsBigLz8dovRZZM1oJB_CtbXUr-bJjbkr3EUwslwEM35lJOC419TdQMgZPhO5nsOe35qrN7PCHTeGU3YtepVOh9Mk4xTC75er2GYNZ4gDFtJug6OHeLvqnBSiO9oI4Jm3VGHVPxEIzjENSUI0tTLuYrhwaTovn-FnBIOd8mle9DWvpRbAaIK1E8EiCuQqCjp8E4p8g5y2otvsaaGdoFhIy1gwBqANQ27GhosEOwQ012DHt28yiccE6iaojbujBgrql6Eev18HHOLq1x3G9_MPbRgv9JhF09hORWUTaNR8cYjsxsR4Q"
       ],
-      "local_media_path": "media/2026-12-18/b37ad436ea65e953.jpg"
+      "local_media_path": "media/2026-12-18/19b36a1148031203.jpg"
     },
     {
-      "hash": "701964e8650c360f",
-      "title": "سی‌ان‌ان با استناد به داده‌های پروازی گزارش داد میانگین پروازهای باری نظامی آمریکا به گوانتانامو از یک پرواز در هر دو هف...",
-      "link": "https://t.me/IranintlTV/371972",
-      "summary": "سی‌ان‌ان با استناد به داده‌های پروازی گزارش داد میانگین پروازهای باری نظامی آمریکا به گوانتانامو از یک پرواز در هر دو هفته به دو پرواز در هفته افزایش یافته است. این افزایش هم‌زمان با برنامه‌ریزی واشینگتن برای عملیاتی احتمالی در کوبا رخ داده، اما ارتباط مستقیم آن‌ها مشخص نیست.\n\nمنابع آگاه گفتند طرح‌های نظامی فعلا بر استفاده از نیروهای عملیات ویژه متمرکز است و هدف و زمان عملیات روشن نیست. خارج کردن رهبران کوبا و برگزاری رزمایش در گوانتانامو از سناریوهای بررسی‌شده‌اند. پنتاگون از اظهارنظر خودداری کرد.\n\nبه گزارش سی‌ان‌ان، مقام‌های آمریکایی در گفت‌وگوهای محرمانه با افرادی از دولت کوبا، انتقال رهبران این کشور به کشوری ثالث، از جمله ترکیه، را مطرح کردند، اما طرف کوبایی نپذیرفت. یک مقام آمریکایی نیز گفت برخی اعضای حکومت کوبا برای کمک به «عبور امن» تماس گرفته‌اند، اما جزئیاتی ارائه نکرد.\n\nمجلس ملی کوبا هشدار داد در برابر عملیات نظامی «با تمام توان» پاسخ خواهد داد. کارشناسان نیز در اثربخشی مداخله نظامی تردید دارند.\n https://iranintl.com/202612180027",
+      "hash": "ee74d4005c583a10",
+      "title": "عطا حسینیان، روزنامه‌نگار اقتصادی و حوزه انرژی، با اشاره به کاهش تولید برخی صنایع ایران تا حدود نصف ظرفیت در پی کمبود، گ...",
+      "link": "https://t.me/IranintlTV/372008",
+      "summary": "عطا حسینیان، روزنامه‌نگار اقتصادی و حوزه انرژی، با اشاره به کاهش تولید برخی صنایع ایران تا حدود نصف ظرفیت در پی کمبود، گرانی و قطعی مکرر برق گفت ایران در حوزه انرژی عملا به ورشکستگی رسیده و با سردتر شدن هوا و کاهش گازرسانی به نیروگاه‌ها، مدت و گستره خاموشی‌ها در بخش‌های صنعتی، تجاری و خانگی افزایش خواهد یافت. \n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T03:58:21+00:00",
-      "published_epoch": 1797566301,
+      "published_at": "2026-12-18T10:10:25+00:00",
+      "published_epoch": 1797588625,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/HaZXSUGdLZOA3aR5uQvWw3ecHW4HxCwrtGEcfNzjQcarpRfabo0jQNYwappHSGAVEzrJ3uoxa4IIP9kAbLbziD3TLaeHtDUdmFbq-_lJi-CoAZP3CaCwRrPh6e0CCJwNAXJDsCf-U7e4knxhx9JLPGlUYTC5UK0rOddRQzj5zbYE2A6k1SXZ8CjKh4Fk04ZTYlsQpQYzHrjySDdmU1VkmrCSV8_DPSjIaXdzy_GbRK-pheWNElUkI5wGEzyqCkJmaCS2k3MIyQ5DmY2BPBnI9aSSgoAsbfMfPFpcdZXkq_pCB_Vv5iqAkSKvbSvVSCeVodwTLqZblgeafEViKbYDpA.jpg"
+        "https://cdn4.telesco.pe/file/OJZhpgcajXEx1qgW4eYFtWJcSR0cuDHwuVP9f-SLH1H_e7o04RLGtL7cbhCQDiz1FLd_A20qo9Ho9Q8RYEkGOikRSuoYaKiCX995W2gz6sMevX5j9zNPlLV9OKxfynM-1csww6mRKNRmiUlu4-AGjXUksUvAO-12J6hC14DLje8fEz_OpWhJrfUwhTYaNvg0bL9dwUN_dP_5SxXL6axa-S4gv08HOtBFZMyx4nfyEDRex4ijrfIcz95S2hiZ1dXR89NLoC9HmnxvsxDDB7Zv6AAf3DHHHhLGReuRsKgnDgOQDbdDnv435o0FwBzflyS71k8YC5Vo9X1sqgUjqRDcPA"
       ],
-      "local_media_path": "media/2026-12-18/2b3605be78e14261.jpg"
+      "local_media_path": "media/2026-12-18/06838a4d94d2f087.jpg"
     },
     {
-      "hash": "7f254adacf860888",
-      "title": "کمیسیون سلطنتی بررسی یهودستیزی و انسجام اجتماعی استرالیا جمعه ۲۷ آذر در گزارش نهایی خود، علی خامنه‌ای، رهبر پیشین جمهوری...",
-      "link": "https://t.me/IranintlTV/371971",
-      "summary": "کمیسیون سلطنتی بررسی یهودستیزی و انسجام اجتماعی استرالیا جمعه ۲۷ آذر در گزارش نهایی خود، علی خامنه‌ای، رهبر پیشین جمهوری اسلامی، را مسئول نهایی حملات یهودستیزانه با هدایت تهران در سال ۲۰۲۴ دانست.\n\nاین حملات یک مرکز تهیه غذای یهودیان در سیدنی و کنیسه آداس اسرائیل در ملبورن را هدف قرار داده بودند.\n\nسازمان اطلاعات و امنیت استرالیا در اوت ۲۰۲۵ سپاه پاسداران را مسئول این حملات معرفی کرد. دولت استرالیا نیز در پی آن سفیر جمهوری اسلامی را اخراج و فعالیت سفارت خود در تهران را تعلیق کرد.\n\nبر اساس گزارش کمیسیون، تحقیقات سازمان اطلاعات و امنیت استرالیا درباره دیگر عملیات احتمالی جمهوری اسلامی در خاک این کشور همچنان ادامه دارد.\n https://iranintl.com/202612186145",
+      "hash": "0f45f33d342a868c",
+      "title": "بارش برف در جمعه ۲۷ آذر، جلوه‌ای زمستانی به روستای تاریخی ماسوله بخشید و کوچه‌ها، بام خانه‌ها و طبیعت اطراف این روستا را...",
+      "link": "https://t.me/IranintlTV/372007",
+      "summary": "بارش برف در جمعه ۲۷ آذر، جلوه‌ای زمستانی به روستای تاریخی ماسوله بخشید و کوچه‌ها، بام خانه‌ها و طبیعت اطراف این روستا را سفیدپوش کرد.\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T03:51:50+00:00",
-      "published_epoch": 1797565910,
+      "published_at": "2026-12-18T10:04:23+00:00",
+      "published_epoch": 1797588263,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/B-c8aCfvc-7EiYhDHTDDjdk2RzmLY7dL75q2xeha5Qie22ITVkGCt-FBzTR_QnqLOjh1y0VQGAu6Bso-pTLuayf02d8h87YaNho3waky-ZVMp46e_OSloCIbdCS9XxhJga1rGesFt-8aMajisdmKSROognkQLpoO8wZ90SMZKehZMr30P_rDHoBRdLob0M5Ceq6MiqZG0rmBIU_4vPlY-l38K21IDmFsnb8_Za3uDDuhvXouMKfEh31G-GyEVNlGAfG78i4tt9MOUYbtd_UPu4aZ_ODT8WQl2GAU6Djk2dy-pPMbtwbUgZzDFVO45Zx43Xb3-oxeRO6349Es1AwiVw.jpg"
+        "https://cdn4.telesco.pe/file/gODAHNxFOFLKZV0A3XnSkwb0Ti41ZyJSs9zkaL-BRM-BOS3viUsoF5jTCg6HUnnBTUPEYRP7qpQavI5ygxBujFEt3SAqqBPh7JtFMzFGY9xZ7bwKL5m5ZwfQzM4Ik9-TpEtnKLuQSvfq9tSy6t9kaD6jVgW1K2wlMmAp_7b2L5223YEr2Ebbf1Ph6A0vWS7q6LVknH4MQpiUVVlcByL4zhzE5DAH12PL0dENTAArIYJZlsKKswGHKHp75GJCDh31apV7e7DKVErUr6Cv9mzzzXSAYvC9HlngsQLzk1BhsW_fXRfI_dBieSFV6SGjs8-2_RhFNJcx_CHbu3OTnZzzeQ"
       ],
-      "local_media_path": "media/2026-12-18/267d22a0f0ad6cde.jpg"
+      "local_media_path": "media/2026-12-18/54d491d7f0381299.jpg"
     },
     {
-      "hash": "d8055760290bda49",
-      "title": "رویترز: ویتکاف روند اعلام «بازداشت ناحق» آمریکایی‌ها در روسیه را به تاخیر انداخته است",
-      "link": "https://www.iranintl.com/202612180180",
-      "summary": "رویترز به نقل از سه منبع آگاه گزارش داده است که استیو ویتکاف، فرستاده ویژه دونالد ترامپ، مانع پیشرفت پرونده آمریکایی‌های زندانی در روسیه شده؛ منابع می‌گویند او نگران است این اقدام تلاش‌هایش برای میانجی‌گری در جنگ اوکراین را مختل کند.",
+      "hash": "c7b87c337b0fba82",
+      "title": "اشتباه ۹۰ میلیون پوندی در صورت‌های مالی شرکت حسابرس منچسترسیتی",
+      "link": "https://www.iranintl.com/202612182147",
+      "summary": "در تازه‌ترین تحول مرتبط با پرونده تخلفات مالی منچسترسیتی، شرکت حسابرسی این باشگاه تایید کرد در صورت‌های مالی خود اشتباهی ۹۰ میلیون پوندی داشته است.",
       "source_id": "iran_intl",
       "source_name": "Iran International",
       "source_name_fa": "ایران اینترنشنال",
       "category": "persian",
-      "published_at": "2026-12-18T03:33:06+00:00",
-      "published_epoch": 1797564786,
+      "published_at": "2026-12-18T10:01:59+00:00",
+      "published_epoch": 1797588119,
       "rtl": true,
       "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/fb9421089c31aef320a3cc02e07de99447f64af5-800x544.jpg?rect=0,63,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+        "https://i.iranintl.com/images/rdk9umy0/production/48842d09dba5edef1f5930d1874ad27a3cb341fa-8215x5581.jpg?rect=0,642,8215,4299&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
       ],
-      "local_media_path": "media/2026-12-18/84ab14ef9d3bfc37.jpg"
+      "local_media_path": "media/2026-12-18/11eeb710d9aa6141.jpg"
     },
     {
-      "hash": "ae78959a310a7b39",
-      "title": "فاکس‌نیوز پنج‌شنبه ۲۶ آذر گزارش داد دولت دونالد ترامپ به مالی، بورکینافاسو و نیجر هشدار داده است که در پی امضای توافق را...",
-      "link": "https://t.me/IranintlTV/371970",
-      "summary": "فاکس‌نیوز پنج‌شنبه ۲۶ آذر گزارش داد دولت دونالد ترامپ به مالی، بورکینافاسو و نیجر هشدار داده است که در پی امضای توافق راهبردی با ایران ممکن است با تحریم‌های آمریکا روبه‌رو شوند.\n\nسخنگوی وزارت خارجه آمریکا به فاکس‌نیوز گفت تعامل تجاری و مالی با بخش‌های بانکداری، انرژی، کشتیرانی و هوانوردی ایران می‌تواند شرکای تهران را در معرض تحریم‌های ثانویه قرار دهد.\n\nعباس عراقچی، وزیر خارجه جمهوری اسلامی، دوشنبه ۲۳ آذر در نیامی، پایتخت نیجر، با همتایان خود از این سه کشور درباره گسترش همکاری‌های اقتصادی و امنیتی توافق کرد.\n\nتهران در سال‌های اخیر تلاش کرده است از کاهش حضور نظامی آمریکا و فرانسه در منطقه ساحل آفریقا برای گسترش نفوذ خود بهره ببرد.\n https://iranintl.com/202612189899",
+      "hash": "33bb750814854618",
+      "title": "رزمایش مشترک نظامی قبرس، یونان و ایتالیا برای تقویت امنیت دریایی",
+      "link": "https://parsi.euronews.com/2026/12/18/cyprus-greece-italy-joint-military-exercise-to-boost-mediterranean-maritime-security",
+      "summary": "قبرس، یونان و ایتالیا در چارچوب عملیات دریایی اتحادیه اروپا موسوم به «ایرینی»، رزمایش مشترک «فوک‌اُپس نیریوس ۲۰۲۶/۲» را در آب‌های جنوب لیماسول با هدف افزایش آمادگی عملیاتی و تقویت توان نیروهای سه کشور برای انجام عملیات مشترک برگزار کردند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T10:01:31+00:00",
+      "published_epoch": 1797588091,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "7caff8d0ed414385",
+      "title": "ارزش رمزارزهای سرقت‌شده در جهان در کمتر از یک سال از ۱۰ میلیارد دلار گذشت",
+      "link": "https://www.iranintl.com/202612181782",
+      "summary": "شرکت تحلیل داده‌های بلاک‌چین، چین‌آنالیسیس، اعلام کرد ارزش رمزارزهای سرقت‌شده در جهان در کمتر از یک سال از ۱۰ میلیارد دلار گذشته است. این شرکت نزدیک به هشت میلیارد دلار از سرقت‌ها را به هکرهای مرتبط با کره شمالی نسبت داد و درباره نقش فزاینده هوش مصنوعی در حملات سایبری هشدار داد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T10:00:35+00:00",
+      "published_epoch": 1797588035,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/b2c27173adc723788c8587d39d62ac9570fd89d5-1800x1198.jpg?rect=0,128,1800,942&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-18/d3538ba14f114213.jpg"
+    },
+    {
+      "hash": "7a8f1fd142fddb60",
+      "title": "کنگره آمریکا ممنوعیت ۱۵‌ساله خودروهای چینی را تصویب کرد؛ مرسدس‌بنز منتفع شد",
+      "link": "https://parsi.euronews.com/2026/12/18/us-congress-supports-a-15-year-ban-on-chinese-cars-following-a-last-minute-change-that-ben",
+      "summary": "قانون‌گذاران آمریکا ممنوعیت خودروهای چینی را برای دست‌کم ۱۵ سال تصویب کردند و در لحظه آخر محدودیت مالکیت چینی را کاهش دادند؛ اقدامی که می‌تواند از خودروساز آلمانی مرسدس‌بنز محافظت کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T10:00:15+00:00",
+      "published_epoch": 1797588015,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "0578d85d97a92581",
+      "title": "میشل منسی، وزیر دفاع لبنان، و احمد الحجار، وزیر کشور و شهرداری‌های این کشور، جمعه ۲۷ آذر در دیداری در بیروت تاکید کردند ...",
+      "link": "https://t.me/IranintlTV/372006",
+      "summary": "میشل منسی، وزیر دفاع لبنان، و احمد الحجار، وزیر کشور و شهرداری‌های این کشور، جمعه ۲۷ آذر در دیداری در بیروت تاکید کردند دولت با «هرگونه تلاش برای برهم زدن ثبات داخلی یا تهدید صلح مدنی» مدارا نخواهد کرد.\n\nبه گزارش وزارت دفاع لبنان، دو وزیر در این دیدار گفتند حفظ امنیت «مسئولیت دولت و نهادهای قانونی آن» است. آن‌ها همچنین خواستار تقویت هماهنگی میان ارتش لبنان و نیروهای امنیت داخلی و ادامه اقدام‌های پیشگیرانه برای حفاظت از شهروندان شدند. \n https://iranintl.com/202612185257",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T03:14:08+00:00",
-      "published_epoch": 1797563648,
+      "published_at": "2026-12-18T09:55:40+00:00",
+      "published_epoch": 1797587740,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/jCbZMnj1oGRJt5aTyjNZv9sgHDKdLxQpkrQLBbJwKPPm6EVjYn0e2jSIDtjk-m4z967bPhURxPASkhu_r5TTUCsBsNlZMwbEB-1_4z2Tk7IiChHBT_Zt31Jjer92PW4vu_oFCodRG6712emb6k9liAEddUyY_eaFRbWWhu9SbyLzaajoMgU44MPASwHGK3C04ZXnAuWO7VAjJvyCZ4WVnaprBW48Zjdseu6KXqGzvo71Zc3_DOZZRbcI5iDW6Zo75QQ-Af3onZuRGpdeswXf9ikYYskMGCiuMhNViREljMEMc63gITwV4PHn6Iedu897sUi_08--urfOQK9PbD7h2w.jpg"
+        "https://cdn4.telesco.pe/file/ACujB4F-TZ6SobU8GsUB52ISedA4wKghiFrwtOhfzpj5A5ttx6-81O0c_jFDwFy0_e-HIhcHXkuVBOdkstPdPYJ9ji7a9WNnMDd1sKyfCM7qSkfaQ-SqCNBW94hp4IKsPZPW5K6hNDmcUGyTkTfrCl39GmS8_kqwSYgV61AkT6rau34C7oTqivl4kdZjIXoZupPTn7W4uwmSJq__5ZChyPg3t9vGlSUGCxS0Jq3_65cXvJPT_1PBPgW8fDBIqKfaN4wIWZS1Q1KTT4704_Au_kE9jHsWYt88NYQ22jticaK6mnACHO9m5oEMRyiJr4zAhP-sfcOoBqCdPNKxLzXO6g.jpg"
       ],
-      "local_media_path": "media/2026-12-18/4a48228253c4341a.jpg"
+      "local_media_path": "media/2026-12-18/5c4d742bc65ef230.jpg"
     },
     {
-      "hash": "015c0538fe973d0d",
-      "title": "ام‌تی‌ان، شرکت مخابراتی آفریقای جنوبی، اعلام کرد اسنادی را به بازرسان آمریکایی داده است که نشان می‌دهند ایرانسل با دخالت...",
-      "link": "https://t.me/IranintlTV/371969",
-      "summary": "ام‌تی‌ان، شرکت مخابراتی آفریقای جنوبی، اعلام کرد اسنادی را به بازرسان آمریکایی داده است که نشان می‌دهند ایرانسل با دخالت این شرکت، فناوری‌های مشمول مقررات کنترل صادرات آمریکا را بدون مجوز واشینگتن و از طریق اشخاص ثالث خریداری کرده است.\n\nاین شرکت که ۴۹ درصد سهام ایرانسل را دارد، نوع فناوری، زمان خرید و چگونگی دخالت خود را مشخص نکرد. ام‌تی‌ان گفت داوطلبانه با وزارت دادگستری آمریکا همکاری می‌کند، به نقض قانون متهم نشده و بر ایرانسل کنترل عملیاتی ندارد.\n\nتحقیقات هیات منصفه عالی آمریکا ام‌تی‌ان، ایرانسل و شرکت تابعه سابق آن در افغانستان را دربر می‌گیرد. شاکیان گفته‌اند سرمایه‌گذاری ام‌تی‌ان در ایرانسل به حمایت غیرمستقیم از سپاه پاسداران منجر شده است؛ اتهامی که شرکت رد می‌کند.\n\nرویترز در سال ۲۰۱۲ اسنادی منتشر کرد که نشان می‌داد کارکنان ام‌تی‌ان درباره دور زدن تحریم‌ها برای تامین تجهیزات ایرانسل گفت‌وگو کرده‌اند. ام‌تی‌ان هم‌دستی در سرکوب اعتراضات را نیز رد کرده و سهم خود در ایرانسل را دارایی مسدودشده خوانده است.\n https://iranintl.com/202612189671",
+      "hash": "036503b740a638d9",
+      "title": "هزاران زائر کوبایی برای رسیدن به زیارتگاه «سن لازارو» روی زمین خزیدند",
+      "link": "https://parsi.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-the-san-lazaro-shrine",
+      "summary": "هزاران زائر کوبایی در ال رینکون، سان لازارو را گرامی می‌دارند؛ با سینه‌خیز رفتن، پای‌برهنه راه رفتن و روشن کردن شمع برای شفایابی و ادای نذرهای مذهبی.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:51:10+00:00",
+      "published_epoch": 1797587470,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "a394427b0afeff4b",
+      "title": "بازداشت ده‌‌ها نفر در جریان اعتراضات علیه دولت جدید اسرائیل",
+      "link": "https://www.dw.com/fa-ir/بازداشت-ده‌‌ها-نفر-در-جریان-اعتراضات-علیه-دولت-جدید-اسرائیل/a-80260997?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "رسانه‌های اسرائیلی گزارش دادند که در جریان دور تازه اعتراضات خشونت‌آمیز علیه دولت جدید گادی آیزنکوت، نخست‌وزیر اسرائیل، در چندین شهر، از جمله تل‌آویو و اورشلیم (بیت‌المقدس)، ده‌ها نفر بازداشت شده‌اند.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:48:00+00:00",
+      "published_epoch": 1797587280,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "91cebb240fa09e53",
+      "title": "مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات مسعود پزشکیان درباره کشتار دی‌ماه گفت او به‌جای پاسخگو...",
+      "link": "https://t.me/IranintlTV/372005",
+      "summary": "مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات مسعود پزشکیان درباره کشتار دی‌ماه گفت او به‌جای پاسخگویی درباره مسئولیت دولتش در کشتار معترضان، از انتشار نتایج بررسی‌ها جلوگیری می‌کند.\n\nکاظمیان مقایسه بررسی علت مرگ بیماران در بیمارستان با کشتار معترضان را «قیاس مع‌الفارق» خواند و افزود در یک سال گذشته حتی یک مقام یا نیروی مسئول در جمهوری اسلامی بابت این کشتار محاکمه نشده است.\n @iranintltv",
       "source_id": "tg_IranintlTV",
       "source_name": "@IranintlTV",
       "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
       "category": "telegram",
-      "published_at": "2026-12-18T03:06:24+00:00",
-      "published_epoch": 1797563184,
+      "published_at": "2026-12-18T09:47:25+00:00",
+      "published_epoch": 1797587245,
       "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/Vi4xxCNaQEkyW03_ZB372VnmLv7BQnlsrgUGWbhGDzezHuG15VA4vXPtitLcvuLQGnfY-I2YNn-ETiC7Lfla0qKb4rvD1MDVzmcrzsKqYb5lLX8erGewJkKBSWu47pxWLXgqn6hgcdfcAmyy9LVwrVzbaAhIL-22x8EeMYk3grCnftQGKw9LHuFXDpOFAorUa9oy0umdHgoFdZ6BJWxlcCGU5_EExzm_e8qQ8x1Z8AlBIwcd6-PfNUEEWYyb81DMxB_FylUW4KMpJGEDNKZgr3t277CoOHuY6kvA_Eyd2u2qS072kauXBu0c6_3QcyEm2dmFz-XIihFnC0LBVAj1IQ.jpg"
-      ],
-      "local_media_path": "media/2026-12-18/acab479f89131739.jpg"
+      "raw_media_urls": [],
+      "local_media_path": null
     },
     {
-      "hash": "ef7512fe1c3a5926",
-      "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "summary": "Gold set for second weekly fall as Fed rate concerns loom    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
+      "hash": "93536b528576d8b0",
+      "title": "لوزه‌های کودکان چه چیزهایی را درباره تماس با میکروپلاستیک‌ها نشان می‌دهند؟",
+      "link": "https://parsi.euronews.com/2026/12/18/what-childrens-tonsils-can-reveal-about-microplastic-exposure",
+      "summary": "یک مطالعه تازه نشان داده است که در همه نمونه‌های لوزه کودکان ذرات میکروپلاستیک یافت شده و این امر پرسش‌هایی درباره پیامدهای احتمالی آن بر دستگاه ایمنی در حال رشد مطرح می‌کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:40:26+00:00",
+      "published_epoch": 1797586826,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "e6fad263971d7353",
+      "title": "آیا توافق دفاعی ترکیه و مصر موازنه قدرت در مدیترانه را تغییر می‌دهد؟",
+      "link": "https://parsi.euronews.com/2026/12/18/turkey-egypt-defense-agreement-eastern-mediterranean-power-balance",
+      "summary": "یاشار گولر، وزیر دفاع ملی ترکیه و سپهبد اشرف سالم ظاهر، وزیر دفاع و تولیدات نظامی مصر، «نقشه راه همکاری‌های دفاعی» میان دو کشور را امضا کردند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:36:28+00:00",
+      "published_epoch": 1797586588,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "37680069a9dc8e3e",
+      "title": "تیری آنری در ۴۹ سالگی: تمرین کردن برایم نوعی مدیتیشن است",
+      "link": "https://www.iranintl.com/202612181702",
+      "summary": "تیری آنری، بازیکن پیشین تیم ملی فوتبال فرانسه و باشگاه آرسنال، ۱۲ سال پس از خداحافظی از فوتبال، با انتشار تصاویری از آمادگی بدنی خود در ۴۹ سالگی، درباره تمرین‌های سخت و انگیزه‌اش برای حفظ تناسب اندام صحبت کرد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T09:35:12+00:00",
+      "published_epoch": 1797586512,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/28a3ffde1558d175f96dc534c31d04f2979776a7-800x551.jpg?rect=0,67,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-18/d548bcf7183e9139.jpg"
+    },
+    {
+      "hash": "ff5e228ef8da99e6",
+      "title": "آنها که ایران را ترک کردند؛ مهاجرند یا تبعیدی؟",
+      "link": "https://www.dw.com/fa-ir/آنها-که-ایران-را-ترک-کردند؛-مهاجرند-یا-تبعیدی؟/a-80260619?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "آیا مهاجر همان کسی است که سرزمینش را ترک می‌کند و تبعیدی کسی که امکان ماندن یا بازگشت از او گرفته شده است؟ چه عواملی به ترک وطن، معنایی غیر از مهاجرت می‌دهند؟ سه ایرانی خارج از کشور پاسخ داده‌اند",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:31:00+00:00",
+      "published_epoch": 1797586260,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "439a148b13d20564",
+      "title": "دبیرکل سازمان ملل: با محدودتر شدن راه‌های قانونی مهاجرت، شمار قربانیان افزایش یافته است",
+      "link": "https://www.iranintl.com/202612180385",
+      "summary": "آنتونیو گوترش، دبیرکل سازمان ملل متحد، به مناسبت روز جهانی مهاجران هشدار داد با وجود کاهش شمار مهاجران ورودی به کشورهای مقصد، مرگ و ناپدید شدن مهاجران در بخش‌هایی از جهان افزایش یافته است. او تشدید مشکلات اقتصادی و محدود شدن مسیرهای قانونی مهاجرت را از عوامل این وضعیت دانست.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T09:30:00+00:00",
+      "published_epoch": 1797586200,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/c71435ade4ab0a22851b5368dd0b26f067f9c9d7-800x533.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-18/3115461afe37f88c.jpg"
+    },
+    {
+      "hash": "60676fa22f0c32bb",
+      "title": "انفجار مرگبار در صربستان؛ ردپای احتمالی روسیه در خرابکاری‌های صنایع نظامی اروپا",
+      "link": "https://www.radiofarda.com/a/russia-serbia-precedent-explosion-bulgaria/33923350.html",
+      "summary": "تحقیقات رادیو اروپای آزاد/رادیو آزادی نشان می‌دهد شرکت‌هایی از آمریکا، کانادا، جمهوری چک، بلغارستان، ترکیه و جمهوری آذربایجان از مشتریان این کارخانه بوده‌اند.",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-18T09:21:39+00:00",
+      "published_epoch": 1797585699,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/6f015ea3-5eb6-4541-33c7-08df3eea91f6_w800_h450.jpg"
+      ],
+      "local_media_path": "media/2026-12-18/97468e9441c1ef2b.jpg"
+    },
+    {
+      "hash": "34539c0e30bb6c08",
+      "title": "شمارش معکوس برای پایان درآمدهای نفتی؛ اقتصاد ایران چرا هنوز فرو نپاشیده و تا کجا تاب می‌آورد؟",
+      "link": "https://parsi.euronews.com/2026/12/18/iran-economy-oil-revenue-crisis-2027",
+      "summary": "اقتصاد ایران زیر فشار جنگ، تحریم و محاصره دریایی آمریکا با تورم ۹۱ درصدی، کمبود انرژی و افت تولید روبه‌روست. با وجود تداوم فعالیت اقتصادی، توقف درآمدهای نفتی باقی‌مانده می‌تواند از ابتدای سال میلادی آینده بحران را تشدید کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T09:21:09+00:00",
+      "published_epoch": 1797585669,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "136de266fad06f41",
+      "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
+      "summary": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher    AP News",
+      "source_id": "ap_news_wire",
+      "source_name": "AP News Wire",
+      "source_name_fa": "اسوشیتد پرس",
       "category": "wire",
-      "published_at": "2026-12-18T03:06:00+00:00",
-      "published_epoch": 1797563160,
+      "published_at": "2026-12-18T09:20:00+00:00",
+      "published_epoch": 1797585600,
       "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "1d6b59141b32d5ac",
+      "title": "امروز نسخه 2.6 از TasteSkill منتشر شد!",
+      "link": "https://t.me/Linuxor/6730",
+      "summary": "امروز نسخه 2.6 از TasteSkill منتشر شد!\n\nیه ابزار مبتنی بر AI Skill هستش که به ایجنت‌های برنامه‌نویسی مثل Codex و Claude Code کمک می‌کنه رابط‌های کاربری حرفه‌ای‌تر و خلاقانه‌تری طراحی کنن. هدفش اینه که خروجی‌ها از طراحی‌های کلیشه‌ای و تکراری هوش مصنوعی فاصله بگیرن و به استانداردهای واقعی طراحی محصول نزدیک‌تر بشن.\n\nاین نسخه با تمرکز روی طراحی رابط کاربری حرفه‌ای‌تر، چیدمان‌های جذاب‌تر و خروجی‌های بصری باکیفیت‌تر ارائه شده تا ابزارهای هوش مصنوعی بتونن فراتر از طراحی‌های تکراری و کلیشه‌ای عمل کنن.\n\nیه قابلیت جدید هم بهش اضافه شده: Copywriting Skill؛ ابزاری برای نوشتن متن‌های بهتر و تأثیرگذارتر در کنار طراحی‌های تمیز، مدرن و چشم‌نواز. اگه با هوش مصنوعی کدنویسی و طراحی سایت انجام می‌دی، حتماً امتحانش کن!\n\n github.com/Leonxlnx/taste-skill \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T09:14:01+00:00",
+      "published_epoch": 1797585241,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/pTd1mgwzThmnp4hStXYSgFEnWZWwPpMOSKDblVZIcSJpIH18q-ufUjAvsxC_oTCE0sCwRBWH-aKPUbsF98w-tyes6rGz1JapY21SQSj2yLoMaAV_gp0Qkofn4wmQiKOo5qE-bx0NUGKlxjbV63q0tLyMOjAJRaN_N5LdTqlu6oqrXXhnlhsfgsfjoL3mLV_PW0fwHceYqT31iBxzG3ESwRljN9tTSJZ-24urpWKqGmX2hseA-o654OU6WxcscsF9Sf7EoGpeVoYBH2OTo-m0llAbDoxbdTvsE9-qSdOCAhju8_ahoJBR6COLRv4lip4mLsVGhB3_chA8w11fMLWWhg"
+      ],
+      "local_media_path": "media/2026-12-18/42389838f4209533.jpg"
+    },
+    {
+      "hash": "c39aff2aea917612",
+      "title": "سهام انویدیا +15 درصد رشد در 48 ساعت اخیر!",
+      "link": "https://t.me/Linuxor/6729",
+      "summary": "سهام انویدیا +15 درصد رشد در 48 ساعت اخیر!\n+ آمریکا مجوز صادرات حدود 127 هزار تراشه Nvidia H200 به چین رو صادر کرده.\n\nآمریکا هنوز می‌خواد چین به فناوری آمریکایی وابسته بمونه، چین سال‌هاست سرمایه‌گذاری عظیمی روی ساخت تراشه‌های خودش انجام می‌ده. شرکت‌هایی مثل Huawei هم دارن تلاش می‌کنن تراشه‌های پیشرفته هوش مصنوعی تولید کنن.\n\nآمریکا دنبال این استراتژی هستش:\nبه چین اجازه می‌دیم از بعضی فناوری‌های قدرتمند ما استفاده کنه، اما نه اون‌قدر که به پیشرفته‌ترین فناوری‌های ما دسترسی پیدا کنه و از نظر نظامی و تکنولوژیک از ما جلو بزنه.\nالبته این سیاست ریسک هم داره؛ ممکنه چین با استفاده از همین تراشه‌ها سرعت توسعه فناوری خودش رو افزایش بده. ولی آمریکا گزینه معقول تری نداره اگر تراشه هارو نده چین خودش تولید می‌کنه و ممکنه سودش رو از دست بده!\n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T08:59:01+00:00",
+      "published_epoch": 1797584341,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "e2416c61b3802240",
+      "title": "«۶۵ تن» شمش طلا؛ سلاح پنهان ایران در برابر «محاصره مالی» ترامپ",
+      "link": "https://www.bbc.com/persian/articles/cqj9mmkvnzk4o?at_medium=RSS&at_campaign=rss",
+      "summary": "در حالی که آمریکا می‌کوشد با تحریم‌های گسترده و محاصره دریایی، منابع مالی جمهوری اسلامی را محدود کند، میلیاردها دلار شمش طلا راه خود را به ایران باز کرده است. نیویورک تایمز در گزارشی تحقیقی نشان می‌دهد که چگونه طلا به یکی از ابزارهای تهران برای مقابله با فشارهای واشنگتن تبدیل شده است. در همین حال، رسانه‌های آمریکایی از نقش یک تاجر پرحاشیه در ارتباطات تهران و واشنگتن و تلاش ایران برای افزایش هزینه‌...",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T08:51:04+00:00",
+      "published_epoch": 1797583864,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f4c/live/0a981580-fac0-11f1-ae35-e9a3296410f4.jpg"
+      ],
+      "local_media_path": "media/2026-12-18/a97bbd021a92eca5.jpg"
+    },
+    {
+      "hash": "b595ba07dd6570e7",
+      "title": "امروز، هاگینگ فیس از مدل SmolSwarm-9B رونمایی می‌کنه؛ یک مدل کوچیک که برای همکاری و کار گروهی آموزش داده شده.",
+      "link": "https://t.me/Linuxor/6728",
+      "summary": "امروز، هاگینگ فیس از مدل SmolSwarm-9B رونمایی می‌کنه؛ یک مدل کوچیک که برای همکاری و کار گروهی آموزش داده شده.\n\nاین مدل برای حل مسائل، به‌جای اینکه به‌تنهایی کار کنه، در قالب تیمی از ایجنت‌ها (Agent) فعالیت می‌کنه. ایجنت‌ها روی یک برد مشترک در محیط Pi با هم همکاری می‌کنن تا مسائل رو سریع‌تر، بهتر و با بهره‌وری بیشتری نسبت به مدل‌هایی که به‌تنهایی کار می‌کنن یا از روش رأی‌گیری استفاده می‌کنن، حل کنن.\n\nاین مدل از مدل پایه Qwen3.5-9B ساخته شده و با روش Fine-tuning مجدداً آموزش دیده.\nاما هدف آموزش مجددش این نبوده که صرفاً در ریاضی باهوش‌تر بشه.\nهدف این بوده که یاد بگیره چطور با نسخه‌های دیگه خودش همکاری کنه.\n\n huggingface.co/HuggingFaceSwarms/SmolSwarm-9B \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T08:44:01+00:00",
+      "published_epoch": 1797583441,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/Y81TWTxRMlDTNngPrg9cnmwqy00RE33SKV065jblpdwmz6ftkW4-bPTID-0oc2av82XrfS7as24RvZGelo_YUhmAebSuAXI_Mu70SnxtL2HPA_gA-UJZNSrMlrvsdAGJXrDIYw8QSRWxNBILvCzHMWyi7UHWcu_cYoY9iH9T33ga-f73A5uCWeY-2QAZR1TtemztcDefwEbYbxljAFBxc4PMy4ZAH1w07L0g2CnQD-exfzV-46nQafBQIt2t0HT92H58CAl9KyeGUaS4v7XN6v9XgsdMb_d-rmrBFpS6ngNbNBQP4SQkcPek_33SIP2OLvbQ2n2MezqgD-5pGvTNMQ"
+      ],
+      "local_media_path": "media/2026-12-18/e357166b75076eda.jpg"
+    },
+    {
+      "hash": "55f9d4ee669bda28",
+      "title": "فیوری به دنبال انتقام از جاشوا؛ ومبلی میزبان نبرد دوم غول‌های بوکس",
+      "link": "https://www.iranintl.com/202612189663",
+      "summary": "مدیر برنامه‌های تایسون فیوری از احتمال برگزاری دومین مبارزه این مشت‌زن بریتانیایی مقابل آنتونی جاشوا در تابستان ۲۰۲۷ در ورزشگاه ومبلی لندن خبر داد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T08:38:35+00:00",
+      "published_epoch": 1797583115,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/c6a1908e35eda6bc64b23bb720e58ec80237dab2-4705x3344.jpg?rect=0,441,4705,2462&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "8b049eb1b12cecc3",
+      "title": "⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!",
+      "link": "https://t.me/Linuxor/6727",
+      "summary": "⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!\n\n 🏛 اکانت آماده ChatGPT Plus · اشتراک ۳۰ روزه\n\n ❌ اشتراکی نیست — ✅ کاملاً شخصی و امن (دسترسی فقط برای خودتان)\n\n 💰 قیمت ویژه: فقط ۲٬۳۰۰٬۰۰۰ تومان\n\n 🛡 گارانتی کامل تا روز آخر در برابر مسدودی\n\n ⏱ تحویل سریع (حداکثر ۳۰ دقیقه)\n\n 🔥 ظرفیت محدود: تنها ۵ اکانت آماده تحویل! ⬇️ \n\n 📩 جهت خرید و دریافت فوری پیام دهید:\n 🆔 @FORTHVPN86",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T08:29:01+00:00",
+      "published_epoch": 1797582541,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/dRTWaFrN2CEdQazJUkEw9_cRR-_wVeUUzE30ByUs49epSdfiNMyk83c_vXh8Wmx3hQEWodK_NWHS_m0KJOMNOfzgqB9LwFhDGqpgpkABirjDB2yY7ClZy1CD8Hc8cAFwDG_1LSsCbYn1mRIkzezaO3ezG_SVr_kUUfdDfW11d17wsofkMCo1HYt3OjgkrxpzS5-0FN-GDqHE6cF_OvUvYnTupNTp1oUn3Qu6XdoMr5IItKqMTDiJeltYySNv06N7Vp3cqds93_0CCXxaCf9I_KyoTChl5BqXwmqL_zzLU0_sxFnzM__XgSfMe0Guyw6i-bzmXf2GY7sJp2v3cAeysA.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "3b29480bda7f1228",
+      "title": "«مجوز آسیایی در خطر نیست»؛ واکنش باشگاه استقلال به شکایت ۸۹۰ هزار دلاری اندونگ",
+      "link": "https://www.iranintl.com/202612181340",
+      "summary": "باشگاه استقلال در واکنش به نامه وکیل دیدیه اندونگ به کنفدراسیون فوتبال آسیا اعلام کرد شکایت این بازیکن گابنی به‌خودی‌خود مانعی برای صدور مجوز حرفه‌ای آبی‌پوشان ایجاد نمی‌کند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T08:11:37+00:00",
+      "published_epoch": 1797581497,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/9ec1877ab45d4b2f82faaddc32b2c63ebe42a76a-1194x853.png?rect=0,115,1194,625&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "f4e268e7aac3d820",
+      "title": "مدل Claude صدها کشف احتمالی در زیست‌شناسی پیدا کرد 🧬 شرکت Anthropic پروژه Claude Conjectures را معرفی کرد؛ تیم‌های ایجنت...",
+      "link": "https://t.me/M4tinBeigi/706",
+      "summary": "مدل Claude صدها کشف احتمالی در زیست‌شناسی پیدا کرد 🧬 شرکت Anthropic پروژه Claude Conjectures را معرفی کرد؛ تیم‌های ایجنت Claude در دو ماه، داده‌های عمومی ژنوم را بررسی کردند و ده‌ها هزار کشف احتمالی پیدا کردند. حالا چندصد مورد از بهترین‌هایشان در یک کاتالوگ…",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T08:05:08+00:00",
+      "published_epoch": 1797581108,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/c136go8no-gz3ezf_xqrjpseRzTQCVwAxmTAXsTBnRhqrMRfIzfnUKrz-yIWWxZagUxtKa-IZV5S-ExYaiC0o-12uNYo43SWY9qe_Jvu9A_kGgDR6Gt3-ifvWwgo03D3ypHolodk9L52izlbpwTFSJTOdVdzUKA3A2y3lxAvwBKCkGimIi-DDABEmG4oK4E_S5jjeNrMLi3Tnld5WpE2v-WMSu2LqlzLTmUTs5x6eS6XPGf6qcX4xJ-k7EmHbvN9782IO4S0-k-Le-htwHoJ7lzM0i3_YWaqZIYx38vQdNeBx9PpaOBWeEoS7JNhI0ieM6MQhhlYoAkuOWhjviaDyg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "48780ca0c12f71f8",
+      "title": "شمار کشته‌شدگان انفجار معدن زغال‌سنگ در هند به ۴۲ نفر رسید",
+      "link": "https://www.iranintl.com/2026121885150",
+      "summary": "دولت هند اعلام کرد با پیدا شدن پیکر شش کارگر دیگر، شمار جان‌باختگان انفجار معدن زغال‌سنگ در ایالت بنگال غربی به ۴۲ نفر رسیده است. با گذشت پنج روز از انفجار، مسئولان عملیات امداد و نجات امید اندکی به زنده ماندن دیگر کارگران محبوس در معدن دارند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_epoch": 1797580800,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/5fca101bee08bee70df605d2c5477f6ccb1d6252-800x535.jpg?rect=0,59,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "50594166388d536d",
+      "title": "روسیه و طرح احتمالی استقرار سلاح هسته‌ای در فضا؛ چه می‌دانیم؟",
+      "link": "https://www.bbc.com/persian/articles/cjx2rpkznllqo?at_medium=RSS&at_campaign=rss",
+      "summary": "گزارش رسانه‌های آلمانی درباره احتمال پرتاب ماهواره‌ای مجهز به سلاح هسته‌ای از سوی روسیه، نگرانی‌ها درباره گسترش رقابت نظامی به فضا را افزایش داده است. انفجار هسته‌ای در مدار زمین می‌تواند هزاران ماهواره را از کار بیندازد و ارتباطات و سامانه‌های ناوبری را مختل کند. اما چنین سلاحی چگونه عمل می‌کند، چه خطراتی دارد و چرا ممکن است روسیه به دنبال استقرار آن در فضا باشد؟",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T07:56:03+00:00",
+      "published_epoch": 1797580563,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac81/live/b6181fa0-ea7a-11f1-9888-1b7e4a7a7390.png"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "d6d9ff6b5a70b8c5",
+      "title": "مدل Claude صدها کشف احتمالی در زیست‌شناسی پیدا کرد 🧬",
+      "link": "https://t.me/M4tinBeigi/705",
+      "summary": "مدل Claude صدها کشف احتمالی در زیست‌شناسی پیدا کرد 🧬 \n\nشرکت Anthropic پروژه Claude Conjectures را معرفی کرد؛ تیم‌های ایجنت Claude در دو ماه، داده‌های عمومی ژنوم را بررسی کردند و ده‌ها هزار کشف احتمالی پیدا کردند.\n\nحالا چندصد مورد از بهترین‌هایشان در یک کاتالوگ عمومی منتشر شده؛ از کد ژنتیکی هشت‌حرفی تا دلیل حس بویایی عجیب کوسه‌ها.\n\nاین‌ها هنوز کشف قطعی نیستند و باید در آزمایشگاه ثابت شوند. برای همین Anthropic تا ۱۰۰ میلیون دلار گرنت می‌دهد تا دانشمندها آن‌ها را آزمایش کنند.\n\nمنبع: وبلاگ رسمی Anthropic\n https://www.anthropic.com/conjectures",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T07:37:06+00:00",
+      "published_epoch": 1797579426,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/kajYPpm6Kyb1QNBGGeTKkgsUbb9ykPTHMxGVktn-UnJFH3xfpWrFnOe67hBqGJRO5Vr8pUzX8BIwrxdmkVEzR86dUt9gEynqlMHHTn65pPd7Qu3QGVzvYFcHbZb95UVR6fAbmBhvqAn6wwBROQ12onb4sews6oNZjQUW_ypJo7hSvMU_m_SqXcPh8KAPVNBr4WqDTW6xxGTG0uSYgfeeuSlywKHKyLzF3Nt5wYuj3_S118XBf5NlnJ1hKLTS5vXFeWhPUumu5DTekRsExQHX8KQFn6SeHTHgaVDeNkwD68VTaxYo3KhYEZErrM11mAOvE9VCKqscJeGrY0jjk2EnMw.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "d8447eb312ffc32f",
+      "title": "توافق چهار میلیارد دلاری با فیفا؛ حق پخش جام جهانی فوتبال به نتفلیکس رسید",
+      "link": "https://www.iranintl.com/202612182253",
+      "summary": "فدراسیون بین‌المللی فوتبال (فیفا) از واگذاری حق پخش دو دوره آینده جام جهانی مردان در آمریکا به نتفلیکس خبر داد. توافقی که می‌تواند معادلات پخش تلویزیونی رویدادهای بزرگ ورزشی را تغییر دهد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T07:30:13+00:00",
+      "published_epoch": 1797579013,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/2eca77fe3473b59d123271d1941e3f63a263db51-5500x3901.jpg?rect=0,512,5500,2878&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "f9d7f5dbe33ff118",
+      "title": "نیم میلیون خانوار ایرانی سال گذشته با ماهی کمتر از ۶ میلیون و ۶۰۰ هزار تومان زندگی کردند",
+      "link": "https://www.iranintl.com/202612188195",
+      "summary": "رسانه اقتصادی زومان با استناد به داده‌های مرکز آمار ایران گزارش داد حدود ۵۰۰ هزار خانوار ایرانی در سال ۱۴۰۴ با کمتر از ماهی شش میلیون و ۶۰۰ هزار تومان زندگی کردند. رقمی که حتی از میانگین هزینه خوراک و دخانیات خانوارهای شهری در همین سال کمتر بوده است.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T07:30:00+00:00",
+      "published_epoch": 1797579000,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/10036956bcbcf3300d6c22d41147788d0eba5243-1000x667.jpg?rect=69,24,857,448&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "2afabed2c3355310",
+      "title": "پزشکیان به ارتکاب «اشتباهات» در اعتراضات دی اذعان کرد اما گفت به‌دنبال «مقصریابی» نیست",
+      "link": "https://www.radiofarda.com/a/pezeshkian-says-islamic-republic-made-mistakes-and-was-caught-off-guard-during-january-protests-/33923251.html",
+      "summary": "پزشکیان ۲۱ دی‌ماه ۱۴۰۴ در نخستین موضع‌گیری آشکار دربارهٔ اعتراض‌های گسترده در ایران، معترضان را «آشوبگر» و «تروریست» خوانده و خواستار برخورد «قاطع» نیروهای امنیتی با آن‌ها شده بود.",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-18T07:27:38+00:00",
+      "published_epoch": 1797578858,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/c3d6d63f-a87a-4711-2a17-08df5c4259f0_cx0_cy3_cw0_w800_h450.png"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "e7539e7f9125533e",
+      "title": "کدوم بهتر در اومده؟ سمت چپی یا سمت راستی؟ سمت چپ با Muse Video 2 ساخته شده و سمت راست با Astra 6.3",
+      "link": "https://t.me/Linuxor/6726",
+      "summary": "کدوم بهتر در اومده؟ سمت چپی یا سمت راستی؟ سمت چپ با Muse Video 2 ساخته شده و سمت راست با Astra 6.3\n\nاگه به ساخت VFX برای بازی علاقه‌مندی،این پروژه رو از دست نده! این پروژه شامل 11 افکت بصری Real-time برای بازیه که با Three.js و WebGL 2 ساخته شدن؛ از انفجار و تخریب محیط گرفته تا ضربه‌های جادویی، تیغه‌های انرژی و موج‌های تخریبی روی آب.\n\nافکت‌ها فقط انیمیشن آماده نیستن؛ می‌تونی Shader ها رو ویرایش کنی، نحوه اجرای افکت‌ها رو تغییر بدی و از کدهاش برای ساخت VFX های اختصاصی بازی خودت الهام بگیری:\n\n github.com/kevintngo/nightglass-afterstrike \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T07:14:01+00:00",
+      "published_epoch": 1797578041,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/W1cNUk-yVT9WSNJmuGYxQ1Q5gRS6jErx6ijumlkS1m8tWnsqAg8roaKTWN7lpltpsJtozwOmQOG2Ei6MaulXJHbLvemaK72phEHMJTh0ICBvP87MaPe0YcqhNu0NPaRILAxyKK5NwLhHRpUsuPnUR3B0V_eGSFL5YHcd1OdgWbcBJZm2kzMR_BMgf59shM55_s05zU5ai-PPvpWJGAprgFeVU33UIQMgFrA2x_FcNkTs2wEP8ymooGe-1SEShQ30v3HDOEsAfG1Yk_DEYPb7uYmnlh0QoOmH8RzMOuvtqbaRAWbYaIFaxsWxmvlbv607QQIG2ypG3N-8nswCGoIY0w"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "c4892d5a48e3ee68",
+      "title": "حالت صوتی Claude حالا کار هم انجام می‌دهد",
+      "link": "https://t.me/M4tinBeigi/704",
+      "summary": "حالت صوتی Claude حالا کار هم انجام می‌دهد\n\nشرکت Anthropic حالت صوتی Claude را ارتقا داد؛ حالا با صدا می‌شود ساخت ارائه، نوشتن سند یا به‌روزرسانی صفحه‌گسترده را به آن سپرد و هم‌زمان به صحبت ادامه داد.\n\nقابلیت Quick Write هم در نسخه دسکتاپ آمده؛ در تقریباً هر برنامه‌ای با نگه‌داشتن یک میان‌بر دیکته می‌کنید یا از Claude می‌خواهید پاسخ را خودش بنویسد. دیکته به ۶۰ زبان و حالت صوتی به ۵۰ زبان رسیده و ترجمه زنده دونفره هم در موبایل بتاست.\n\nمنبع: حساب رسمی Claude و گزارش ۱۷ دسامبر\n https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T07:08:17+00:00",
+      "published_epoch": 1797577697,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/IeEelP7-gE0lLPHD17dhgRMml-BtADaVefxUWu_8tZUqUEPb1LmVHzBslnPgVf6v0IYeYQGBuIlVGT2AT4tQHFbOFklR4VS7tjfJoU0kbKkQnF2JoCPZ1tlKKYghrtim5NLZSkfoH8pB5YCISyqBUWBZWQqZbB3KIJ38LbGyr2ppaxqs_IpzEpMYdDSCaxnGGfshkOVt7o30Q_Ae5pWDFs4bKtnPMUGvMtiJ4WTTL8OJVpD9e_Z2TE9q4d9zo4jh9lPKVchWJ88OeLGA4j2HY9v4Z5Wa8YSyQ9F9IiRtJks4EM3QoaLDPndTcCaP9p6qBx50Yn56TPY-5jNW8SzXjg.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "55e38cb8d4a04382",
+      "title": "آیا ترکیه سامانه‌های اس-۴۰۰ روسیه را به کشور دیگری واگذار می‌کند؟",
+      "link": "https://www.bbc.com/persian/articles/cm2d995n3jpwo?at_medium=RSS&at_campaign=rss",
+      "summary": "ترکیه در حال آماده شدن برای انتقال سامانه‌های پدافند موشکی اس-۴۰۰ است که از روسیه خریداری کرده بود، به کشوری دیگر است. آنکارا هنوز در این باره بیانیه رسمی منتشر نکرده است، اما دونالد ترامپ، رئیس‌جمهور آمریکا، از این موضوع خبر داده است. کرملین نیز تائید کرده که در این زمینه با طرف ترکیه‌ای گفت‌وگو می‌کند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T07:01:51+00:00",
+      "published_epoch": 1797577311,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5bd/live/32c6a4f0-f9fc-11f1-8fa1-a54610e984de.png"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "64f950fb831dca0f",
+      "title": "شرکت ام‌تی‌ان دخالت خود را در خرید بدون مجوز فناوری آمریکایی برای ایرانسل تایید کرد",
+      "link": "https://www.iranintl.com/202612188451",
+      "summary": "شرکت مخابراتی ام‌تی‌ان آفریقای جنوبی اعلام کرد اسنادی را در اختیار وزارت دادگستری آمریکا قرار داده است که نشان می‌دهند ایرانسل با دخالت این شرکت، فناوری‌های مشمول محدودیت صادراتی آمریکا را از طریق واسطه‌ها و بدون مجوز واشینگتن خریداری کرده است.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-18T07:00:00+00:00",
+      "published_epoch": 1797577200,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/f258b052326b9fbf0f4a4fa4cd86806b537960a2-4909x3432.jpg?rect=0,432,4909,2569&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "e329b9d75acf3960",
+      "title": "طبق گزارش رویترز، آنتروپیک در درآمد از OpenAI جلو افتاده؛ مخصوصاً با تمرکز روی مشتریان سازمانی و ابزارهای برنامه‌نویسی. ...",
+      "link": "https://t.me/Linuxor/6725",
+      "summary": "طبق گزارش رویترز، آنتروپیک در درآمد از OpenAI جلو افتاده؛ مخصوصاً با تمرکز روی مشتریان سازمانی و ابزارهای برنامه‌نویسی. این رقابت نشون می‌ده بازار هوش مصنوعی دیگه فقط به ساخت چت‌بات محدود نیست.\n\n- درآمد فصلی Anthropic به حدود 17 میلیارد دلار رسیده.\n- درآمد فصلی OpenAI حدود 10 میلیارد دلار بوده.\n\nشرکت OpenAI بعد از رشد Claude Code منابع بیشتری رو به توسعه ابزار برنامه‌نویسی Codex اختصاص داده.\n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T06:59:01+00:00",
+      "published_epoch": 1797577141,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "06abc969c15b3d5e",
+      "title": "بن‌بست مذاکرات؛ عراقچی می‌گوید پایان جنگ با آمریکا منوط به تحقق شروط حکومت ایران است",
+      "link": "https://www.radiofarda.com/a/iran-us-talks-deadlock-araghchi-conditions-to-end-war/33923265.html",
+      "summary": "عباس عراقچی شامگاه پنجشنبه ۲۶ آذر گفت حکومت ایران برای ازسرگیری مذاکرات عجله‌ای ندارد و منتظر خواهد ماند تا دولت آمریکا خواسته‌های جمهوری اسلامی را بپذیرد.",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-18T06:54:30+00:00",
+      "published_epoch": 1797576870,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://gdb.rferl.org/22dc2ca3-c8e1-46f5-a3de-a1bbadb48090_cx0_cy2_cw0_w800_h450.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "172d6acb85109675",
+      "title": "گوگل از EmbeddingGemma for Biomedicine رونمایی کرده؛ یک مدل متن‌باز، سبک و چندوجهی مبتنی بر Gemma 4 که می‌تونه تصاویر پز...",
+      "link": "https://t.me/Linuxor/6724",
+      "summary": "گوگل از EmbeddingGemma for Biomedicine رونمایی کرده؛ یک مدل متن‌باز، سبک و چندوجهی مبتنی بر Gemma 4 که می‌تونه تصاویر پزشکی، متون بالینی و داده‌های تک‌سلولی رو در یک فضای معنایی مشترک قرار بده. \n\nبرای مثال، پزشک می‌تونه با جست‌وجوی یک عبارت مثل «تومورهای مشابه این تصویر»، موارد مشابه رو از بین تصاویر پزشکی و پرونده‌های قبلی پیدا کنه.\n\nنسخه‌های On-device این مدل از کمتر از 200 مگابایت شروع می‌شن و کاملاً آفلاین اجرا می‌شن. با پنجره متنی 8,192 توکنی، می‌تونه گزارش‌های رادیولوژی، خلاصه پرونده بیماران و تصاویر پزشکی رو پردازش کنه؛ بدون اینکه اطلاعات حساس از دستگاه یا محیط بیمارستان خارج بشن.\n\nاز نظر عملکرد هم نتایج قابل توجهی داشته برتری در 32 مورد از 33 بنچمارک زیست‌پزشکی و عملکرد بهتر از MedSigLIP در 26 مورد از 27 وظیفه تصویربرداری و متون بالینی. این مدل در Hugging Face، Gemini و Kaggle در دسترسه:\n\n blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed \n\n‌ @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-18T06:44:01+00:00",
+      "published_epoch": 1797576241,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/RXIEOshWoTIBMxOx9IbBj_nP-K5ftM2RmrW5st2yMYLG_M-4OOyDnvxG4yRDJYRM_IJeS8xMVDoO2odAEHsBkGtJhlml-wDBv8rC9hwQFBnOqGdgC9raU9XHxhLV1xtp1pSOpfi7RTw6pbJZvewvHhHCAxvJdJhMcN9-q9symYHU5AuYsceiX6NApyusNntOtf5Lg9A1GZukByT0nk_wbQD8y-XD1aw538aX3OHykEModrRYfoF-Op-8tCM5NcMkZfwtNEAuOPM_DnOOuZr1tpvDMSZnUM5sLqDqUbn-75P16aYFcYVF-IWeWBaM119zohqRb9ZbQ41QRasTrw_CJw"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "3dd881791e9bdf26",
+      "title": "مدل صوتی Muse Realtime Voice متا برای توسعه‌دهنده‌ها باز شد",
+      "link": "https://t.me/M4tinBeigi/703",
+      "summary": "مدل صوتی Muse Realtime Voice متا برای توسعه‌دهنده‌ها باز شد\n\nشرکت Meta مدل گفتاربه‌گفتار Muse Realtime Voice را از طریق Meta Model API در دسترس توسعه‌دهنده‌ها گذاشت؛ همان مدلی که صدای Muse را تأمین می‌کند.\n\nحین صحبت، کارهای سنگین‌تر را به یک مدل متنی یا ایجنت خودتان می‌سپارد و مکالمه قطع نمی‌شود. بیش از ۲۰۰ صدا دارد، ۱۱ زبانش کامل بررسی شده و قیمتش دقیقه‌ای ۲ سنت به‌علاوه توکن‌های استدلال است.\n\nمنبع: وبلاگ تحقیقاتی Meta AI\n https://research.meta.ai/blog/muse-realtime-voice",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T06:39:17+00:00",
+      "published_epoch": 1797575957,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/glQTxnKXNeNZJNuFEXK-aO9AU8VbVpfXbcbHfx2P_kpLneIQAbvyKPzFQBMV4ss5K86rHGWK9oRAWRJYhMiPXPLTv5sjkR_brTuc2jmtgsOeMsv-9yrexJthdADgIBRNX8mZp9sXKIf9XdaPtQhR9QRPRindCY0XcewFFMxJJ6kzUATp_oyL2CSWVbxvhV1Mff3sAvLU3dnaC_ItWk9Sj8WVn5Hvbf7BPPam7rPBlKTDX-z_oNR5N2a6C0cvCu_MMHMJBiv4fXb28Hgn1_gNuYlewVqNx_IcRZnnicFgaLcGAD_qZ1SOLFb3U8VWzu2Y2Xj_WH1lT9USqqpRzafsvw.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "ab6730cd0c6b24d7",
+      "title": "نشست وزرای خارجه آلمان و هفت کشور دیگر درباره جنگ ایران در برلین",
+      "link": "https://www.dw.com/fa-ir/نشست-وزرای-خارجه-آلمان-و-هفت-کشور-دیگر-درباره-جنگ-ایران-در-برلین/live-80260219?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "وزیران خارجه آلمان و هفت کشور دیگر به منظور گفت‌وگو درباره پایان دیپلماتیک جنگ ایران و تامین امنیت کشتیرانی جمعه ۱۸ دسامبر در برلین گردهم می‌آیند. در این نشست وزیران خارجه ترکیه، مصر و عربستان نیز حضور دارند.",
+      "source_id": "dw_persian",
+      "source_name": "DW Persian",
+      "source_name_fa": "دویچه‌وله فارسی",
+      "category": "persian",
+      "published_at": "2026-12-18T06:27:00+00:00",
+      "published_epoch": 1797575220,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "a2f5213efd567c7a",
+      "title": "مدل SmolSwarm-9B برای کار تیمی ایجنت‌ها متن‌باز شد",
+      "link": "https://t.me/M4tinBeigi/702",
+      "summary": "مدل SmolSwarm-9B برای کار تیمی ایجنت‌ها متن‌باز شد\n\nپلتفرم Hugging Face مدل SmolSwarm-9B و روش آموزشش را متن‌باز کرد؛ چند نسخه از مدل روی یک تابلوی پیام مشترک با هم همکاری می‌کنند.\n\nطبق تست خودشان، چهار ایجنت آموزش‌دیده در ریاضی رقابتی به دقت ۷۶٪ رسیدند؛ تقریباً مثل شانزده ایجنت مدل پایه، ولی با حدود ۴٫۸ برابر توکن خروجی کمتر.\n\nفعلاً آموزش و تست فقط روی ریاضی بوده و مدل، دیتاست و کدش عمومی شده‌اند.\n\nمنبع: وبلاگ Hugging Face\n https://huggingface.co/blog/smolswarm",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T06:12:06+00:00",
+      "published_epoch": 1797574326,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/t2zk3tUy40AJUbXuOqCGoNlnIPtQQSqdSl2IOhKn17wEK9lWQnSprh4uq-oG7-gRIjcyp1MQ_en-VHgV7ShhHXkGmP14nzfytD3_CEOM8fpgk5wA6vsvSryKjyJStcPJwhtrpRiH92roQzPwhwiuLX_3eFsHDT1H4LfHp2dnXYSTGYvocT1dQzodONfJEGP0tJPBrEieYLZsF4q4OgWSpYJbP-G05rb98Ut5o8flyn1NIbflX4AxH_VeAUzp2kbq1gslFeXqWkgH4cinDib1Um_k6CyeMGN5xM7aWXKEaS5EsHMR49PGvS9YMVyqIoe3DllMhBKGwvqnMa_HJc4xiQ.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "2a8f3f42df8f04bd",
+      "title": "نسخه اندروید Grok Build برای مدیریت ایجنت‌های کدنویسی آمد ابزار Grok Build حالا اپ اندروید دارد؛ از گوشی می‌شود ایجنت‌ها...",
+      "link": "https://t.me/M4tinBeigi/701",
+      "summary": "نسخه اندروید Grok Build برای مدیریت ایجنت‌های کدنویسی آمد ابزار Grok Build حالا اپ اندروید دارد؛ از گوشی می‌شود ایجنت‌های ابری را اجرا کرد، کارهای در حال انجام را ادامه داد و تغییرات کد را بررسی کرد. خود ایجنت در ابر اجرا می‌شود، نه روی گوشی؛ برای همین حتی…",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T05:42:51+00:00",
+      "published_epoch": 1797572571,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/atC5m3Cxz4um_dmgJKwFZ6FFMl4A29KJvEePCVPQpBV4GaNr2iDhF63PI0YvF2hmiONOxzNcVZqCtOKj1iw62JrdDGMEXwd3AgWQm4sL29B00sHz2r7Dkl_Xl_Uzua_oWDFaeEaDhbEVYaVpmNNRLWuHLLa567B2mRl-rEYYtAWAWvGlnq6_juYcM7WG777tUIt4DNIPN_cvxe3luAV8bBPi-WMv8ZenbghbAipe3SLntVbxYaZkzcg0XyGjeIfCr38hnO3B5-o6l3Im0YSrcY9DZXUbug0Zaa59y0g02mhvIRPPtUMWQhozCCTToVGphcb3Kl1SVwACbi6LiEbZ2w"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "8bf17e39f29ba615",
+      "title": "نسخه اندروید Grok Build برای مدیریت ایجنت‌های کدنویسی آمد",
+      "link": "https://t.me/M4tinBeigi/700",
+      "summary": "نسخه اندروید Grok Build برای مدیریت ایجنت‌های کدنویسی آمد\n\nابزار Grok Build حالا اپ اندروید دارد؛ از گوشی می‌شود ایجنت‌های ابری را اجرا کرد، کارهای در حال انجام را ادامه داد و تغییرات کد را بررسی کرد.\n\nخود ایجنت در ابر اجرا می‌شود، نه روی گوشی؛ برای همین حتی وقتی لپ‌تاپ بسته است هم کار ادامه پیدا می‌کند.\n\nنسخه اندروید فعلاً بتاست و اجرای ایجنت به پلن Premium یا بالاتر نیاز دارد.\n\nمنبع: حساب رسمی Grok Build",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T05:16:55+00:00",
+      "published_epoch": 1797571015,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/m2xecTWVLlWKwH0WQ0ZpJsOy4aTiv4_x59dHtVy9e9HpbYKDmbLCOLzAq-JlO-L6deBW7J5w0aC3NfpaphpcuJApjEJoLEkG12Rr4laEKKD5Ef9jfszRbP_S_zpD2KEl-VFuKl7_ouXKVSPNUpS5YZHlza3Qdd3BdK4-RlwQ20y-7_qoBY-tWt7VZkw454RG8Lau2NbwRIyTJgWVE69ltDR7h1mCLw2sAnOJD3ib280C0W00eI_i8X_koV7wsWwEvckMQ_gdg5WvEicmPMM--RmWfIPXeV8thlVQ4CZD-9NjM6NpUGFHtEZoquXKa2pJmIubiMmab-gtGpFXaZUrKg.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "46b63647efef980f",
+      "title": "اینترنت قطع شده یا ضعیفه؟ 📡",
+      "link": "https://t.me/Rostamchannel/8600",
+      "summary": "اینترنت قطع شده یا ضعیفه؟ 📡 \nرستم مدیا اینترنت رو از آسمون میاره تو خونه‌تون!\n\nهر روز حدود ۴ گیگابایت محتوای تازه: مستند، کتاب صوتی، پادکست، اخبار و آموزش، مستقیم از ماهواره.\n ✅ رایگان ✅ سریع ✅ امن ✅ بدون نیاز به اینترنت\n\nفقط ۴ قدم:\n۱.⁠ ⁠گیرنده رو روی YahSat تنظیم کنین: فرکانس 11766، عمودی (V)، Symbol Rate 27500\n۲.⁠ ⁠۳ تا ۴ ساعت از کانال رستم رو روی فلش ۸ گیگ یا بیشتر ضبط کنین\n۳.⁠ ⁠فلش رو به گوشی یا کامپیوتر وصل کنین\n۴.⁠ ⁠با اپ رستم اکسترکتور فایل‌ها رو استخراج کنین\n\n 📲 اپ برای اندروید، ویندوز، مک و لینوکس آماده‌ست.\n 📩 برای لینک دانلود و راهنما، یه ایمیل خالی بفرستین به begir@rostam.media\n\nاین ویدیو رو ذخیره کنین و برای خانواده و دوستاتون بفرستین.\nسؤال دارین؟ t.me/rostamsupport یا دایرکت همین صفحه\n\nجریان آزاد اطلاعات حق همه است.",
+      "source_id": "tg_Rostamchannel",
+      "source_name": "@Rostamchannel",
+      "source_name_fa": "@Rostamchannel (کانال رستم (دور زدن فیلترینگ))",
+      "category": "telegram",
+      "published_at": "2026-12-18T05:03:55+00:00",
+      "published_epoch": 1797570235,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn1.telesco.pe/file/EJqD6XrpU_FvQQShR3lezbVZsSUI8UsktRPF6MLiJiEVrcwqBWuFbxC1H1E5e7YeTRGfZgTqk7X86WC5KK90lRVEl9q16PEAvcRvofy8vuWMK4zs74CD5--VEeHyrHC7aEJmEC-qj9e2shwcQ8FdBpwYhCoqZKXpSmjqyhClNJM1Vd9d057mkYqMiiAqIr_b1rgkdL4rh8TekP8AGm2bffvBvmlJJklbTdzZHA6agRsKju-XHXWCquGZyVCVSAYaghA_TwDcWnxylDdTbIXTMHLroq_oTOgiALnrlpUsibWpPqQgfiBGwHF6jfvx7PaAB03kN227RlG8W99e_y7xzw"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "b336727acccfa1de",
+      "title": "اون زمان کسی توجه نکرد",
+      "link": "https://t.me/M4tinBeigi/699",
+      "summary": "اون زمان کسی توجه نکرد",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T04:49:56+00:00",
+      "published_epoch": 1797569396,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "c5e3bab7797cbf0a",
+      "title": "من مستقیما توی این 3 ویدیو گرفتم روی این هوشا که الان تازه آقای جرجندی و دوستان دیگه شاخکشون تیز شده که برای چه شیادی هس...",
+      "link": "https://t.me/M4tinBeigi/698",
+      "summary": "من مستقیما توی این 3 ویدیو گرفتم روی این هوشا که الان تازه آقای جرجندی و دوستان دیگه شاخکشون تیز شده که برای چه شیادی هستش، دقیقا 2 ماه و نیم قبل! تازه به همراه ریک یا همون متین بیگی کلی پست توییترهم زدیم در این رابطه ولی جالبه اون زمان کسی توجه نکرد اون‌چنان و حتی مدافع پیدا کرده بود، عجبا!\n\nچگونه یوتیوب فارسی به دام اسب تروآی ارشاد و مجوز افتاد؟!\n https://youtu.be/His3RWYNewU?si=4aOXrgvTkKUdTG6Z \n\nپشت پرده‌ی اسپانسرهای میلیاردی: رانت، انحصار و سفیدشویی!\n https://youtu.be/e7dAFnG2MNY?si=V_mRrkfqTzWyrTMh \n\nتوهم بومی‌سازی: چرا «تولید ملی» بزرگترین کلاهبرداری تاریخ ماست؟\n https://youtu.be/rkyelacBPjM?si=ZSqnlH17WsIndrNa",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-18T04:49:21+00:00",
+      "published_epoch": 1797569361,
+      "rtl": true,
       "raw_media_urls": [],
       "local_media_path": null
     },
@@ -254,39 +1049,7 @@
       "raw_media_urls": [
         "https://cdn1.telesco.pe/file/CSlI-bkoV5MtfcAQ5A6kNYBCrZoXDvulQOJwSNcg31hFcBkuisD9S3EIqf2yxCDHUpPBzWnyqwU64ljIFjYojwW0sMcFgJh0kXKvH3KLwxTlQextVCheBsxD9le3DZlqigQtSWWv2IjpFClPtUBtvs1ZVtcB4Tw2ukpby4FQOIGDj1XhiAKnOpyTODS-BB1sa2E0gR8S-WEFJoIbY2JVF0AfjiZ_-426QHzhrJKxATF1NSZUNuAKncLlSfmBKUltAmzjHrzNRSygbjJ7uOmW6Jun88DCK9sI94xzXXrRRi5-ut45_aBandd8jRy5BzJO6-G3VsNp6XxeRUEnTb2dBQ.jpg"
       ],
-      "local_media_path": "media/2026-12-18/a28213ce46eb0b5a.jpg"
-    },
-    {
-      "hash": "4f454e95614bd63c",
-      "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
-      "summary": "US says China inaccurately quoted Trump on Taiwan    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-18T02:57:22+00:00",
-      "published_epoch": 1797562642,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
-    },
-    {
-      "hash": "6e053af36111000d",
-      "title": "گزارش نهایی کمیسیون استرالیا بر نقش خامنه‌ای و سپاه در حملات یهودستیزانه تاکید کرد",
-      "link": "https://www.iranintl.com/202612186145",
-      "summary": "کمیسیون سلطنتی بررسی یهودستیزی و انسجام اجتماعی استرالیا در گزارش نهایی خود، به نقش جمهوری اسلامی در حمایت از افراط‌گرایی شیعی و حملات یهودستیزانه پرداخت و علی خامنه‌ای را مسئول نهایی تعرض به حاکمیت استرالیا دانست.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-18T01:51:07+00:00",
-      "published_epoch": 1797558667,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/13742d2d0f04c83e541239dbd3ed8c01ab37fcb6-800x533.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-18/e092509a52e92070.jpg"
     },
     {
       "hash": "07390a5553b19b99",
@@ -303,53 +1066,6 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg"
       ],
-      "local_media_path": "media/2026-12-18/39dce2aeeee8ad5d.jpg"
-    },
-    {
-      "hash": "6e2319eceb5c52e6",
-      "title": "هم‌زمان با گمانه‌زنی درباره عملیات کوبا، پروازهای باری نظامی آمریکا به گوانتانامو بیشتر شد",
-      "link": "https://www.iranintl.com/202612180027",
-      "summary": "داده‌های پروازی بررسی‌شده از سوی سی‌ان‌ان نشان می‌دهد شمار پروازهای باری نظامی آمریکا به گوانتانامو در هفته‌های اخیر افزایش یافته و در ماه گذشته به میانگین دو پرواز در هفته رسیده است؛ این افزایش هم‌زمان با گزارش‌هایی از برنامه‌ریزی نظامی برای عملیات احتمالی در کوبا رخ داده است.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-18T01:16:25+00:00",
-      "published_epoch": 1797556585,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/2581c9ade1783d1adee3058058af7fc4b7f9bc61-800x567.jpg?rect=0,75,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-18/e9328207202d4dc4.jpg"
-    },
-    {
-      "hash": "04091f014e68770a",
-      "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
-      "summary": "Congress overrode Trump’s veto of Epstein transparency bill. Now what?    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-18T01:09:45+00:00",
-      "published_epoch": 1797556185,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "993484370638916b",
-      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-      "summary": "Behind China's renewed push to turn geopolitical turmoil into yuan gains    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-18T00:54:23+00:00",
-      "published_epoch": 1797555263,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -367,7 +1083,7 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/L2nby87nLg5efTK4tBKZPA_HG5mDyeLEzAQ3CzkGLqp9CppJx0IGj7CA4BMy9xgNewezEAdMj2V0kGK8zMgA_kBHs0JivJUOjfpd0SBky-bjOALjk0KeQnZk4ZgMAIN0Qxg9zVyMS1KqN5PmFQuPyWQ-5YcEnPEUV2rdYY9GBt36kw0lnKVCdGLWiSW3uq0tNUX8w5JSlRuInKG6s5F3KY6Ji9AqD726iS-Jbyz0AZT9dTiau-xiThzJUJTHDz-ezcN2Co4ln0kXMmPRJUXXMBxJyWGnw-3B7WDnb9fPFxKJThxYikQov-epF5GG4DckXTrINIs7ZMMfXQCd4-ScAQ.jpg"
       ],
-      "local_media_path": "media/2026-12-18/75f0e59f9e63748f.jpg"
+      "local_media_path": null
     },
     {
       "hash": "fdf784897752d474",
@@ -384,68 +1100,6 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/NI_0yDtocGROPThYio_biIga19QKyckd6QiIse9STDEp92c7Z68QOObfdhpAiVeVdGejjIAA0Uxu7l5WoqQQjeUb7SkOV5Jaly7WAi7OlTCHq-b_oRmKmKPQawBgpqR85sEOJ-spb86er8ZvJOsDE2TWTTwmdCt6sr1i_U5VnUix-mhZeJ5Wytjox8B6q1xGGq9Py6oGsnhHGspQOlQ1tDIjJQrE3wkTpOrmmZTAHlVvVl10wMk2g1CyHJ-pY-q61p-jRkqZtAaJDRBipRfzn6rlLA2zHmjoCO402q9sY_Ak0RYljFUlw2ALGYBAsgwCTPUIB7F5Kh2PxWeNNAkh6w.jpg"
       ],
-      "local_media_path": "media/2026-12-18/38e7bcd5fc255e36.jpg"
-    },
-    {
-      "hash": "7b34d2e350b5b736",
-      "title": "A day of Republican defiance exposes the limits of Trump's power - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
-      "summary": "A day of Republican defiance exposes the limits of Trump's power    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T23:52:12+00:00",
-      "published_epoch": 1797551532,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "3427f0dcbbe25068",
-      "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5",
-      "summary": "Arkansas Supreme Court suspends chief justice amid bar exam scandal    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T23:45:02+00:00",
-      "published_epoch": 1797551102,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "ad4f366a31df7709",
-      "title": "اندریک: می‌خواهم از رئال مادرید جدا شوم و جایی بروم که بازی کنم",
-      "link": "https://www.iranintl.com/202612170457",
-      "summary": "اندریک، مهاجم برزیلی رئال مادرید پس از پیروزی در جام حذفی، تمایل خود را برای ترک این باشگاه و برخورداری از فرصت بیشتر برای بازی اعلام کرد: «می‌خواهم جدا شوم و فرصت بازی داشته باشم. باید ببینیم باشگاه چه تصمیمی می‌گیرد. امیدوارم بتوانم از رئال مادرید جدا شوم و بازی کنم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T23:41:47+00:00",
-      "published_epoch": 1797550907,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/a1a34fe6dd17cc6d9a99f651ccd041f95f937d49-4924x3154.jpg?rect=1302,1147,2435,1274&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-18/a421427e0b966838.jpg"
-    },
-    {
-      "hash": "c30a73df3a16cff3",
-      "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-      "summary": "Micron flags pressure on chip demand from export controls, China weakness    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T23:39:05+00:00",
-      "published_epoch": 1797550745,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -463,134 +1117,6 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80bf/live/05c854a0-f8b5-11f1-906a-7134ca70d12f.jpg"
       ],
-      "local_media_path": null
-    },
-    {
-      "hash": "67edcfd46a665ca5",
-      "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-      "summary": "Ukraine's Zelenskiy says European response this week was like first day of the war    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T23:02:38+00:00",
-      "published_epoch": 1797548558,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "ff6040d50e65a39c",
-      "title": "آموریم درباره میلان ۲۰۲۷: می‌خواهیم تیم قدرتمندی بسازیم",
-      "link": "https://www.iranintl.com/202612171581",
-      "summary": "روبن آموریم، سرمربی میلان، در جشن کریسمس باشگاه و پیش از آخرین بازی سال ۲۰۲۶ در سری آ که روز شنبه مقابل کومو انجام می‌شود، گفت: «از بابانوئل پیروزی در آخرین بازی سال را می‌خواهم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T22:58:41+00:00",
-      "published_epoch": 1797548321,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/ca88190606c828777ff8f6a6dcd53578de8c8c49-2568x1758.jpg?rect=0,207,2568,1344&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "b81771d9fc680fe4",
-      "title": "کنگره آمریکا وتوی ترامپ درباره اسناد اپستین را لغو کرد",
-      "link": "https://www.iranintl.com/202612175487",
-      "summary": "کنگره آمریکا با همراهی گسترده جمهوری‌خواهان و دموکرات‌ها، وتوی دونالد ترامپ درباره لایحه انتشار اسناد جفری اپستین را لغو کرد. به نوشته رویترز،این اقدام کم‌سابقه، در کنار رویارویی سناتورهای جمهوری‌خواه با وزیر بازرگانی، نشانه‌ای از افزایش اختلاف‌ها در اردوگاه سیاسی ترامپ است.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T22:50:36+00:00",
-      "published_epoch": 1797547836,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/ff173d63ecf349a2a2103842c301cef0ef7f9a69-800x534.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "05affdd2ce249441",
-      "title": "Cuba bolsters defenses as US military surveillance intensifies - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5",
-      "summary": "Cuba bolsters defenses as US military surveillance intensifies    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T22:33:13+00:00",
-      "published_epoch": 1797546793,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "84076e8028452b30",
-      "title": "اعتراض باشگاه‌های لیگ برتری به احتمال فعالیت منچسترسیتی در نقل‌وانتقالات نیم‌فصل",
-      "link": "https://www.iranintl.com/202612176122",
-      "summary": "بی‌بی‌سی گزارش داده است که مدیران چند باشگاه لیگ برتر انگلیس به امکان فعالیت منچسترسیتی در پنجره نقل‌وانتقالات ژانویه اعتراض کردند. این باشگاه با وجود محکومیت در پرونده نقض مقررات مالی، تا زمان رسیدگی به درخواست تجدیدنظر و تعیین مجازات می‌تواند بازیکن بخرد و بفروشد.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T22:18:16+00:00",
-      "published_epoch": 1797545896,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/807901830d006d05f5e65306118d84325565ec85-554x554.jpg?rect=0,111,554,290&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d8dc4baf3c16b6fa",
-      "title": "تنها راز فروش بالا تولید محتواست، یه پیج داشته باشی محتوا تولید کنی در راستای اون محتوا هرچی بفروشی ازت میخرن.",
-      "link": "https://t.me/Linuxor/6722",
-      "summary": "تنها راز فروش بالا تولید محتواست، یه پیج داشته باشی محتوا تولید کنی در راستای اون محتوا هرچی بفروشی ازت میخرن.\n\nشاید بپرسید دیجی کالا پس محتواش کجاست؟ دیجی کالا که جدیدا رفته سمت یه چیزی شبیه به اینستاگرام داخلی ولی جدای از اون هر صفحه محصولش کلی محتوای جالب توشه کامنت های خنده دار، جدول های اطلاعات محصول، به خصوص عکس های کاربران از محصول و... محتوا یعنی اگه نخوای بخری هم یه چیز جالب داشته باشه برای دیدن که دیجی کالا تقریبا همینطوریه یعنی اگه چیزی هم ازش نخری صرفا میتونی ازش به عنوان یه برنامه سرگرمی استفاده کنی و همین خودش راز فروش بالاست.\n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T22:09:02+00:00",
-      "published_epoch": 1797545342,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "9a2506117eaf65cb",
-      "title": "رئال آویلا ۱-۳ رئال مادرید؛ صعود شاگردان مورینیو به یک‌هشتم نهایی جام حذفی اسپانیا",
-      "link": "https://www.iranintl.com/202612171596",
-      "summary": "تیم فوتبال رئال مادرید با پیروزی ۳ بر یک مقابل تیم دسته چهارمی رئال آویلا در مرحله یک‌شانزدهم نهایی جام حذفی اسپانیا، به مرحله یک‌هشتم نهایی این رقابت‌ها صعود کرد.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T21:58:50+00:00",
-      "published_epoch": 1797544730,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/6afcad67f9a9d008d959e34c27de475287aeab58-1088x1440.jpg?rect=0,87,1088,569&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "9a68cfd5bd57a61c",
-      "title": "EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUp4QjVGODNNWkhmbExqYzBYMmZOVFhYcTJvZE9MZ09GVW13NVdyWGhTOXdScXhBMGhIdDRoV1c5WnlBRS1vVU9iN2Nobk1HckVud2xYNTBHUE0zUFhpVVQxV2ppTGJqVGUtREpLWnlMbk1zRnJ3d3JfcWdNR244Tkd6STBPRnNXSklDUGpWUlJLNjZZZEItbWJTVzFVdzdtX2tzQnNHVEJpQQ?oc=5",
-      "summary": "EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-17T21:55:12+00:00",
-      "published_epoch": 1797544512,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -628,72 +1154,6 @@
       "local_media_path": null
     },
     {
-      "hash": "62c5d257813e26be",
-      "title": "دادگاهی در بریتانیا دو مرد ایرانی را به جرم جاسوسی برای ایران به ۹ و ۴ سال زندان محکوم کرد",
-      "link": "https://www.bbc.com/persian/articles/c60744j9rnnjo?at_medium=RSS&at_campaign=rss",
-      "summary": "دادگاهی در لندن مصطفی سپهوند، ۴۱ ساله، و فرهاد جوادی‌منش، ۴۶ ساله، دو مرد ایرانی را به جرم جاسوسی برای سپاه پاسداران و نهادهای اطلاعاتی ایران به ترتیب به ۹ سال و ۴ سال زندان محکوم کرد.",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T21:24:16+00:00",
-      "published_epoch": 1797542656,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9437/live/fda8c7d0-fa5f-11f1-857b-116d6e26972c.png"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "edad1f24767f3292",
-      "title": "النصر منتقدان کریستیانو رونالدو را به اقدام قضایی تهدید کرد",
-      "link": "https://www.iranintl.com/202612173316",
-      "summary": "سایت کووورا گزارش داده که باشگاه النصر پس از آنکه کریستیانو رونالدو به تمسخر یکی از نیروهای اجرایی پیش از دیدار اخیر مقابل الفیحا در لیگ حرفه‌ای عربستان سعودی متهم شد، اقدام علیه منتقدان ستاره پرتغالی خود را آغاز کرد.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T21:21:03+00:00",
-      "published_epoch": 1797542463,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/4822a89f79e38d243730c495564dcc44c55a0e71-2093x1522.jpg?rect=0,214,2093,1095&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "fbc2beb0bc3963e7",
-      "title": "علاقه کونته به بازگشت به یوونتوس،‌ اما مدیران هنوز تماسی نگرفته‌اند",
-      "link": "https://www.iranintl.com/202612179564",
-      "summary": "روزنامه گاتزتا دلو اسپورت ایتالیا در گزارشی از علاقه آنتونیو کونته برای بازگشت به یوونتوس خبر داده است؛ «اما مدیران این باشگاه هنوز با او تماس نگرفته‌اند.» دستمزد بالا، اختیارات مورد انتظار این مربی و لزوم موافقت مدیران ارشد باشگاه از موانع اصلی بازگشت او به تورین عنوان شده‌اند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-17T21:03:47+00:00",
-      "published_epoch": 1797541427,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/ddc7baf6f065e5d84517df290e78f124b81db651-1335x917.jpg?rect=0,110,1335,699&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "2eceacae12214b5a",
-      "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
-      "summary": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto    AP News",
-      "source_id": "ap_news_wire",
-      "source_name": "AP News Wire",
-      "source_name_fa": "اسوشیتد پرس",
-      "category": "wire",
-      "published_at": "2026-12-17T20:41:00+00:00",
-      "published_epoch": 1797540060,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "0a1ec731e0f8ac60",
       "title": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution - AP News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5",
@@ -704,21 +1164,6 @@
       "category": "wire",
       "published_at": "2026-12-17T20:38:00+00:00",
       "published_epoch": 1797539880,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "6262e39f398541b6",
-      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-      "summary": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing    AP News",
-      "source_id": "ap_news_wire",
-      "source_name": "AP News Wire",
-      "source_name_fa": "اسوشیتد پرس",
-      "category": "wire",
-      "published_at": "2026-12-17T20:35:00+00:00",
-      "published_epoch": 1797539700,
       "rtl": false,
       "raw_media_urls": [],
       "local_media_path": null
@@ -741,100 +1186,6 @@
       "local_media_path": null
     },
     {
-      "hash": "04beafa1803e01b9",
-      "title": "اتحادیه اروپا پس از انفجار مرگبار کارخانه مواد منفجره در صربستان ۶۰ میلیون یورو کمک اختصاص داد",
-      "link": "https://parsi.euronews.com/2026/12/17/eu-serbia-60-million-emergency-aid-prva-iskra-explosives-factory-disaster",
-      "summary": "انفجارهای مهیب یک کارخانه مواد منفجره در صربستان ۱۴ کشته و بیش از ۱۸۰۰ زخمی بر جای گذاشت. رئیس کمیسیون اروپا در بازدید از منطقه حادثه‌دیده، از اختصاص ۶۰ میلیون یورو کمک اضطراری خبر داد و هم‌زمان وعده پرداخت ۲۲۵ میلیون یوروی دیگر به صربستان را مطرح کرد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T19:32:36+00:00",
-      "published_epoch": 1797535956,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "1b7fe97f059b860d",
-      "title": "اسرائیل قرارداد ۴.۷ میلیارد یورویی فروش موشک به آلمان امضا کرد",
-      "link": "https://parsi.euronews.com/2026/12/17/israel-germany-4-7-billion-euro-missile-deal-elbit-diehl-defence",
-      "summary": "اسرائیل قراردادی ۴.۷ میلیارد یورویی برای فروش موشک‌های نقطه‌زن با برد ۱۵۰ کیلومتر به آلمان امضا کرد. این توافق علاوه بر تحویل تسلیحات، راه‌اندازی خطوط تولید موشک در خاک آلمان را نیز شامل می‌شود و یکی از بزرگ‌ترین قراردادهای صادرات نظامی اسرائیل است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T19:17:05+00:00",
-      "published_epoch": 1797535025,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "e1f44d1fcb77b719",
-      "title": "کمیسیون اروپا تیک‌تاک رو به دلیل طراحی اعتیادآور این پلتفرم، به پرداخت 1.91 میلیارد یورو جریمه محکوم کرد. اسکرول بی‌نهای...",
-      "link": "https://t.me/Linuxor/6721",
-      "summary": "کمیسیون اروپا تیک‌تاک رو به دلیل طراحی اعتیادآور این پلتفرم، به پرداخت 1.91 میلیارد یورو جریمه محکوم کرد. اسکرول بی‌نهایت، پخش خودکار ویدئوها و الگوریتم پیشنهاد محتوا از جمله مواردی هستن که اتحادیه اروپا نسبت به تأثیر اون‌ها بر سلامت روان کودکان و نوجوانان ابراز نگرانی کرده.\n\nتیک‌تاک این تصمیم رو ناعادلانه دونسته و اعلام کرده که به جریمه اعتراض می‌کنه. \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T19:13:01+00:00",
-      "published_epoch": 1797534781,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "de16bafb7798164e",
-      "title": "سال ۲۰۲۶ در آینه واژه‌ها؛ ۵ اصطلاح یا عبارتی که جنون و اضطراب زمانه را به تصویر می‌کشند",
-      "link": "https://parsi.euronews.com/2026/12/17/2026-in-the-mirror-of-words-5-terms-or-phrases-that-capture-the-madness-and-anxiety-of-th",
-      "summary": "زبان آینه‌ای تمام‌نما از روح حاکم بر هر دوران است؛ بازتابی زنده از دغدغه‌ها، وسواس‌ها و هراس‌های مشترک جامعه بشری. سال ۲۰۲۶ با تحولات پرشتاب دنیای فناوری، فرسودگی ناشی از محتوای بی‌پایان و بحران اصالت در فرهنگ عامه، سرشار از سوژه‌های بحث‌برانگیز بود.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T19:02:44+00:00",
-      "published_epoch": 1797534164,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "855e3664b030d83a",
-      "title": "این سبک چیت شیت ها و آموزش هایی که با هوش مصنوعی ساخته می‌شن هم جالبه ها، این آموزش بهتون مفاهیم سیستم‌عامل رو به‌صورت ب...",
-      "link": "https://t.me/Linuxor/6720",
-      "summary": "این سبک چیت شیت ها و آموزش هایی که با هوش مصنوعی ساخته می‌شن هم جالبه ها، این آموزش بهتون مفاهیم سیستم‌عامل رو به‌صورت بصری و تصویری یاد می‌ده و 55 درس آموزشی داره نکته خوبش اینه برخلاف قبلیا که گذاشتم این زبان فارسی هم داره:\n\n os-visualized.vercel.app \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T18:59:01+00:00",
-      "published_epoch": 1797533941,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/CDwuxFZEQtlscNYfvgDsTpjH2nD8fPvtGO4wbB1VWKK4KvchSjgcUYc3c1JX-hXENNMWf0HeH4288q9VthIv1cGeV-SJvi5h9Bx7i5XR9lOarsfGvggZFb_21ZJFh_taAf3dz7elclPGjOq9xHQNpM8NK10JTz6L3sE7yJ_btVcL2dOzh-VkfiIpTq4nd6KQM3d9GWxpG5sTkEwXYjxXxqHLFf88yJoIrMmR5d39NxDV7M3sJ4EgAJcuUoW1NuoycY59el4iXj3wDIBCDWKnxlD8Q5uvQyPY9JhpQ16aUyZqeyp7PaDwAR9NuvgBKQ-LWydaCYbYsLzX6hHa879l-g"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "8a7129977bb1f8dc",
-      "title": "این مدل مثل یک دستیار هوشمند می‌تونه صفحه مرورگر رو ببینه و بر اساس چیزی که ازش می‌خوای، تصمیم بگیره چه کاری انجام بده؛ ...",
-      "link": "https://t.me/Linuxor/6719",
-      "summary": "این مدل مثل یک دستیار هوشمند می‌تونه صفحه مرورگر رو ببینه و بر اساس چیزی که ازش می‌خوای، تصمیم بگیره چه کاری انجام بده؛ از جستجو و کلیک گرفته تا پر کردن فرم‌ها و انجام کارهای مختلف داخل وب‌سایت‌ها.\n\nاسمش MolmoWeb 2 (2B) هستش؛ محصول جدید Allen AI که با استفاده از افزونه کروم، به‌صورت محلی روی سیستم خودت اجرا می‌شه. یعنی می‌تونی یک Web Agent داشته باشی، بدون اینکه اسکرین‌شات‌های مرورگرت رو برای یک ارائه‌دهنده هوش مصنوعی ارسال کنی!\n\nبرای اجرای نسخه 2B فقط 8 گیگابایت حافظه گرافیکی نیاز داری و برای استفاده ازش هم کد ها و افزونه متن‌بازش رو از اینجا دانلود کن:\n\n github.com/allenai/molmoweb \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T18:44:01+00:00",
-      "published_epoch": 1797533041,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/RFO4oyl4NCz0BudKkEC8xxTIrvkpk21VDASSMPkSolFu6uDGYX_y0Q3pW8WKS69qEQBIRWVAyYeKTp-ICxscJcMf3Y3OrFwOVVSxpCyn0HPPrRocuP1ARuaWlW-uzOLztcY8q0JDHdNHmv6NofgypPiXKRZL-e3adlfipyxngvo0_qxYzVyjIsN1Rrg4bkaO5grT0gElF3wmHeOYBjq8ZyETYVhxMV3U0P9tZCXmtVya7wg49tbbt3fpV4dFujXhp-tcdBMQysUn4AZq5_2MMbL3N1nFiaHVQmKKYuZMaRmQxTEbJodOkNGan6WVgNNS2QiXiYH6hhEAqAsQzNneKw"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "abd451996a62c270",
       "title": "نظرسنجی گالوپ در ایران؛ کاهش بی‌سابقه رضایت از حاکمان و اوج‌گیری خشم و نگرانی",
       "link": "https://www.bbc.com/persian/articles/cmvg2qx12vxpo?at_medium=RSS&at_campaign=rss",
@@ -849,21 +1200,6 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4780/live/b0f34460-f569-11f1-9834-4106e3e29939.jpg"
       ],
-      "local_media_path": null
-    },
-    {
-      "hash": "188f5d4063d73178",
-      "title": "تانزانیا؛ محله‌های دارالسلام زیر آب رفتند، شمار قربانیان سیل به پنج نفر رسید",
-      "link": "https://parsi.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-      "summary": "بارش‌های شدید محله‌های مسکونی دارالسلام، بزرگ‌ترین شهر کشور، را زیر آب برده و صدها نفر را بی‌خانمان و مسیرهای اصلی حمل‌ونقل را مختل کرده است. مقام‌ها تلفات را تأیید کرده‌اند اما هنوز آمار دقیقی اعلام نشده است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T18:37:10+00:00",
-      "published_epoch": 1797532630,
-      "rtl": true,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -884,55 +1220,6 @@
       "local_media_path": null
     },
     {
-      "hash": "7165f5e91ead0125",
-      "title": "✨ اکانت ChatGPT Business با Your Dot و Codex",
-      "link": "https://t.me/Linuxor/6718",
-      "summary": "✨ اکانت ChatGPT Business با Your Dot و Codex \n 🔥 آفر ویژه تا ۳۱ دسامبر \n\nسقف استفاده در این آفر به ۵۰ دلار می‌رسه.\n ✅ Your Dot برای پیگیری کارها حتی بعد از بستن چت\n ✅ Codex برای کدنویسی و کار روی پروژه‌ها\n ✅ عضویت در ورک‌اسپیس با ایمیل شخصی شما \n ✅ ۱۰ روز گارانتی \n\n 🛒 مشاهده قیمت و خرید از بات",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T18:29:01+00:00",
-      "published_epoch": 1797532141,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/vHUEWgT4poRlj3AHXhVG_zcFZ9Ri1vJKmrRkGBr-TVthQTkXfvBB2kLXfG0gGthz9HNLj33jMxDza-G5BCR0O8T3AGIWmUFOmWnrkKKn0As67jNlnJcYt8f3UdCk2byciTf4SWheLPGtCsuej7Ae7t1eZvoQ25ExnPtr57h1CTxW6w22IrUtzP_V2F8x65Z-X1Kf_zxyU_nqF9nJMvmx95owGe8J_PqAgXLgoz6Sy3bcWBlYQqfbJglyJSNsSezEB-WyfzKGReqhP7b6Z2qprbrr4P7xUjTFpOJlGidpwpfH-ghqAABaWuok56KdbIurF_R73fuKYGhL4MQsgVJ2jw.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "fe9a791469de2355",
-      "title": "فناوری FLiTo اپل که دیروز معرفی شده می‌تونه تنها با دریافت یک تصویر، در یک مرحله اون رو به یک آبجکت سه‌بعدی تبدیل کنه. ا...",
-      "link": "https://t.me/Linuxor/6717",
-      "summary": "فناوری FLiTo اپل که دیروز معرفی شده می‌تونه تنها با دریافت یک تصویر، در یک مرحله اون رو به یک آبجکت سه‌بعدی تبدیل کنه. این مدل با استفاده از هوش مصنوعی، اطلاعات بصری تصویر رو تحلیل می‌کنه و ازش یک بازنمایی سه‌بعدی می‌سازه؛ بدون اینکه به چندین تصویر از زوایای مختلف یا فرایندهای پیچیده و زمان‌بر نیاز داشته باشه.\n\nسرعت پردازش FLiTo واقعاً خوبه! تولید یک مدل سه‌بعدی روی کارت گرافیک NVIDIA B200 حدود 0.2 ثانیه و روی مک‌بوک پرو مجهز به تراشه M5 Max حدود 3 ثانیه زمان می‌بره. این یعنی می‌تونی فقط با یک عکس از اشیایی مثل مبلمان، وسایل، مجسمه یا محصولات مختلف، در چند ثانیه یک نسخه سه‌بعدی از اون‌ها بسازی و از زوایای مختلف مشاهده‌شون کنی.\n\nاپل کد منبع و وزن‌های مدل رو هم منتشر کرده تا محقق‌ها و توسعه‌دهنده‌ها بتونن ازش استفاده کنن و روش کار کنن:\n\n huggingface.co/apple/FLiTo \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T18:14:01+00:00",
-      "published_epoch": 1797531241,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/uLksauEfW4LYfR_LFaCqqu8-b6H3s8RhTvKmhUWm6O9D5_3K0eDdAWD8JiffquPWbMWsrPpt6oESRTk2aN9gZDz-Vv9RNS9fsxXirSRMFvCm11HzECyW6XhWEEz6W1bnqVXaFTnObuHNKdmYtQ_irDw-I-pmDQNwXGcwXGKK5gC9DPnvCPBLh3xRt4ZLyFe5rqZ9VEANEanVi7hoqVVMbxQW3Plt432G67Lf9BHM72g6erZD1G6BNAoph4mfC9MrR293YybUqP1DdcYjwxeW_enxgXkdG9M1DiYn-2fObysdvTN2AZU6VgLupMmn0ZqTjSXpqKM08CvIkbw7RsOEvQ"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "a6031e8e56b5cdd3",
-      "title": "نوجوانان پرتغالی کمتر می‌خوابند و بیشتر از داروهای خواب‌آور استفاده می‌کنند",
-      "link": "https://parsi.euronews.com/2026/12/17/portuguese-teenagers-sleep-less-and-increasingly-use-medication-to-sleep",
-      "summary": "این نتیجه‌گیری‌ها از گزارش «رشد در پرتغال، مطالعه‌ای که در چارچوب طرح رفتارهای سلامت در کودکان در سنین مدرسه (HBSC) و سازمان جهانی بهداشت (OMS) انجام شده است» به دست آمده است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T18:07:35+00:00",
-      "published_epoch": 1797530855,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "44c08fe1f202eabc",
       "title": "پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم",
       "link": "https://t.me/VahidOnline/79498",
@@ -950,162 +1237,6 @@
       "local_media_path": null
     },
     {
-      "hash": "8550535b5ff76af2",
-      "title": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن 😁",
-      "link": "https://t.me/Linuxor/6716",
-      "summary": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن 😁 \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:59:01+00:00",
-      "published_epoch": 1797530341,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/RVIqEx6ukW3pw_YE_cfj8LqSZzCikVC0EVlu6Ft1epzC0aS1e9fl4UKuk3NevGZmsSYjDcIWcOW7gXd2fLqj6Okzj5KoqZBcIwnKtYzBX2ijDyBEOmVCcCOK9PQFpLMKOaoppKSsV2B4UixZDUiLDK-u_0wJhc3ISS0NJce0EdoCs7JJYNSScEWHAlL9Sw4zbuXruWgUYU7MjV79VJXYOO_rY6WOv9KIAq_VQHOonECRCMeVy5dQMUzKnVJcJ9o9Wb2SlsS3IIQALje6D_MNDoKYCb_9u5xSpt4sfYZn2ab_JmwLHvrOG-v9v_itN0Ksdq_6gnlj5of1LimnFSoqEA"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "ab64d0159a3af41e",
-      "title": "انحلال مجلس اعیان، حمل‌ونقل ارزان‌تر و آموزش‌های جنسی؛ نگاهی به برنامه ده‌ساله توسعه در بریتانیا",
-      "link": "https://www.bbc.com/persian/articles/cx8dvve2908lo?at_medium=RSS&at_campaign=rss",
-      "summary": "اندی برنام، نخست‌وزیر بریتانیا از برنامه ۱۰ ساله خود رونمایی کرده است؛ برنامه‌ای که به گفته او، چشم‌اندازی روشن برای کشوری ترسیم خواهد کرد که «مدت‌هاست بی‌هدف و سرگردان بوده است».",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:58:59+00:00",
-      "published_epoch": 1797530339,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "481381c94c62243c",
-      "title": "وزیر بازرگانی آمریکا از صدور قریب‌الوقوع کیفرخواست علیه یک زن چینی خبر داد",
-      "link": "https://parsi.euronews.com/2026/12/17/us-commerce-secretary-lutnick-alice-huang-indictment-nvidia-china-chips",
-      "summary": "وزیر بازرگانی آمریکا اعلام کرد که آلیس هوانگ، بازرگان چینی مرتبط با پرونده انتقال تراشه‌های هوش مصنوعی انویدیا به چین، به‌زودی با کیفرخواست روبه‌رو خواهد شد. هم‌زمان سناتورهای آمریکایی عملکرد دولت ترامپ در اجرای محدودیت‌های صادرات فناوری را زیر سوال برده‌اند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:57:37+00:00",
-      "published_epoch": 1797530257,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "ec758ce7dea6c648",
-      "title": "اتحادیه اروپا به اوکراین هشدار داد که پرداخت کمک‌های مالی به ادامه اصلاحات بستگی دارد",
-      "link": "https://parsi.euronews.com/2026/12/17/eu-warns-ukraine-reforms-conditions-90-billion-euros-aid-2027",
-      "summary": "اوکراین برای تامین هزینه‌های جنگ در سال ۲۰۲۷ به دنبال دریافت ۹۰ میلیارد یورو از اتحادیه اروپاست، اما بروکسل هشدار داده که ادامه کمک‌ها به اجرای اصلاحات بستگی دارد. تاخیر در تصویب یک قانون پیش‌تر پرداخت بیش از سه میلیارد یورو را متوقف کرده بود.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:54:25+00:00",
-      "published_epoch": 1797530065,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "0eea4d3e1bcebe6d",
-      "title": "زلنسکی پس از دیدار با مودی، روسیه را به جلوگیری از صادرات مواد غذایی از دریای سیاه متهم کرد",
-      "link": "https://parsi.euronews.com/2026/12/17/zelenskyy-accuses-russia-blocking-black-sea-food-exports-modi-india-talks",
-      "summary": "زلنسکی پس از دیدار با نخست‌وزیر هند در بروکسل، روسیه را به جلوگیری از ایجاد مسیرهای امن صادرات مواد غذایی از دریای سیاه متهم کرد. هند، ترکیه و مصر برای حل این مشکل تلاش می‌کنند، اما دهلی‌نو هم‌زمان روابط نزدیک خود با مسکو را حفظ کرده است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:53:13+00:00",
-      "published_epoch": 1797529993,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "75e7da1f35a404ca",
-      "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
-      "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation    AP News",
-      "source_id": "ap_news_wire",
-      "source_name": "AP News Wire",
-      "source_name_fa": "اسوشیتد پرس",
-      "category": "wire",
-      "published_at": "2026-12-17T17:51:00+00:00",
-      "published_epoch": 1797529860,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "095d41cafee584a3",
-      "title": "پلیس اسپانیا در پرونده سوءاستفاده احتمالی از بودجه اتحادیه اروپا دفتر حزب ووکس را بازرسی کرد",
-      "link": "https://parsi.euronews.com/2026/12/17/spain-police-search-vox-headquarters-eu-funds-fraud-investigation",
-      "summary": "پلیس اسپانیا دفتر مرکزی حزب راست افراطی ووکس را به ظن سوءاستفاده از بودجه اتحادیه اروپا بازرسی کرد. دادستان‌های اروپایی خواستار لغو مصونیت یکی از نمایندگان این حزب شده‌اند. ووکس اتهامات را رد کرده و هم‌زمانی عملیات با مذاکرات تشکیل دولت جدید را زیر سوال برده است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:47:41+00:00",
-      "published_epoch": 1797529661,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "cff38a146bcf9c72",
-      "title": "The Islamic Republic regime in Iran hires criminals to silence prominent journalists and influential voices in the Iranian diaspora. - X",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQmhWTkQtTUt2UnVCUWp2RzVCOEJUdmdlSTRTNTJCMU5UckRxay14ZndtMno0T3BLeV9IcWlYZlhyaG5VMnhRQlkzeHB6RVprUWZkcm9pVVhRenJPRGtvMDdUQjQyaGM?oc=5",
-      "summary": "The Islamic Republic regime in Iran hires criminals to silence prominent journalists and influential voices in the Iranian diaspora.    X",
-      "source_id": "tw_MitraHejazipour",
-      "source_name": "@MitraHejazipour",
-      "source_name_fa": "@MitraHejazipour (میترا حجازی‌پور)",
-      "category": "twitter",
-      "published_at": "2026-12-17T17:45:08+00:00",
-      "published_epoch": 1797529508,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "2540bf07e55e79bf",
-      "title": "یه نفر با مصرف کردن 30 درصد از محدودیت هفتگیش با GPT Astra 6.3 یه بازی به سبک اکشن ماجراجویی سه‌بعدی ساخته که مستقیماً د...",
-      "link": "https://t.me/Linuxor/6715",
-      "summary": "یه نفر با مصرف کردن 30 درصد از محدودیت هفتگیش با GPT Astra 6.3 یه بازی به سبک اکشن ماجراجویی سه‌بعدی ساخته که مستقیماً داخل مرورگر اجرا می‌شه! اسم بازی VESPER هست و توش کنترل یه موجود مکانیکی غول‌پیکر رو به دست می‌گیری و می‌تونی بدوی، از دیوارها بالا بری، پرواز کنی و با دشمن‌ها مبارزه کنی.\n\nبازی با Three.js ساخته شده و از Shader های اختصاصی GLSL، نورپردازی پیشرفته، سیستم سایه، دوربین سینمایی و افکت‌های گرافیکی مختلف استفاده می‌کنه. حتی قابلیت‌هایی مثل Photo Mode، پشتیبانی از دسته بازی و اجرای آفلاین هم داره!\n\nسازنده کل سورس پروژه رو به‌صورت Open Source منتشر کرده تا بقیه هم بتونن کدهاش رو بررسی کنن و ازش یاد بگیرن.\n\nتست آنلاین:\n vesper-sunfall.lazypers.chatgpt.site \n\nسورس کد:\n github.com/pradeepxkapoor/vesper-sunfall-source \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:44:01+00:00",
-      "published_epoch": 1797529441,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/ZHH-dSEsjIwXdYZJ8HFuTH91r2vf8vy_TQMMjfEwJDmjkSWFZeAwJEKN3MzWDbPFU-RI11ejW7p1ZHveKs75GRGIgVzmfGoqALBDDAi99co3fkDcJGPLVbFN4Tgl9DDtyz60GO32U62cLjrGanOPzdQmo7MaigqnlaawfWTVTEmT05z2Le1GnVw13yPkRCH7zTtVgJgi1F4Dtd65SFadwgtnnyQh7UvkKDs0DIhwt3s3zEHEn3KeTIzpu_G9ZfbZ3x7JSt3Ki8f71rzK6KNjDUMtKpG5Vp4QXDD9ALDtlsfKHPTVGaQ009gTMLo_8QtWGp9WvizH9Bq3wDenLBeM7Q"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "60aae19eded1f468",
-      "title": "کمیسیون اروپا زیر ذره‌بین به‌دلیل جاسوس‌افزار در تبلیغات آنلاینِ نهادهای اتحادیه اروپا",
-      "link": "https://parsi.euronews.com/2026/12/17/commission-under-scrutiny-over-spyware-in-online-adverts-that-reached-eu-institutions",
-      "summary": "قانون‌گذاران اتحادیه اروپا پس از آن‌که پژوهشی نشان داد جاسوس‌افزار ممکن است افراد را از طریق آگهی‌های آنلاین نهادها هدف بگیرد، از کمیسیون درباره امنیت و ضعف نظارت صنعت پرسش کردند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T17:35:53+00:00",
-      "published_epoch": 1797528953,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
       "hash": "4e9f2aca241bedb0",
       "title": "نیروهای کتائب حزب‌الله در پی دستور نخست وزیر عراق تخلیه پایگاه خود را آغاز کردند",
       "link": "https://www.radiofarda.com/a/dozens-of-iraqi-fighters-head-to-bases-for-reassignment-state-media/33922950.html",
@@ -1119,23 +1250,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://gdb.rferl.org/8d9100cf-bf14-4a9e-d27c-08df5c3dd137_w800_h450.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "3122c730caee8d01",
-      "title": "تست ساخت ویدیو با Muse متا",
-      "link": "https://t.me/M4tinBeigi/695",
-      "summary": "تست ساخت ویدیو با Muse متا",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:32:23+00:00",
-      "published_epoch": 1797528743,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/pe9t_mQq_8j9gWGxSuc6xHsQ674-zmPvQwN4BAHpUUEpMkpEDWo95oLSOI9AqdPhSBaSXPWskNwfiHPZvb-8tZaf7futpUXT3Dd8pAja3rhLeWTEPyPceZHN-SHMgXAVU_Cbgr3iQsoszddVb1YON0LWMcMjXfqIUeN6LrhG024bhciil--1rkc92UL7Nj2KWH6fTyCWrfz2MUFx1s0T3bEg68LQ4_suJGP3rFwcAmyLEu40V2IvOT_W9QOcEyfCHE3eltX2MeK5AF7BntEH3UVYIDeKhDpjwPi6J2QYXgBzbI11_s8s45HUPe3GM_aZPR1B7wWacMAwZfGIrAaViQ.jpg"
       ],
       "local_media_path": null
     },
@@ -1157,23 +1271,6 @@
       "local_media_path": null
     },
     {
-      "hash": "242cdd5ded4c4a85",
-      "title": "🍉 🎄 جشنواره یلدا تا کریسمس روا شروع شد!",
-      "link": "https://t.me/Linuxor/6714",
-      "summary": "🍉 🎄 جشنواره یلدا تا کریسمس روا شروع شد! \nبه مناسبت یلدا و کریسمس، چه بخواید کیف پولتون رو برای استفاده از مدل‌های هوش مصنوعی و ابزارهای کدنویسی شارژ کنید و چه قصد خرید پلن داشته باشید، این دو پیشنهاد تا کریسمس فعال‌اند:\n ▫️ ۳۰٪ اعتبار هدیه روی هر شارژ کیف پول (تومانی) ▫️ ۲۵٪ تخفیف روی همه پلن‌ها (Starter، Pro، Power و Max) ▫️ امکان خرید قسطی با دیجی‌پی \nفرصت استفاده از این تخفیف و اعتبار هدیه فقط تا کریسمس ادامه داره.\nهمین حالا وارد سایت بشید، کیف پولتون رو شارژ کنید یا کلید API خودتون رو بسازید: \n 🔗 ravaai.ir \n 💬 پشتیبانی: @ravaai_support",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:29:02+00:00",
-      "published_epoch": 1797528542,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/KPDsUCsFTH3DPG2ZWil2HjmKg4UkKBMwSpRPNmlD93QFPF82nLgRVdfIisSpPgsMtZr87G0FSwhpihS-r06FH64xqw_dRLuTvRFazrIvbuoC5bvIhR_-yI5hAbgE5K2eGm7f_zt-TB4FcQYke5wYA93JMzAj9xt8eyyMo5GC1SR1sZnjLIg7Lh1iO2CixxcN9tq-L9XUDsl-qhgjovKcVmAm8B3jTJ-gkULG6KzeM3YVP1mdcJV5jsVdJmU1DO5Ra-lHdPX5UbRzNwYXixpy_H9uN6earMMkIFOSvKkaZrH_KCOheQZ-SBLFb_G2rTtneJ2dP4whemaDgUbpXRa6tQ.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "0798146296cbf39d",
       "title": "‏ 🔴 مجمع عمومى سازمان ملل سركوب اعتراضات دى ماه ۱۴۰۴ در ايران را محكوم كرد.",
       "link": "https://t.me/VahidOnline/79494",
@@ -1187,38 +1284,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/GhfRlTqNSCKLiyv3E0RtO922tZynfqOogiAPfIsO_ixyLsgQ8yuPU0zEUBHPGjtMIzVQITC7jbDl6tzR07Sdih1bOgJhfdam3ANMnwFserqRcG3hZwDIlH1nbi3PpWqjFiGfrtDUk_A_hnekebWMwlYKCfFU4MReatBVtrWmsZcFQv2qxvTOu6RHlZclzWdW6nkMcNrTiAApTpxxlRrbaDTVGkrnZc7zA1IEC7-LBCXfjeTTkJaxpUgGQET-h570q9SDI1cNkv6TSBBZ8f-cOeIMhPothdvypdk8mRkWHHJ46I5mrl8B85sxxCZmYAO_sF0QTQObrrzkxUMrb2Ow8Q.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "edf80a35a5c2edb9",
-      "title": "هشدار!",
-      "link": "https://t.me/M4tinBeigi/694",
-      "summary": "هشدار!\n #هوشا که داره در ایران پول پاشی میکنه توسط کلاهبردار فعال و قدیمی کریپتو ساکن ترکیه سینا رزاقی سیگارودی اداره میشه.",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:25:32+00:00",
-      "published_epoch": 1797528332,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "4d5384a96273195f",
-      "title": "متا جدیدا یه ابزار خیلی خوب برای موزیسین‌ها معرفی کرده، این ابزار می‌تونه یه آهنگ رو به جای 4 گروه معمول (وکال، پیانو، گ...",
-      "link": "https://t.me/Linuxor/6713",
-      "summary": "متا جدیدا یه ابزار خیلی خوب برای موزیسین‌ها معرفی کرده، این ابزار می‌تونه یه آهنگ رو به جای 4 گروه معمول (وکال، پیانو، گیتار، سازهای زهی و درامز)، به 12 گروه مجزای ساز و صدا تفکیک کنه! اسم این ابزار DeFormer هست و می‌تونه صداهایی مثل وکال، درامز، بیس، پیانو، گیتار آکوستیک و الکتریک، سازهای بادی، زهی، کیبورد، سیتار و افکت‌های صوتی رو به‌صورت جداگانه استخراج کنه.\n\nنکته جالب اینجاست که DeFormer طبق نتایج منتشرشده، عملکرد بهتری نسبت به مدل‌های معروف BS-RoFormer و HTDemucs داره. این مدل 155 میلیون پارامتر داره و می‌تونه فایل صوتی استریو با نرخ نمونه‌برداری 44.1 کیلوهرتز رو با سرعت 4.6 برابر سریع‌تر از زمان واقعی پردازش کنه:\n\n facebookresearch.github.io/DeFormer \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-17T17:14:01+00:00",
-      "published_epoch": 1797527641,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/qfwCuQ3ozEOUmML-KBWfRMPk2MRpr3V4UcS5MiLA148uyj4-XFmLRKak_-eshv8QUt-RtdESL67BQfW-fbgBq02DNo2bpWQcKi1pW_4oYF1psJkEKhme8Q1iz9uHb1uBhUgYFYEnCgzDmz3w9SgCon_mxTVdIbEuBMmps8OqzGO5JmqFJArYj6EJyfDLaz5ltyZPpMCSWGK1NharkxZsih8_H8TwOv_VJQfjY1dbCvB_rbnjMi6wAJ-4JPt9EHYOg1t7Y26W-c4PP0dWcIXobqovm416kCOdmwrrGNWMQXaEK-eGw_R6k2tvaoqND-ibjy_aG8nh1TcFzoJl4vyP9A"
       ],
       "local_media_path": null
     },
@@ -1272,40 +1337,6 @@
       "local_media_path": null
     },
     {
-      "hash": "e450470770dddf19",
-      "title": "هوش مصنوعی رمز گوشی رو از پشت گوشی حدس زد 📱",
-      "link": "https://t.me/M4tinBeigi/693",
-      "summary": "هوش مصنوعی رمز گوشی رو از پشت گوشی حدس زد 📱 \n\nیه تست وایرال نشون داده حتی وقتی صفحه گوشی کاملاً پنهانه، حرکت دستت ممکنه رمزت رو لو بده.\n\nشرکت Intelligence پنج ویدیو با وب‌کم مک‌بوک گرفت؛ صفحه دیده نمی‌شد و فقط پشت گوشی و حرکت انگشت مشخص بود. مدل GPT-6.3 Astra شرکت OpenAI توی ۴ تا از ۵ ویدیو، رمز چهاررقمی رو بین ۱۰ حدس اولش پیدا کرد و توی یک مورد، حدس اولش درست بود.\n\nمدل Gemini 4 Neon فقط ۱ مورد رو پیدا کرد و مدل Claude Opus 5.5 هر پنج درخواست رو رد کرد.\n\nالبته تست کوچیکه و صدای ویدیوها هم حذف نشده، پس هنوز اثبات قطعی نیست. ولی پیامش واضحه: جلوی دوربین رمز نزنید، از قفل بیومتریک استفاده کنید و رمز طولانی‌تر بذارید.\n\nمنبع تست شرکت Intelligence هست: https://www.gadgets360.com/ai/news/openai-gpt-6-3-astra-raises-privacy-concerns-after-phone-pin-test-12476223/amp",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T16:40:45+00:00",
-      "published_epoch": 1797525645,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/eV8ABytzXasDHlqaxlBs_gHFzgtJyHI0CuMhruCflauhsTuk8gy-80EUBQWvgzbYHuSj6GN5C3uLYNLaR3amYaAOV2Hk6ewaVeDt2XyMos50UpqxgpLIXrDBcYk0xVJ5W9eOH2WoLW1iy92fmxLSmvYZ4xo2L7d-j6l3qkth0Nk1pe6VXgKFKOUa-_udJL4oqB5JOxbgC5Mo3LTUolzA43BFuMeEzPz97gRHU0dLjny5g6Vg0ijZ7yQhGd4NnwQTSswnTmPOP1QYacvQaq8BUcCcr0GlHrBXM9fi2ZjGwxSPs1rSxtwRoUO9QF5I1kzpW5nOowU6pZDbjbqj3ScsOg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "b213292b44dd3a1a",
-      "title": "حذف واژه «فارسی» از نام یک دانشکده در دانشگاه تبریز؛ چرا برخی اعتراض کردند؟",
-      "link": "https://www.bbc.com/persian/articles/cm93001p33dzo?at_medium=RSS&at_campaign=rss",
-      "summary": "واکنش‌ها در ایران به تغییر نام یک دانشکده در دانشگاه تبریز و حذف واژه «فارسی» از آن ادامه دارد. حدود دو هفته پیش، «دانشکده ادبیات فارسی و زبان‌های خارجی» دانشگاه تبریز که قدمتی حدود هفتاد سال دارد، به «دانشکده ادبیات، فلسفه و زبان» تغییر نام داد. تغییری که با واکنش‌های متفاوتی روبه‌رو شده است.",
-      "source_id": "bbc_persian",
-      "source_name": "BBC Persian",
-      "source_name_fa": "بی‌بی‌سی فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T16:24:30+00:00",
-      "published_epoch": 1797524670,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2892/live/0f152ee0-fa20-11f1-857b-116d6e26972c.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "0f0e1c01872b02fc",
       "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5",
@@ -1336,17 +1367,17 @@
       "local_media_path": null
     },
     {
-      "hash": "090d7a914e0035d9",
-      "title": "عراق نیروهای کتائب حزب‌الله را از جرف‌الصخر به محل‌های جدید منتقل کرد",
-      "link": "https://www.dw.com/fa-ir/عراق-نیروهای-کتائب-حزب‌الله-را-از-جرف‌الصخر-به-محل‌های-جدید-منتقل-کرد/a-80255777?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "هم‌زمان با کشف ۱۸۱ پهپاد و تجهیزات نظامی در انبارهای اطراف بغداد، دولت عراق روند انحلال ۳ تیپ وابسته به کتائب حزب‌الله و انتقال نیروهای آن را آغاز کرد. این اقدام بخشی از تلاش بغداد برای کنترل دولتی بر گروه‌های مسلح است.",
-      "source_id": "dw_persian",
-      "source_name": "DW Persian",
-      "source_name_fa": "دویچه‌وله فارسی",
-      "category": "persian",
-      "published_at": "2026-12-17T15:29:00+00:00",
-      "published_epoch": 1797521340,
-      "rtl": true,
+      "hash": "2eceacae12214b5a",
+      "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+      "summary": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto    AP News",
+      "source_id": "ap_news_wire",
+      "source_name": "AP News Wire",
+      "source_name_fa": "اسوشیتد پرس",
+      "category": "wire",
+      "published_at": "2026-12-17T14:59:12+00:00",
+      "published_epoch": 1797519552,
+      "rtl": false,
       "raw_media_urls": [],
       "local_media_path": null
     },
@@ -1558,40 +1589,6 @@
       "local_media_path": null
     },
     {
-      "hash": "b6651f4d9afc693e",
-      "title": "ایجنت Muse شرکت متا به عینک‌های هوشمند رسید",
-      "link": "https://t.me/M4tinBeigi/692",
-      "summary": "ایجنت Muse شرکت متا به عینک‌های هوشمند رسید\n\nمتا عرضه بتای ایجنت شخصی Muse روی عینک‌های هوش مصنوعی‌اش را در آمریکا شروع کرده. کاربر با گفتن نامی که خودش برای ایجنت انتخاب کرده صدایش می‌زند، کارها را بدون دست به او می‌سپارد و درباره چیزی که جلوی دوربین عینک است سؤال می‌پرسد.\n\nاما هنوز همه‌چیز کامل نیست؛ تماس و پیام‌رسانی، موسیقی، ناوبری و قابلیت Live AI فعلاً روی Muse در دسترس نیستند و برای آن‌ها باید به دستیار Meta AI برگشت.\n\nفعلاً فقط کاربران بالای ۱۸ سال در آمریکا و به زبان انگلیسی به این بتا دسترسی دارند.\n\nمنبع: صفحه راهنمای رسمی متا و گزارش عرضه ۱۶ دسامبر",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T11:34:33+00:00",
-      "published_epoch": 1797507273,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/ie280jC1roFQt2BcCOO-XT7apy-_TCAiOOi8NTWatjPwi5wYKytT4znCPSbZWytz8OOBKp2VVXqkvh7wlLvO4CB-vJuvA3gjhyxPx3jI4e1i655CcwpOBfo2qsDZbbsAx0rq0sH3PBaxNRBf0xUBET-ec0_Y0t4MkhoJ8vPi3NYlnnFgkA0YIkOFbPxwFKiNK0gVobMiuaO-4LRIUFuRa5kRNeQ5ya4T8LI_W8_slTcn_xHYKevzTiv2kmrB_A-0UKnQqqtKUTSN1DF7k0k6gweAeABMQ5DoNR5dM7QzEOyBLc3ra6qdmOOZlv_E3CZ4vgzwRa4OSmKZz2tiwILzuQ.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d5e637dcf1dcc58f",
-      "title": "ابزار Grok Build حالا روی ویندوز هم ایجنت اجرا می‌کند",
-      "link": "https://t.me/M4tinBeigi/691",
-      "summary": "ابزار Grok Build حالا روی ویندوز هم ایجنت اجرا می‌کند\n\nتا امروز ایجنت‌های ابری این ابزار فقط روی لینوکس کار می‌کردند. از حالا هر ایجنت می‌تواند ماشین مجازی ویندوزی خودش را داشته باشد و برنامه‌های دسکتاپ و سرویس‌های دات‌نت را بسازد، تست کند و رابط کاربری را هم بررسی کند.\n\nدر کنارش، رمزها و کلیدهای دسترسی دیگر مستقیم روی ماشین ایجنت قرار نمی‌گیرند و ایجنت فقط یک توکن جایگزین می‌بیند؛ نکته‌ای مهم برای امنیت تیم‌های برنامه‌نویسی.\n\nاین قابلیت فعلاً بتاست و برای پلن‌های پولی فعال شده. نسخه مک هم قرار است بعداً بیاید.\n\nمنبع: وبلاگ رسمی Grok\n https://grok.com/news/grok-build-enterprise-updates",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T11:05:16+00:00",
-      "published_epoch": 1797505516,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/rf2c1o3zBeT2MVuqk1gxJRD2r8XTT5yIFGUSVIB-3DcxfX6LXxb4hPA9fhYxlqaQscDzO0qM4omdqWPeYKqFLc3FZmkI_KZ_2XMWKz_xSiss-iouofFUkbie4lVDsf3RYcJ8yv6Y8r_Ab5gVA2MFovJ1SaMMBYpaHze0CIZ6cL1qlMgEH545YVyPeu0XuSroSTRv5prW54PfzE2ASLBrUolLr8deKSTQ4dcW2qO_-BkuhJKtNjqaJg5ePz2I0qzbfV8OG4-eB8lT3wMG8yFPv4Sg9eRFID30VGHsTx5clILT9z7YQVI3y8_w7xooIBD4kYYCLz777-5ZWffXg-rv9Q.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "9c3d8a6a7c7ebb65",
       "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys - AP News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3VJRHVBbGl2bEg0bTE4VnBSTGpyX1ZLR1Jhd0lMSTJOT0ZSanEzQUY5NlpkUW8tcTJQb2h3WGdkZHllTnZQTXNjVlBqb2pkclRUTVpKLXFUMnFMU3lCeDVTRjZFZ3huenBEalNwbzFPcXNpdnlaZm9aZGNjZ1ZTNjh2NDVsUkdOajM4R1VBYmdUMml3bW1mZXE2bExzbTk5UXc?oc=5",
@@ -1607,19 +1604,34 @@
       "local_media_path": null
     },
     {
-      "hash": "c46238c68974d09b",
-      "title": "با گیت‌هاب لاگین کنید و ۳۰۰ دلار کردیت بگیرید",
-      "link": "https://t.me/M4tinBeigi/690",
-      "summary": "با گیت‌هاب لاگین کنید و ۳۰۰ دلار کردیت بگیرید\n\n https://agentrouter.org/register?aff=TKj9",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-17T10:36:04+00:00",
-      "published_epoch": 1797503764,
+      "hash": "dd4c14d59643417c",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+      "summary": "California police chase uncovers more than $200M worth of stolen Nvidia chips    AP News",
+      "source_id": "ap_news_wire",
+      "source_name": "AP News Wire",
+      "source_name_fa": "اسوشیتد پرس",
+      "category": "wire",
+      "published_at": "2026-12-17T10:09:00+00:00",
+      "published_epoch": 1797502140,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b2e296d334abb6b6",
+      "title": "انتقاد عفو بین‌الملل از استقرار نظامیان آمریکا در هتل‌ها در جریان جنگ با ایران",
+      "link": "https://www.radiofarda.com/a/us-military-personnel-moved-to-hotels-during-operation-epic-fury-put-civilian-lives-at-risk/33922520.html",
+      "summary": "سازمان عفو بین‌الملل می‌گوید ارتش آمریکا با انتقال بخشی از نیروهای خود به هتل‌ها و مراکز غیرنظامی در کشورهای حاشیهٔ خلیج فارس در جریان جنگ با ایران جان غیرنظامیان را به خطر انداخت.",
+      "source_id": "radio_farda",
+      "source_name": "Radio Farda",
+      "source_name_fa": "رادیو فردا",
+      "category": "persian",
+      "published_at": "2026-12-17T07:24:05+00:00",
+      "published_epoch": 1797492245,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/T25xPIArBdIhpdvspfVBV27DmjHofsREBik6DH8l7nB_Gwz7_4JUIBZTKJ9C1Cw7g-xduaUqx-4NtD4e8NfcvAaWV7U--3nADrYPrQCof9w361q23yjFfEhg-pMYg_frbbRy1DePZ7vE893NQKw5oVS8fwBlVnrkQLOBTOCiyaBwA9tWaankvkwSElJRpe7IjCJOxSoz4zqav_Os6k4WFH1ATP_J_300nSOS04elJ_WPVn1UKy8wH6nkp-eVc6tp1cQo-IOJBLp5AJsjOL4GOx4Mnj7PLsCSfSV5njb5DR69aaBXpITxtGmPX-v4MX1eCkQpJVpm-KnOavYuijlGXw.jpg"
+        "https://gdb.rferl.org/cb375769-5539-4e82-9310-5c2928007165_cx0_cy7_cw0_w800_h450.jpg"
       ],
       "local_media_path": null
     }
