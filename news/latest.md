@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-18 14:31 IRST` | `2026-12-18 11:01 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-18 21:03 IRST` | `2026-12-18 17:33 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -8,213 +8,208 @@
 
 ## توییتر و شبکه اکس (X / Twitter Intelligence)
 
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Ordered a Lion and Sun ribbon badge? Please check your inbox, spam and junk folders for delivery updates and any requests to pay customs charges. Please review these slides for a quick guide. #LightWillPrevail - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TFpRWG1ZdHFfUUNtS2djYTNDU0dvOHBPTy1fWU9yc2pjREo1SDRGWTBfS1dFRFdfZVAwWjBqVkpaeXRrV2YzYW1lRFJJMFg2YzZuN1lsV3NOTmhlOU5TUzYxYw?oc=5) — `04:40 IRST` / `01:10 UTC`
-  > Ordered a Lion and Sun ribbon badge? Please check your inbox, spam and junk folders for delivery updates and any requests to pay customs charges. Please review these slides for a quick guide. #LightWillPrevail    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Three political prisoners from the Mahsa Amini movement, Omid Mard-e Meydan Qezeljeh, Milad Soleimanizadeh, and Omid Moarefkhani, face imminent execution after the Islamic Republic's Supreme Court upheld their death sentences. Issued after show tria - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WbW9Ka1Z1dUM1SkhUR2xzQTZiOWptVlliQUhKVVVDdlJOWmRvZEVjTzdFZ2VXcHdraGNBbWI3bFdGd1lUd2lhYS1GZWtZX3NidDFzTlVHWlhuQ3RXXzN4eUZhRQ?oc=5) — `01:25 IRST` / `21:55 UTC`
-  > Three political prisoners from the Mahsa Amini movement, Omid Mard-e Meydan Qezeljeh, Milad Soleimanizadeh, and Omid Moarefkhani, face imminent execution after the Islamic Republic's Supreme Court upheld their death sentences. Issued after show tria    X
-- **`@bookunt (بوکونت)`** [دلم نمیاد Rise of Tomb Raider رو تموم کنم - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jczlhR3ItclpNQjlFNHFEV29WVnIyN2VxMU0xR2F6eERsNmRqdXBJbjhTUWFPcDNFOF9qQkZpVktTY2NIb1ZmdV9OQ2JRcGR4a1I4TlhlNFdTdzdPRkJ4eWVaY0hwamM?oc=5) — `00:03 IRST` / `20:33 UTC`
-  > دلم نمیاد Rise of Tomb Raider رو تموم کنم    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [On Human Rights Day, we stand with the people of Iran and the families who continue to face threats simply for mourning and honouring the memory of their loved ones killed in the January 2026 crackdown. The Iran Prosperity Project’s plan for a democratic tr - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vZ09UdGVxMzhQbWhRNG9aLVhEWnpDSXhHNHZGVXExUGFpRHhOclQ4Mm1MTEd3Vk1yQ2xBeTMxMFZqS0Y1SnI1SWktQ195RjFZc0RhS0ZJejNDUVRUY1I5ZWRZSQ?oc=5) — `14:00 IRST` / `10:30 UTC`
-  > On Human Rights Day, we stand with the people of Iran and the families who continue to face threats simply for mourning and honouring the memory of their loved ones killed in the January 2026 crackdown. The Iran Prosperity Project’s plan for a democratic tr    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** ["This is the final battle, Pahlavi will return!" Slogan written in Bandar Abbas, southern Iran. https://t.co/qYynXWDvlk - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zQy12NmRsdnZha01mQ1d4Tm53TmZsVDRTWFY4d195NS1mTDczNGZoWlRaRHFVcjRnRzdqUTB4TXUwZjZpMnV3Y2JCSU9hM3k0TktHOEFfcW92Z1VzamFjZ3hSQQ?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > "This is the final battle, Pahlavi will return!" Slogan written in Bandar Abbas, southern Iran. https://t.co/qYynXWDvlk    X
-- **`@souzangar (پوریا سوزنگر (امنیت و شبکه))`** [تام هاوک - X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rbzVCbDFpaS1xOWNoT2ZXRzJtdHE3bkI5Wll1QldNRmxQZVVrNlRLM0VfSFpSWTlLRVBKcEtuZ3lkVUdnbV9VSi1zaTE3MVU4aGNiaS1NaXc3UHBUSXVN?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > تام هاوک    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [The backward and misogynistic regime of the Islamic Republic, terrified of the voices of women, has flogged Parastoo Ahmadi and four fellow musicians. This brutal act, intended to humiliate and suppress them, again reveals the inhumane and contemptible n - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE90MnBRejQzLXh6NzhuZnR0eU9KNVVZMDJxb0JuSHlXMnZGRjZ1c18wQUdsZkxVZnBLeUQ2a3AwTHpkX2hQamFYdmVVNUEzUURiZlQ4WDVRdzR3cDRRaVJmSnVfRQ?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > The backward and misogynistic regime of the Islamic Republic, terrified of the voices of women, has flogged Parastoo Ahmadi and four fellow musicians. This brutal act, intended to humiliate and suppress them, again reveals the inhumane and contemptible n    X
-- **`@SharifiZarchi (دکتر علی شریفی زارچی)`** [@mb_ghalibaf Stop lecturing about “conscience” while you hang 19- and 20-year-old Iranian protesters. #AmirHosseinEbrahimi and #AmirHosseinMaleki were hanged yesterday after torture and forced confessions on charges of “waging war against God.” Yo - X](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuWlhOQnhaVnVlbGE1eDhjeTJacVdMeFVMRmZIanFKVWxCNHh2ZlBlSjZocDFabFM4RUVWN1NTYTZnMDdPbkxLMTc4QUtZWGNocXFfeFhkUDhlUUVWcUdIU2NQNUE?oc=5) — `11:30 IRST` / `08:00 UTC`
-  > @mb_ghalibaf Stop lecturing about “conscience” while you hang 19- and 20-year-old Iranian protesters. #AmirHosseinEbrahimi and #AmirHosseinMaleki were hanged yesterday after torture and forced confessions on charges of “waging war against God.” Yo    X
-- **`@SharifiZarchi (دکتر علی شریفی زارچی)`** [Submitting AI-generated manuscripts to peer-reviewed journals without responsible review by the authors must be considered "Scientific Misconduct". I just reviewed a manuscript for a major Springer-Nature journal and was so frustrated that I recommended th - X](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tTjZ4dUJhY3c1ekVOZkJMV3BCcjljMHlscXYtblZsT0wzeWJtaWI0QkpTY3FBZEVjRWpVVUxvQkJFQS1HWHczV1pJZWNjU2t0cjFUdXN4enNWWjB5MUhyd3lpS1I?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > Submitting AI-generated manuscripts to peer-reviewed journals without responsible review by the authors must be considered "Scientific Misconduct". I just reviewed a manuscript for a major Springer-Nature journal and was so frustrated that I recommended th    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [Majid Nikandish, a true soldier of Iran, was arrested and executed by the Islamic Republic after refusing to open fire on protesters who took to the streets of Mashhad during Iran's January National Uprising. A photo of his final testament, written hours before his - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zeGEtUllpVzBWeXJ0Njhmd3pyNGJQS3d5eWx5WEtndVh4bGM3NmNmalU0a08wNTlHUnVDVzRIbUpoalNCdjhCa2xQcTNqVDR1SVU4MGpkSEJ1M1pyNVhKWXVvaw?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > Majid Nikandish, a true soldier of Iran, was arrested and executed by the Islamic Republic after refusing to open fire on protesters who took to the streets of Mashhad during Iran's January National Uprising. A photo of his final testament, written hours before his    X
-- **`@USABehFarsi (وزارت خارجه آمریکا به فارسی)`** [https://t.co/JzlnKAwBWK - X](https://news.google.com/rss/articles/CBMibEFVX3lxTFBzNEM5RUFsVUsycExRUVhYeE9hblNqb1hTRXFhM0pIQlo1azJUejd2aUJDc2JXSnkwR3c5bWliNVpjRjBuckRTMWVnLURDZlVXWHFyelZ6MzNaTVJEZGVOZnlGR2hYcWlTWDlTQg?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > https://t.co/JzlnKAwBWK    X
-- **`@bookunt (بوکونت)`** [یه فحش جدید بهم یاد بده! - X](https://news.google.com/rss/articles/CBMiXEFVX3lxTE91dVhOOWFaWXkwam41VnR1SFlpMmI4Yk1EclJ5ZGh1TWFlM3VrVTZuWlVzdmdhZlJUZDgwbXFXSE9BWXVzdlc0QVF6di1sYkZOLU9wcUtVZDVsbXY2?oc=5) — `10:30 IRST` / `07:00 UTC`
-  > یه فحش جدید بهم یاد بده!    X
+- **`@MitraHejazipour (میترا حجازی‌پور)`** [The Islamic Republic regime in Iran hires criminals to silence prominent journalists and influential voices in the Iranian diaspora. - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQmhWTkQtTUt2UnVCUWp2RzVCOEJUdmdlSTRTNTJCMU5UckRxay14ZndtMno0T3BLeV9IcWlYZlhyaG5VMnhRQlkzeHB6RVprUWZkcm9pVVhRenJPRGtvMDdUQjQyaGM?oc=5) — `21:15 IRST` / `17:45 UTC`
+  > The Islamic Republic regime in Iran hires criminals to silence prominent journalists and influential voices in the Iranian diaspora.    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [:)))) - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xNXhwa2JpaUh6Z3lvUW90SWM3NDZYMjgwOXN3b21xWUZEZzJ3MlJMbDNmLXhlODBBdzBlRDNfcmw2ZFlFcndqT1FUaFg4U2JtSXVCek5LVXVJRVc0RDBEa3F3?oc=5) — `08:03 IRST` / `04:33 UTC`
+  > :))))    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [:)))) - X](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWlR2QV9CcHlTUWlIMVpldkotTVJXOGpjcmIyTEROMFVEY1M1UDFNWE0zN3lHYTIwZXdxU1MyYVBXQ3N4SDM1U0ZVaEwtcTlXUk9BMUk3VVh5dTI4OVd3M0VybklzMzhQWjRvWQ?oc=5) — `08:03 IRST` / `04:33 UTC`
+  > :))))    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [:)))) - X](https://news.google.com/rss/articles/CBMibEFVX3lxTE9aSUNEVkVIOWpwaU9fTDlJRVFadFZyRXFxdzYzZWpyNlI4TFpXc1g0dktCWkJnc0RCZTVlWDNQOHF3d20tZFZOSkZWSFJJUDNoNC1zcjVvRWhiUmhXRU11TWhuUTBSMUE1Z0tnUA?oc=5) — `08:03 IRST` / `04:33 UTC`
+  > :))))    X
+- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** [In response to questions from fellow Iranians, we can confirm that the event on 16 January will take place indoors. Due to limited venue capacity, attendance is by official invitation only. A pre-registration link for those wishing to request an invitation will be publi - X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE10T24tSTVncmJoSjlEUktpQ2ZEc0plZkk5Y3FoV01ZcWVjankzRGlONjdJaElVcHpJRTY1RGtUWFFLMjJNVmJ4Qi1FUXhpcGxCZmFkTFRKUUZxeGgydzBDMFZINA?oc=5) — `21:53 IRST` / `18:23 UTC`
+  > In response to questions from fellow Iranians, we can confirm that the event on 16 January will take place indoors. Due to limited venue capacity, attendance is by official invitation only. A pre-registration link for those wishing to request an invitation will be publi    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [به به آقااا - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE14VXFmdGRMUGxHZXJGVkJuSjg1R2hqbXdEc1puNWZHQ1RuTWNHNGs3SllON2dCdXZRNXZkNXNDWlNNVkdSbXZiRi1QR1dkRXBXdEpoSG5wdHN3bElwZHRicWxn?oc=5) — `20:33 IRST` / `17:03 UTC`
+  > به به آقااا    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [منتظر BazAPI باشید ^_^ (ویدئو رو Astra 6.3 زده. شاهکار) - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUktUbzR0UVBhNlJ1UnNmQTI0d0JGQ2tPMTVXSWZvNXNMOXlHYWFqRGZ3RTBNaElkM2lEdGd6ZHNpc3poMzNzQ1BueGxKYnJHak5Zcl9NdllyLXZ4WHhGWS1n?oc=5) — `20:29 IRST` / `16:59 UTC`
+  > منتظر BazAPI باشید ^_^ (ویدئو رو Astra 6.3 زده. شاهکار)    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [ممنونم بانو🥰 @calledtin - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSWJQZjlGbkhQQUpXcVo3OUYzeXZRblV0cFVXeFMzbE1BOHQ5LTRSUWo5MHhBUWVWc3daRVU3WVh2aTUwOXFZakNLQV9wcUxzeTBwSnlZNlRMTTFUUkR6THFR?oc=5) — `13:14 IRST` / `09:44 UTC`
+  > ممنونم بانو🥰 @calledtin    X
+- **`@MitraHejazipour (میترا حجازی‌پور)`** [Are we handing our destiny over to AI agents? At the Women's Forum for the Economy & Society in Paris, I had the pleasure of delivering the closing keynote, "Agency is Destiny", exploring how AI is reshaping our decision-making and why "soft skills" are beco - X](https://news.google.com/rss/articles/CBMickFVX3lxTE1UV25OZTE2emlmTThkeTdlUGJvQWxkNkI4Vy1hMjNGX2w5RjhSNmRXR2dmV09lQXUwSXM3VzZFUUdJS25DeElPTFdjM3daaWRtZmxxaDhTckI2SEpaWlhjazNMT19VcEZjamM1aXJiSDJiQQ?oc=5) — `22:39 IRST` / `19:09 UTC`
+  > Are we handing our destiny over to AI agents? At the Women's Forum for the Economy & Society in Paris, I had the pleasure of delivering the closing keynote, "Agency is Destiny", exploring how AI is reshaping our decision-making and why "soft skills" are beco    X
+- **`@MitraHejazipour (میترا حجازی‌پور)`** [Are we handing our destiny over to AI agents? At the Women's Forum for the Economy & Society in Paris, I had the pleasure of delivering the closing keynote, "Agency is Destiny", exploring how AI is reshaping our decision-making and why "soft skills" are beco - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BYy1XUlNra0VnTU1xV2lBaVRodXNVdm0wdF91UWVDR0phSzBCT2ZlTnJ6NGJONXFXeVQwQ2l2MUtvQkNfVlN0UFUzVXRCb3JlekM0anBpeUNkdG5BVHd2bExQMy1uYzA?oc=5) — `22:39 IRST` / `19:09 UTC`
+  > Are we handing our destiny over to AI agents? At the Women's Forum for the Economy & Society in Paris, I had the pleasure of delivering the closing keynote, "Agency is Destiny", exploring how AI is reshaping our decision-making and why "soft skills" are beco    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [اینا رو هم ساختن ازش: - X](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXbDhGNUpLOXpzMG1ab1RpOUp3VjJqbmktYWZ2ZUxkeTdUX0xLQThIaXUwYzY2bHBtdWxCVFBBdXBnOFJlWkNrdEFvRnNwV3BZenR4NGRLdzM5SWM3cXdZWl9jdmJBeUFzR0YxWQ?oc=5) — `19:51 IRST` / `16:21 UTC`
+  > اینا رو هم ساختن ازش:    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [با موفقیت به 100% کش هیت رسیدیم😂🔥 - X](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRaUdJbzFFcUluNXd6cHd5RWxkWmxOVWZxNVNYNjYtZUNTckNFSVNtdkJIcTQtdjk0MHdQbGpVVTBKZEZsaW9Bc3FoZmZid1JsaGVLdUh6NXluUWRqMmlMcjJ6U1BuQldlNVh2Qg?oc=5) — `16:35 IRST` / `13:05 UTC`
+  > با موفقیت به 100% کش هیت رسیدیم😂🔥    X
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دو مرد که از خبرنگاران ایران‌اینترنشنال برای سپاه پاسداران جاسوسی می‌کردند، پنج‌شنبه ۲۶ آذر در دادگاه «اولد بیلی» لندن ب...](https://t.me/IranintlTV/372014) — `14:30 IRST` / `11:00 UTC`
-  > دو مرد که از خبرنگاران ایران‌اینترنشنال برای سپاه پاسداران جاسوسی می‌کردند، پنج‌شنبه ۲۶ آذر در دادگاه «اولد بیلی» لندن به زندان محکوم شدند.
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [پارلمان اروپا در نشست عمومی خود در استراسبورگ، با تصویب قطعنامه‌ای، فرمان شماره ۱۸ طالبان را که زمینه‌ساز ازدواج کودکان ...](https://t.me/IranintlTV/372053) — `21:00 IRST` / `17:30 UTC`
+  > پارلمان اروپا در نشست عمومی خود در استراسبورگ، با تصویب قطعنامه‌ای، فرمان شماره ۱۸ طالبان را که زمینه‌ساز ازدواج کودکان در افغانستان است، محکوم کرد. نمایندگان پارلمان اروپا همچنین خواستار تشدید فشارهای بین‌المللی بر طالبان و پایان دادن به سیاست‌های تبعیض‌آمیز این گروه علیه زنا...
 
-قاضی بابی چیما-گروب، مصطفی سپه‌وند ۴۱ ساله را به ۹ سال و فرهاد جوادی‌منش ۴۶ ساله را به چهار سال زندان محکوم کرد.
-قاضی دلیل صدور حکم سبک‌...
+  ![Media](../media/2026-12-18/e4ed538dc1c16468.jpg)
+- **`@patt_channel_x (کانال پترنی‌ها)`** [SNI-Spoofing for Windows (Decoy222 methods) coming soon ...](https://t.me/patt_channel_x/274) — `20:50 IRST` / `17:20 UTC`
+  > SNI-Spoofing for Windows (Decoy222 methods) coming soon ...
 
-  ![Media](../media/2026-12-18/a3af82ef3a2ed5a9.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [ایجنت ChatGPT به اپل‌واچ رسید ⌚️](https://t.me/M4tinBeigi/707) — `14:29 IRST` / `10:59 UTC`
-  > ایجنت ChatGPT به اپل‌واچ رسید ⌚️ 
+پست‌های مرتبط:
 
-شرکت OpenAI اولین اپ ChatGPT برای Apple Watch را منتشر کرد؛ از روی ساعت می‌شود پیام‌های ایجنت شخصی‌تان (Dot) را دید، تایپی یا صوتی جواب داد و داخل اپ با آن تماس صوتی گرفت.
+ https://t.me/patt_channel_x/262 
+ https://t.me/patt_channel_x/269
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال در جمعه ۲۷ آذر، می‌گوید بارش برف جاده بوئین‌زهرا به قم را مسدود کرده و تر...](https://t.me/IranintlTV/372052) — `20:49 IRST` / `17:19 UTC`
+  > یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال در جمعه ۲۷ آذر، می‌گوید بارش برف جاده بوئین‌زهرا به قم را مسدود کرده و ترافیک شدیدی ایجاد شده است.
 
-بعد از ورود با آیفون، ساعت با وای‌فای یا اینترنت سیم‌کارت خودش وصل می...
+  ![Media](../media/2026-12-18/b7df678a769186cb.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [ویدئویی در شبکه‌های اجتماعی از پدر عباس قنبری منتشر شده که در آن از مردم می‌خواهد یاد فرزندش و دیگر جان‌باختگان اعتراضات...](https://t.me/VahidOnline/79506) — `20:49 IRST` / `17:19 UTC`
+  > ویدئویی در شبکه‌های اجتماعی از پدر عباس قنبری منتشر شده که در آن از مردم می‌خواهد یاد فرزندش و دیگر جان‌باختگان اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴ را با دست زدن و کِل کشیدن گرامی بدارند نه اینکه گریه کنند و غمگین باشند.
+ پدر قنبری از جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ در این ویدئو می‌...
 
-  ![Media](../media/2026-12-18/33fdf999cf25a417.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [شاید بگید برنامه نویسا اوسکولن هوش مصنوعی رو ساختن خودشون رو بیکار کردن؛ ولی برنامه نویس ها یه چیز عجیب دیگه هم قبلا ساخ...](https://t.me/Linuxor/6733) — `14:29 IRST` / `10:59 UTC`
-  > شاید بگید برنامه نویسا اوسکولن هوش مصنوعی رو ساختن خودشون رو بیکار کردن؛ ولی برنامه نویس ها یه چیز عجیب دیگه هم قبلا ساختن به اسم اوپن سورس! توی هیچ صنعت دیگه ای به جز صنعت نرم افزار نمیبینی کسی کاری کنه بعد رایگان در اختیار بقیه بزارتش 😂 
+  ![Media](../media/2026-12-18/482c475e77e96953.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [گوگل از قابلیتی رونمایی کرده به اسم Managed Agents که بهت اجازه می‌ده با یک فراخوانی API، ایجنت هوش مصنوعی خودت رو با یک...](https://t.me/Linuxor/6743) — `20:44 IRST` / `17:14 UTC`
+  > گوگل از قابلیتی رونمایی کرده به اسم Managed Agents که بهت اجازه می‌ده با یک فراخوانی API، ایجنت هوش مصنوعی خودت رو با یک محیط لینوکسی اختصاصی راه‌اندازی کنی؛ محیطی که می‌تونه توش کد بنویسه و اجرا کنه، فایل‌ها رو مدیریت کنه و به وب دسترسی داشته باشه.
 
-مثل این میمونه بخوای خونه بسازی بری ...
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علی امینی، فرماندار زیرکوه در خراسان جنوبی جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان دست‌کم...](https://t.me/IranintlTV/372013) — `14:19 IRST` / `10:49 UTC`
-  > علی امینی، فرماندار زیرکوه در خراسان جنوبی جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان دست‌کم دو کشته و ۱۰ نفر مجروح بر جای گذاشت.
+اما جذابیت ماجرا به همین‌ج...
 
-او گفت فرد ضارب بازداشت و برای طی مراحل قانونی به نیروی انتظامی تحویل داده شده است.
+  ![Media](../media/2026-12-18/fbb6bf54bcfa2aea.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وزارت خزانه‌داری آمریکا پنجشنبه ۲۷ آذر شبکه‌ای از شرکت‌ها و افراد در شش کشور را به دلیل کمک به جمهوری اسلامی برای دور زد...](https://t.me/IranintlTV/372051) — `20:43 IRST` / `17:13 UTC`
+  > وزارت خزانه‌داری آمریکا پنجشنبه ۲۷ آذر شبکه‌ای از شرکت‌ها و افراد در شش کشور را به دلیل کمک به جمهوری اسلامی برای دور زدن تحریم‌های نفتی تحریم کرد.
 
-فرماندار زیرکوه افزود فرد بازداشت...
+این تحریم‌ها شرکت‌هایی در هند، پاکستان، ترکیه، چین، امارات متحده عربی و عمان را شامل می‌شود. شرکت هندی «یوام خونا» و دو مدیر آن،...
 
-  ![Media](../media/2026-12-18/8a8f1296b30bd816.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [اپل برای یه دونه AirTag مبلغ 29 دلار می‌گیره.](https://t.me/Linuxor/6732) — `14:14 IRST` / `10:44 UTC`
-  > اپل برای یه دونه AirTag مبلغ 29 دلار می‌گیره.
-اما یه فریم‌ور متن‌باز اومده که یه تراشه ESP32 با قیمت فقط 3 دلار رو تبدیل می‌کنه به یه ردیاب GPS جهانی! اونم با استفاده از شبکه اختصاصی خود اپل که شامل 2 میلیارد آیفون می‌شه؛ بدون نیاز به سیم‌کارت، بدون تراشه GPS و بدون حتی 1 دلار...
+  ![Media](../media/2026-12-18/4447aafc7e4a4806.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یوهان واده‌فول، وزیر خارجه آلمان، جمعه ۲۷ آذر در جمع خبرنگاران در نشستی در برلین گفت باید ایران را متقاعد کرد که برنامه ...](https://t.me/IranintlTV/372050) — `20:38 IRST` / `17:08 UTC`
+  > یوهان واده‌فول، وزیر خارجه آلمان، جمعه ۲۷ آذر در جمع خبرنگاران در نشستی در برلین گفت باید ایران را متقاعد کرد که برنامه هسته‌ای خود را کنار بگذارد. او افزود برلین از میانجی‌گری میان ایران و آمریکا استقبال می‌کند اما هنوز در طرف ایرانی آمادگی جدی برای مذاکره نمی‌بیند.
 
-  ![Media](../media/2026-12-18/32a68b32a5256892.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [شیرین عبادی، برنده جایزه صلح نوبل، جمعه ۲۷ آذر در کانال تلگرام خود نوشت جان آرزو کشور، زندانی سیاسی محبوس در زندان دولت‌...](https://t.me/IranintlTV/372012) — `14:05 IRST` / `10:35 UTC`
-  > شیرین عبادی، برنده جایزه صلح نوبل، جمعه ۲۷ آذر در کانال تلگرام خود نوشت جان آرزو کشور، زندانی سیاسی محبوس در زندان دولت‌آباد اصفهان، در خطر است و خواستار آزادی فوری او و فراهم شدن امکان درمانش در کنار خانواده شد.
+واده‌فول...
 
-عبادی نوشت کشور به حملات عصبی و بی‌حسی دست راست دچار شده و با و...
+  ![Media](../media/2026-12-18/b5e263b5ae88ab38.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [امین توکلی، مسئول پخش فرآورده‌های نفتی اسفراین، جمعه ۲۷ آذر اعلام کرد با هدف «پیشگیری از مشکلات احتمالی در زمان قطع گاز ...](https://t.me/IranintlTV/372049) — `20:37 IRST` / `17:07 UTC`
+  > امین توکلی، مسئول پخش فرآورده‌های نفتی اسفراین، جمعه ۲۷ آذر اعلام کرد با هدف «پیشگیری از مشکلات احتمالی در زمان قطع گاز شهری»، توزیع ۴۰ لیتر نفت سفید برای خانوارهای شهری این شهر آغاز شده و خانوارها می‌توانند با کارت ملی برای دریافت سهمیه خود مراجعه کنند.
 
-  ![Media](../media/2026-12-18/a77e3c26913c9e22.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سراج‌الدین حقانی، وزیر داخله طالبان، در دو نشست جداگانه از فرماندهان محلی شبکه حقانی تعهد گرفت که جنگجویان خود را برای ج...](https://t.me/IranintlTV/372011) — `13:59 IRST` / `10:29 UTC`
-  > سراج‌الدین حقانی، وزیر داخله طالبان، در دو نشست جداگانه از فرماندهان محلی شبکه حقانی تعهد گرفت که جنگجویان خود را برای جنگ به پاکستان اعزام نکنند.
+توکلی گفت: «در صورت ب...
 
-گفت‌وگو با جواد همدانی، خبرنگار ایران‌اینترنشنال
- @iranintltv
+  ![Media](../media/2026-12-18/a3db0df1965c9304.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🗣 روایت شما از شرایط زندگی و بحران اقتصادی- جمعه ۲۷ آذر:](https://t.me/IranintlTV/372048) — `20:33 IRST` / `17:03 UTC`
+  > 🗣 روایت شما از شرایط زندگی و بحران اقتصادی- جمعه ۲۷ آذر: 
 
-  ![Media](../media/2026-12-18/45e1f7db9d1bce9c.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [〰️ تنها مرجع رسمی وایرگارد](https://t.me/Linuxor/6731) — `13:59 IRST` / `10:29 UTC`
-  > 〰️ تنها مرجع رسمی وایرگارد 
+ 🔹 از رشت: صبح بیدار شدم برق قطع بود. گرمایش پکیج هم توی سرمای پنج درجه قطع شد. فشار آب هم با پمپه، عملا آب هم نداریم.
 
- ⚡ ۴ سرور مختلف با خرید یک اشتراک! 
+ 🔹 در محدوده کاوه اصفهان، دو سه روزه به شدت اینترنت ضعیف شده.
 
- 💎 وایرگارد نامحدود حجم 🗣️ ️ 
- 🔥 یک‌ماهه: فقط ۱۶۹ هزار تومان
- 🔥 سه ماهه: فقط ۳۹۹ هزار تومان
+ 🔹 از شهر قدس: لعنت به جمهوری اسلام...
+- **`@VahidOnline (وحید آنلاین)`** [علی الزیدی، نخست‌وزیر عراق، پس از اعلام خروج نیروهای کتائب حزب‌الله، از قدرتمندترین گروه‌های مسلح مورد حمایت جمهوری اسلا...](https://t.me/VahidOnline/79504) — `20:30 IRST` / `17:00 UTC`
+  > علی الزیدی، نخست‌وزیر عراق، پس از اعلام خروج نیروهای کتائب حزب‌الله، از قدرتمندترین گروه‌های مسلح مورد حمایت جمهوری اسلامی، و بازگشت کنترل منطقۀ جرف‌الصخر به نیروهای دولتی، از این منطقه بازدید کرد.
 
- 🇹🇷 ترکیه | 🇶🇦 قطر
- 🇩🇪 آلمان | 🇦🇹 اتریش | 🇳🇱 هلند
- 🇫🇷 فرانسه | 🇫🇮 فنلاند | 🇦🇱 آلبانی
- 🇱🇻 لتونی 🇬🇧 انگلستان 🇺🇸 آمریکا
+این نخستین بازدید یک نخست‌وزیر عراق از این منطقه از زمان تسلط کتائب حزب‌الله ب...
 
-...
+  ![Media](../media/2026-12-18/f5ac0d60e96b6588.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [اگه بخوایم ممدی فکر کنیم اصلا دیگه توسعه برنامه اندروید هم حتی نیازی به کامپیوتر نداره، اندروید استودیو هم فرایند توسعه ...](https://t.me/Linuxor/6742) — `20:29 IRST` / `16:59 UTC`
+  > اگه بخوایم ممدی فکر کنیم اصلا دیگه توسعه برنامه اندروید هم حتی نیازی به کامپیوتر نداره، اندروید استودیو هم فرایند توسعه رو بر عهده داره هم بیلد و ... و درنهایت خروجی گرفتن...
 
-  ![Media](../media/2026-12-18/638f0e83f6a159d3.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علی امینی، فرماندار زیرکوه جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان ۱۱ نفر را زخمی کرد.](https://t.me/IranintlTV/372010) — `13:47 IRST` / `10:17 UTC`
-  > علی امینی، فرماندار زیرکوه جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان ۱۱ نفر را زخمی کرد.
+الان کافیه یه هوش مصنوعی داشته باشی و یه اکانت گیتهاب، هوش مصنوعی کد هاشو می‌زنه GitHub Actions می‌تو...
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [در پی تیراندازی در محل برگزاری نماز جمعه شهر حاجی‌آباد شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر از جمله حسین مالدا...](https://t.me/IranintlTV/372047) — `20:22 IRST` / `16:52 UTC`
+  > در پی تیراندازی در محل برگزاری نماز جمعه شهر حاجی‌آباد شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر از جمله حسین مالدار، رییس اداره فرهنگ و ارشاد اسلامی این شهرستان، کشته و شماری دیگر مجروح شدند.
 
-او گفت فرد ضارب بازداشت و برای طی مراحل قانونی به نیروی انتظامی تحویل داده شده است.
+پیش‌تر شمار مجروحان ۱۱ نفر اعلام شده بود. علی امینی، فرماندار زیرکوه، جمعه ۲۷ ...
 
-فرماندار زیرکوه افزود فرد بازداشت‌شده «مشکلات روانی» داشته است.
- https://...
+  ![Media](../media/2026-12-18/d834acca2fa075b2.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر به‌تازگی پروژه‌ای رو به‌صورت متن‌باز منتشر کرده که رقیب کاملی برای Unreal MetaHuman محسوب می‌شه و مستقیماً داخل م...](https://t.me/Linuxor/6741) — `20:14 IRST` / `16:44 UTC`
+  > یه نفر به‌تازگی پروژه‌ای رو به‌صورت متن‌باز منتشر کرده که رقیب کاملی برای Unreal MetaHuman محسوب می‌شه و مستقیماً داخل مرورگر اجرا می‌شه!
 
-  ![Media](../media/2026-12-18/6567f119511b55d7.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [نهادهای امنیتی اسرائیل از شناسایی شبکه‌ای گسترده وابسته به حماس در کرانه باختری خبر دادند که از داخل زندان هدایت می‌شد.](https://t.me/IranintlTV/372009) — `13:42 IRST` / `10:12 UTC`
-  > نهادهای امنیتی اسرائیل از شناسایی شبکه‌ای گسترده وابسته به حماس در کرانه باختری خبر دادند که از داخل زندان هدایت می‌شد.
+اسم این پروژه Humanoit هست (با مجوز MIT) که با استفاده از GPT-6.3 Astra، کتابخونه Three.js و موتور فیزیک NVIDIA NeDO روی پردازنده‌های Appl...
 
-در این عملیات ۲۵ مظنون بازداشت و علیه ۲۰ نفر کیفرخواست صادر شد. بر اساس کیفرخواست، این شبکه قصد داشت مسیری برای قاچاق سلاح از جمهوری اسلامی به کرانه باختری ...
+  ![Media](../media/2026-12-18/cdba65985f692f1e.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 فرشید باقری، بازیکن پیکان و حنیف عمران‌زاده، مربی چادرملو اردکان پس از بازی دو تیم در یزد، گفتند که به دلیل ترس از ایم...](https://t.me/IranintlTV/372046) — `20:01 IRST` / `16:31 UTC`
+  > 🔻 فرشید باقری، بازیکن پیکان و حنیف عمران‌زاده، مربی چادرملو اردکان پس از بازی دو تیم در یزد، گفتند که به دلیل ترس از ایمنی پرواز، زمینی به تهران بر می‌گردند.
 
-  ![Media](../media/2026-12-18/19b36a1148031203.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عطا حسینیان، روزنامه‌نگار اقتصادی و حوزه انرژی، با اشاره به کاهش تولید برخی صنایع ایران تا حدود نصف ظرفیت در پی کمبود، گ...](https://t.me/IranintlTV/372008) — `13:40 IRST` / `10:10 UTC`
-  > عطا حسینیان، روزنامه‌نگار اقتصادی و حوزه انرژی، با اشاره به کاهش تولید برخی صنایع ایران تا حدود نصف ظرفیت در پی کمبود، گرانی و قطعی مکرر برق گفت ایران در حوزه انرژی عملا به ورشکستگی رسیده و با سردتر شدن هوا و کاهش گازرسانی به نیروگاه‌ها، مدت و گستره خاموشی‌ها در بخش‌های صنعتی،...
+ 🔹 باقری با روایت شرایط بد در زمان برخورد هواپیما با توده هوایی در هنگام پرواز تهران-یزد، گفت که همه سرنشینان گمان می‌...
 
-  ![Media](../media/2026-12-18/06838a4d94d2f087.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [بارش برف در جمعه ۲۷ آذر، جلوه‌ای زمستانی به روستای تاریخی ماسوله بخشید و کوچه‌ها، بام خانه‌ها و طبیعت اطراف این روستا را...](https://t.me/IranintlTV/372007) — `13:34 IRST` / `10:04 UTC`
-  > بارش برف در جمعه ۲۷ آذر، جلوه‌ای زمستانی به روستای تاریخی ماسوله بخشید و کوچه‌ها، بام خانه‌ها و طبیعت اطراف این روستا را سفیدپوش کرد.
- @iranintltv
+  ![Media](../media/2026-12-18/33d582168a8cf68c.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [⁉️ دوست داری وارد دنیای برنامه‌نویسی و هوش مصنوعی بشی، اما نمی‌دونی از کجا شروع کنی؟](https://t.me/Linuxor/6740) — `19:59 IRST` / `16:29 UTC`
+  > ⁉️ دوست داری وارد دنیای برنامه‌نویسی و هوش مصنوعی بشی، اما نمی‌دونی از کجا شروع کنی؟ 
 
-  ![Media](../media/2026-12-18/54d491d7f0381299.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [میشل منسی، وزیر دفاع لبنان، و احمد الحجار، وزیر کشور و شهرداری‌های این کشور، جمعه ۲۷ آذر در دیداری در بیروت تاکید کردند ...](https://t.me/IranintlTV/372006) — `13:25 IRST` / `09:55 UTC`
-  > میشل منسی، وزیر دفاع لبنان، و احمد الحجار، وزیر کشور و شهرداری‌های این کشور، جمعه ۲۷ آذر در دیداری در بیروت تاکید کردند دولت با «هرگونه تلاش برای برهم زدن ثبات داخلی یا تهدید صلح مدنی» مدارا نخواهد کرد.
+از یادگیری Python تا ورود به دنیای تخصصی هوش مصنوعی، آریساوید همراهته تا این مسیر رو اصولی و قدم‌به‌قدم طی کنی.
+ 💻 آموزش برنامه‌نویسی و مباحث تخصصی AI
+ 🌍 آموزش انگلیسی و آلمانی تخصصی AI و عل...
 
-به گزارش وزارت دفاع لبنان، دو وزیر در این دیدار گفتند حفظ امنیت «مسئولیت ...
-
-  ![Media](../media/2026-12-18/5c4d742bc65ef230.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات مسعود پزشکیان درباره کشتار دی‌ماه گفت او به‌جای پاسخگو...](https://t.me/IranintlTV/372005) — `13:17 IRST` / `09:47 UTC`
-  > مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات مسعود پزشکیان درباره کشتار دی‌ماه گفت او به‌جای پاسخگویی درباره مسئولیت دولتش در کشتار معترضان، از انتشار نتایج بررسی‌ها جلوگیری می‌کند.
-
-کاظمیان مقایسه بررسی علت مرگ بیماران در بیمارستان با کشتار معترضان را «قی...
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [امروز نسخه 2.6 از TasteSkill منتشر شد!](https://t.me/Linuxor/6730) — `12:44 IRST` / `09:14 UTC`
-  > امروز نسخه 2.6 از TasteSkill منتشر شد!
-
-یه ابزار مبتنی بر AI Skill هستش که به ایجنت‌های برنامه‌نویسی مثل Codex و Claude Code کمک می‌کنه رابط‌های کاربری حرفه‌ای‌تر و خلاقانه‌تری طراحی کنن. هدفش اینه که خروجی‌ها از طراحی‌های کلیشه‌ای و تکراری هوش مصنوعی فاصله بگیرن و به استاندار...
-
-  ![Media](../media/2026-12-18/42389838f4209533.jpg)
+  ![Media](../media/2026-12-18/80d46904e5d6d11b.jpg)
 
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [عراقچی: در حال مذاکره نیستیم چون آمریکا به تحریم و محاصره دل بسته و کاخ‌سفید آشفته است](https://www.bbc.co.uk/persian/live/cq98xxkp71z5t?at_medium=RSS&at_campaign=rss) — `14:31 IRST` / `11:01 UTC`
-  > عباس عراقچی گفته در حال حاضر مذاکرات فعالی میان تهران و واشنگتن در جریان نیست اما میانجی‌گران در تلاش برای گشایش و فعال کردن دیپلماسی هستند. وزیرخارجه ایران علت این وضعیت را تمرکز کاخ‌سفید بر محاصره و تحریم ایران و همچنین شرایط متاثر از انتخابات میان دوره‌ای کنگره دانسته که به...
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ پزشکیان: در وقایع دی ماه مرتکب اشتباهات و غافلگیری‌ شدیم](https://www.bbc.co.uk/persian/live/c6vg22x1x3g4t?at_medium=RSS&at_campaign=rss) — `14:31 IRST` / `11:01 UTC`
-  > مسعود پزشکیان گفته دولت ۶۰ گروه دانشگاهی را مامور تحقیق درباره وقایع خونین دی ماه کرده و نتایج کار آنها نشان داده است که حکومت «در وقایع ۱۸ و ۱۹ دی مرتکب اشتباه‌ها و غافلگیری‌هایی» شده اما «همه تقصیرها متوجه ما نبود.» دادگاهی در لندن دو مرد ایرانی را به جرم جاسوسی برای سپاه پا...
-- **`یورونیوز فارسی`** [مجله خبری| ۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶) - نیم‌روزی](https://parsi.euronews.com/video/2026/12/18/mglh-khbri-athr-dsambr-nimrozi) — `14:30 IRST` / `11:00 UTC`
+- **`بی‌بی‌سی فارسی`** [وزیر خارجه بریتانیا: جنگ با ایران باید در آغاز سال نو میلادی پایان یابد](https://www.bbc.co.uk/persian/live/cq98xxkp71z5t?at_medium=RSS&at_campaign=rss) — `21:03 IRST` / `17:33 UTC`
+  > اد میلیبند، وزیر خارجه بریتانیا، امروز در نشست برلین گفت جنگ با ایران باید در آغاز سال ۲۰۲۷ پایان یابد. او با اشاره به پیامدهای اقتصادی این جنگ برای مردم بریتانیا و دیگر نقاط جهان گفت که تنها راه‌حل این بحران دیپلماسی است و پایان دیپلماتیک جنگ به سود جهان و ایران است. آقای میل...
+- **`یورونیوز فارسی`** [نغمه‌های موتسارت و امینم در ستایش خالق ساگرادا فامیلیا، اجرای موزیکال «بیداری یک نابغه» در بارسلون](https://parsi.euronews.com/2026/12/18/performance-of-the-musical-the-awakening-of-a-genius-in-barcelona) — `20:54 IRST` / `17:24 UTC`
+  > کمتر کسی می‌داند که آنتونی گائودی، معمار افسانه‌ای و پرآوازه اسپانیایی، در دوران کودکی و نوجوانی به دلیل بیماری سختی خانه‌نشین بود. اکنون، یک نمایش موزیکال تازه در سالن تئاتر «پولیوراما» بارسلون، پرده از رازهای سال‌های کودکی او برمی‌دارد.
+- **`بی‌بی‌سی فارسی`** [با عقب نشینی نیروهای کتائب حزب‌الله، نخست وزیر عراق وارد جرف‌صخر شد](https://www.bbc.com/persian/articles/cmy494yydldlo?at_medium=RSS&at_campaign=rss) — `20:42 IRST` / `17:12 UTC`
+  > علی زیدی، نخست وزیر عراق همزمان با آغاز عقب نشینی نیروهای کتائب حزب‌الله، روز جمعه وارد شهر جرف‌صخر شد. این سفر نخستین حضور یک نخست‌وزیر عراق در این منطقه از سال ۲۰۱۴ تاکنون به شمار می‌رود.
+
+  ![Media](../media/2026-12-18/223ae0e29386a90e.jpg)
+- **`بی‌بی‌سی فارسی`** [دوورا شریفیان باخار: چیزی به نام ملت واحد ایرانی وجود ندارد؛ خیزش یکپارچه واقع‌بینانه نیست](https://www.bbc.com/persian/articles/c5m2l23kg4d3o?at_medium=RSS&at_campaign=rss) — `20:39 IRST` / `17:09 UTC`
+  > دوورا (نازنین) شریفیان باخار، معاون وزیر خارجه جدید اسرائیل که متولد تهران است می‌گوید که چیزی به صورت ملت واحد ایرانی وجود ندارد و شکاف‌ها و اختلافات قومی مانع شکل‌گیری یک «خیزش مدنی یکپارچه» در ایران می‌شود.
+
+  ![Media](../media/2026-12-18/b612a1a5fd2295b9.jpg)
+- **`ایران اینترنشنال`** [مای ساتو درباره خطر اعدام قریب‌الوقوع علی زارعی، زندانی سیاسی و آسیب‌دیده چشمی، هشدار داد](https://www.iranintl.com/202612181233) — `20:34 IRST` / `17:04 UTC`
+  > گزارشگر ویژه سازمان ملل در امور حقوق بشر ایران از دریافت گزارش‌هایی درباره تایید حکم اعدام علی زارعی در دیوان عالی کشور خبر داد و هشدار داد بازداشت، محاکمه و صدور حکم اعدام این آسیب‌دیده چشمی جنبش مهسا ممکن است تلافی‌جویانه و به‌دلیل همکاری او با سازمان ملل باشد.
+
+  ![Media](../media/2026-12-18/b529ee8efd97705a.jpg)
+- **`یورونیوز فارسی`** [مجله خبری| ۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶) - شامگاهی](https://parsi.euronews.com/video/2026/12/18/mglh-khbri-athr-dsambr-shamgahi) — `20:30 IRST` / `17:00 UTC`
   > آخرین تحولات اروپا و جهان را دنبال کنید ۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.
-- **`یورونیوز فارسی`** [کمک فرانسه به قزاقستان برای رهایی دائمی از اعتیاد به سوخت‌های فسیلی](https://parsi.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-end-its-fossil-fuel-dependency-for-good) — `14:25 IRST` / `10:55 UTC`
-  > شرکت‌های فرانسوی با اجرای پروژه‌هایی در انرژی‌های تجدیدپذیر، صنعت و حمل‌ونقل از گذار سبز قزاقستان حمایت می‌کنند تا این کشور تا سال ۲۰۶۰ به بی‌طرفی کربنی برسد.
-- **`یورونیوز فارسی`** [لغو وتوی رئیس جمهور توسط کنگره آمریکا؛ ترامپ: «چیزی برای پنهان کردن ندارم»](https://parsi.euronews.com/video/2026/12/18/trump-says-nothing-to-hide-after-congress-overrides-epstein-files-veto) — `14:14 IRST` / `10:44 UTC`
-  > رئیس‌جمهور آمریکا، دونالد ترامپ، از تصمیم خود برای وتوی لایحه‌ای که خواستار انتشار پرونده‌های بیشتری درباره جفری اپستین است دفاع کرد و گفت: «چیزی برای پنهان کردن ندارم.»
-- **`یورونیوز فارسی`** [معترضان پاریس برای سامانه پذیرش دانشگاهی فرانسه تشییع نمادین برگزار کردند](https://parsi.euronews.com/video/2026/12/18/paris-protesters-hold-a-mock-funeral-for-frances-university-admissions-system) — `14:09 IRST` / `10:39 UTC`
-  > حدود ۵۰ معترض در پاریس برای سامانه «پارسورسوپ» مراسم تشییع نمادین برگزار کردند و هنگام ورود این سامانه پذیرش دانشگاهی فرانسه به آخرین دوره‌اش آن را محکوم کردند.
-- **`ایران اینترنشنال`** [اشتباه ۹۰ میلیون پوندی در صورت‌های مالی شرکت حسابرس منچسترسیتی](https://www.iranintl.com/202612182147) — `13:31 IRST` / `10:01 UTC`
-  > در تازه‌ترین تحول مرتبط با پرونده تخلفات مالی منچسترسیتی، شرکت حسابرسی این باشگاه تایید کرد در صورت‌های مالی خود اشتباهی ۹۰ میلیون پوندی داشته است.
+- **`ایران اینترنشنال`** [شرکت نفت اسفراین: به‌دلیل احتمال قطعی گاز، مردم با کارت ملی می‌توانند نفت سفید دریافت کنند](https://www.iranintl.com/202612183388) — `20:29 IRST` / `16:59 UTC`
+  > امین توکلی، مسئول پخش فرآورده‌های نفتی اسفراین، جمعه ۲۷ آذر اعلام کرد با هدف «پیشگیری از مشکلات احتمالی در زمان قطع گاز شهری»، توزیع ۴۰ لیتر نفت سفید برای خانوارهای شهری این شهر آغاز شده و خانوارها می‌توانند با کارت ملی برای دریافت سهمیه خود مراجعه کنند.
 
-  ![Media](../media/2026-12-18/11eeb710d9aa6141.jpg)
-- **`یورونیوز فارسی`** [رزمایش مشترک نظامی قبرس، یونان و ایتالیا برای تقویت امنیت دریایی](https://parsi.euronews.com/2026/12/18/cyprus-greece-italy-joint-military-exercise-to-boost-mediterranean-maritime-security) — `13:31 IRST` / `10:01 UTC`
-  > قبرس، یونان و ایتالیا در چارچوب عملیات دریایی اتحادیه اروپا موسوم به «ایرینی»، رزمایش مشترک «فوک‌اُپس نیریوس ۲۰۲۶/۲» را در آب‌های جنوب لیماسول با هدف افزایش آمادگی عملیاتی و تقویت توان نیروهای سه کشور برای انجام عملیات مشترک برگزار کردند.
-- **`ایران اینترنشنال`** [ارزش رمزارزهای سرقت‌شده در جهان در کمتر از یک سال از ۱۰ میلیارد دلار گذشت](https://www.iranintl.com/202612181782) — `13:30 IRST` / `10:00 UTC`
-  > شرکت تحلیل داده‌های بلاک‌چین، چین‌آنالیسیس، اعلام کرد ارزش رمزارزهای سرقت‌شده در جهان در کمتر از یک سال از ۱۰ میلیارد دلار گذشته است. این شرکت نزدیک به هشت میلیارد دلار از سرقت‌ها را به هکرهای مرتبط با کره شمالی نسبت داد و درباره نقش فزاینده هوش مصنوعی در حملات سایبری هشدار داد.
+  ![Media](../media/2026-12-18/f8564c8bffc777a7.jpg)
+- **`ایران اینترنشنال`** [تارتار، سرمربی پرسپولیس: به نتایج دیگران کاری ندارم، می‌خواهیم قهرمان شویم](https://www.iranintl.com/202612181188) — `20:22 IRST` / `16:52 UTC`
+  > مهدی تارتار، سرمربی پرسپولیس، پیش از دیدار با گل‌گهر درباره نتایج استقلال و سپاهان در هفته شانزدهم و امکان صدرنشینی سرخ‌پوشان گفت: «ما به نتایج دیگر تیم‌ها کاری نداریم و فقط می‌خواهم قهرمان شوم. به حمایت همه‌جانبه هواداران نیاز داریم و امیدوارم فردا ما را تنها نگذارند.»
 
-  ![Media](../media/2026-12-18/d3538ba14f114213.jpg)
-- **`یورونیوز فارسی`** [کنگره آمریکا ممنوعیت ۱۵‌ساله خودروهای چینی را تصویب کرد؛ مرسدس‌بنز منتفع شد](https://parsi.euronews.com/2026/12/18/us-congress-supports-a-15-year-ban-on-chinese-cars-following-a-last-minute-change-that-ben) — `13:30 IRST` / `10:00 UTC`
-  > قانون‌گذاران آمریکا ممنوعیت خودروهای چینی را برای دست‌کم ۱۵ سال تصویب کردند و در لحظه آخر محدودیت مالکیت چینی را کاهش دادند؛ اقدامی که می‌تواند از خودروساز آلمانی مرسدس‌بنز محافظت کند.
-- **`یورونیوز فارسی`** [هزاران زائر کوبایی برای رسیدن به زیارتگاه «سن لازارو» روی زمین خزیدند](https://parsi.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-the-san-lazaro-shrine) — `13:21 IRST` / `09:51 UTC`
-  > هزاران زائر کوبایی در ال رینکون، سان لازارو را گرامی می‌دارند؛ با سینه‌خیز رفتن، پای‌برهنه راه رفتن و روشن کردن شمع برای شفایابی و ادای نذرهای مذهبی.
-- **`دویچه‌وله فارسی`** [بازداشت ده‌‌ها نفر در جریان اعتراضات علیه دولت جدید اسرائیل](https://www.dw.com/fa-ir/بازداشت-ده‌‌ها-نفر-در-جریان-اعتراضات-علیه-دولت-جدید-اسرائیل/a-80260997?maca=per-rss-per-all-1491-xml-mrss) — `13:18 IRST` / `09:48 UTC`
-  > رسانه‌های اسرائیلی گزارش دادند که در جریان دور تازه اعتراضات خشونت‌آمیز علیه دولت جدید گادی آیزنکوت، نخست‌وزیر اسرائیل، در چندین شهر، از جمله تل‌آویو و اورشلیم (بیت‌المقدس)، ده‌ها نفر بازداشت شده‌اند.
-- **`یورونیوز فارسی`** [لوزه‌های کودکان چه چیزهایی را درباره تماس با میکروپلاستیک‌ها نشان می‌دهند؟](https://parsi.euronews.com/2026/12/18/what-childrens-tonsils-can-reveal-about-microplastic-exposure) — `13:10 IRST` / `09:40 UTC`
-  > یک مطالعه تازه نشان داده است که در همه نمونه‌های لوزه کودکان ذرات میکروپلاستیک یافت شده و این امر پرسش‌هایی درباره پیامدهای احتمالی آن بر دستگاه ایمنی در حال رشد مطرح می‌کند.
-- **`یورونیوز فارسی`** [آیا توافق دفاعی ترکیه و مصر موازنه قدرت در مدیترانه را تغییر می‌دهد؟](https://parsi.euronews.com/2026/12/18/turkey-egypt-defense-agreement-eastern-mediterranean-power-balance) — `13:06 IRST` / `09:36 UTC`
-  > یاشار گولر، وزیر دفاع ملی ترکیه و سپهبد اشرف سالم ظاهر، وزیر دفاع و تولیدات نظامی مصر، «نقشه راه همکاری‌های دفاعی» میان دو کشور را امضا کردند.
-- **`ایران اینترنشنال`** [تیری آنری در ۴۹ سالگی: تمرین کردن برایم نوعی مدیتیشن است](https://www.iranintl.com/202612181702) — `13:05 IRST` / `09:35 UTC`
-  > تیری آنری، بازیکن پیشین تیم ملی فوتبال فرانسه و باشگاه آرسنال، ۱۲ سال پس از خداحافظی از فوتبال، با انتشار تصاویری از آمادگی بدنی خود در ۴۹ سالگی، درباره تمرین‌های سخت و انگیزه‌اش برای حفظ تناسب اندام صحبت کرد.
+  ![Media](../media/2026-12-18/9c2e3762ddf63474.jpg)
+- **`یورونیوز فارسی`** [سه کشته در حمله اوکراین به لوهانسک؛ پل کریمه بار دیگر هدف قرار گرفت](https://parsi.euronews.com/2026/12/18/three-killed-ukrainian-strike-on-luhansk-minibus) — `20:20 IRST` / `16:50 UTC`
+  > رئیس دولت محلی طرفدار روسیه در استان لوهانسک در شرق اوکراین اعلام کرد که در پی حمله نیروهای اوکراینی به این منطقه تحت کنترل روسیه در صبح روز جمعه ۳ نفر کشته شدند.
+- **`رادیو فردا`** [تیراندازی یک فرد مسلح در نمازجمعه شهرستان زیرکوه؛ چهار نفر کشته شدند](https://www.radiofarda.com/a/gunman-kills-4-in-attack-at-mosque-in-zirkuh-iran/33923663.html) — `20:18 IRST` / `16:48 UTC`
+  > فرماندار زیرکوه در استان خراسان جنوبی اعلام کرد تیراندازی یک فرد مسلح به شرکت‌کنندگان در نماز جمعه حاجی‌آباد این شهرستان چهار کشته برجا گذاشته است.
+پایگاه خبری زیرکوه نیوز روز جمعه ۲۷ آذر ابتدا اعلام کرده بود این حادثه دو کشته و ۱۰ زخمی داشته و مجروحان به بیمارستان منتقل شده‌ا...
 
-  ![Media](../media/2026-12-18/d548bcf7183e9139.jpg)
-- **`دویچه‌وله فارسی`** [آنها که ایران را ترک کردند؛ مهاجرند یا تبعیدی؟](https://www.dw.com/fa-ir/آنها-که-ایران-را-ترک-کردند؛-مهاجرند-یا-تبعیدی؟/a-80260619?maca=per-rss-per-all-1491-xml-mrss) — `13:01 IRST` / `09:31 UTC`
-  > آیا مهاجر همان کسی است که سرزمینش را ترک می‌کند و تبعیدی کسی که امکان ماندن یا بازگشت از او گرفته شده است؟ چه عواملی به ترک وطن، معنایی غیر از مهاجرت می‌دهند؟ سه ایرانی خارج از کشور پاسخ داده‌اند
-- **`ایران اینترنشنال`** [دبیرکل سازمان ملل: با محدودتر شدن راه‌های قانونی مهاجرت، شمار قربانیان افزایش یافته است](https://www.iranintl.com/202612180385) — `13:00 IRST` / `09:30 UTC`
-  > آنتونیو گوترش، دبیرکل سازمان ملل متحد، به مناسبت روز جهانی مهاجران هشدار داد با وجود کاهش شمار مهاجران ورودی به کشورهای مقصد، مرگ و ناپدید شدن مهاجران در بخش‌هایی از جهان افزایش یافته است. او تشدید مشکلات اقتصادی و محدود شدن مسیرهای قانونی مهاجرت را از عوامل این وضعیت دانست.
+  ![Media](../media/2026-12-18/8101f9e5cb27ed2f.jpg)
+- **`ایران اینترنشنال`** [تشدید اختلال اینترنت در شهرهای مختلف ایران در آستانه سالگرد خیزش دی‌ماه](https://www.iranintl.com/202612189926) — `20:12 IRST` / `16:42 UTC`
+  > پیام‌های رسیده به ایران‌اینترنشنال از مازندران، مشهد، کرج، تهران، ارومیه، کرمانشاه، رشت، خرم‌آباد و شماری دیگر از مناطق ایران، از تشدید اختلال اینترنت، کاهش شدید سرعت، از کار افتادن فیلترشکن‌ها و حتی دشواری دسترسی به وب‌سایت‌های داخلی حکایت دارد.
 
-  ![Media](../media/2026-12-18/3115461afe37f88c.jpg)
-- **`رادیو فردا`** [انفجار مرگبار در صربستان؛ ردپای احتمالی روسیه در خرابکاری‌های صنایع نظامی اروپا](https://www.radiofarda.com/a/russia-serbia-precedent-explosion-bulgaria/33923350.html) — `12:51 IRST` / `09:21 UTC`
-  > تحقیقات رادیو اروپای آزاد/رادیو آزادی نشان می‌دهد شرکت‌هایی از آمریکا، کانادا، جمهوری چک، بلغارستان، ترکیه و جمهوری آذربایجان از مشتریان این کارخانه بوده‌اند.
+  ![Media](../media/2026-12-18/a05f716d710d13af.jpg)
+- **`دویچه‌وله فارسی`** [هشدار سازمان ملل درباره خطر اعدام قریب‌الوقوع علی زارعی](https://www.dw.com/fa-ir/هشدار-سازمان-ملل-درباره-خطر-اعدام-قریب‌الوقوع-علی-زارعی/live-80260219?maca=per-rss-per-all-1491-xml-mrss) — `19:55 IRST` / `16:25 UTC`
+  > مای ساتو، گزارشگر ویژه سازمان ملل متحد در امور حقوق بشر ایران، نسبت به خطر اجرای قریب‌الوقوع حکم اعدام علی زارعی هشدار داد و از مقام‌های جمهوری اسلامی خواست اجرای این حکم را فوری متوقف کنند.
+- **`ایران اینترنشنال`** [در آستانه ۲۰۲۷؛ انسان میان هیجان هوش مصنوعی و هراس از بی‌آیندگی](https://www.iranintl.com/202612184764) — `19:50 IRST` / `16:20 UTC`
+  > تصور کنید حدودا ۴۰ ساله هستید. بخش بزرگی از جوانی‌تان را صرف تحصیل کرده‌اید، سال‌ها برای کسب تخصص و تجربه عرق ریخته‌اید، خانواده تشکیل داده‌اید و حالا در آستانه دورانی هستید که باید به فکر تامین هزینه‌های بازنشستگی باشید.
+- **`رادیو فردا`** [هشت کشور در برلین خواستار توقف حملات به کشتی‌ها و زیرساخت‌های غیرنظامی شدند](https://www.radiofarda.com/a/berlin-eight-nations-shipping-security-iran-araqchi/33923653.html) — `19:46 IRST` / `16:16 UTC`
+  > وزیران خارجۀ هشت کشور در بیانیۀ نشست برلین خواستار توقف حملات به کشتی‌های تجاری و زیرساخت‌های غیرنظامی شدند و بر کاهش تنش‌ها در خلیج فارس و امنیت کشتیرانی در تنگۀ هرمز تأکید کردند.
+- **`ایران اینترنشنال`** [احضار و تهدید خانواده جاویدنام حامد دلدار برای جلوگیری از برگزاری مراسم سالگرد](https://www.iranintl.com/202612186531) — `19:45 IRST` / `16:15 UTC`
+  > در آستانه سالگرد کشته‌شدگان اعتراضات دی‌ماه، شقایق دلدار، خواهر جاویدنام حامد دلدار، به اداره اطلاعات احضار شد و احتمال بازداشت مجدد او وجود دارد.
 
-  ![Media](../media/2026-12-18/97468e9441c1ef2b.jpg)
-- **`یورونیوز فارسی`** [شمارش معکوس برای پایان درآمدهای نفتی؛ اقتصاد ایران چرا هنوز فرو نپاشیده و تا کجا تاب می‌آورد؟](https://parsi.euronews.com/2026/12/18/iran-economy-oil-revenue-crisis-2027) — `12:51 IRST` / `09:21 UTC`
-  > اقتصاد ایران زیر فشار جنگ، تحریم و محاصره دریایی آمریکا با تورم ۹۱ درصدی، کمبود انرژی و افت تولید روبه‌روست. با وجود تداوم فعالیت اقتصادی، توقف درآمدهای نفتی باقی‌مانده می‌تواند از ابتدای سال میلادی آینده بحران را تشدید کند.
-- **`بی‌بی‌سی فارسی`** [«۶۵ تن» شمش طلا؛ سلاح پنهان ایران در برابر «محاصره مالی» ترامپ](https://www.bbc.com/persian/articles/cqj9mmkvnzk4o?at_medium=RSS&at_campaign=rss) — `12:21 IRST` / `08:51 UTC`
-  > در حالی که آمریکا می‌کوشد با تحریم‌های گسترده و محاصره دریایی، منابع مالی جمهوری اسلامی را محدود کند، میلیاردها دلار شمش طلا راه خود را به ایران باز کرده است. نیویورک تایمز در گزارشی تحقیقی نشان می‌دهد که چگونه طلا به یکی از ابزارهای تهران برای مقابله با فشارهای واشنگتن تبدیل ...
-
-  ![Media](../media/2026-12-18/a97bbd021a92eca5.jpg)
+به گفته یک منبع مطلع، شقایق دلدار که پیش‌تر به یک سال حبس تعزیری محکوم شده بود، قرار است شنبه ۲۸ آذر در دادگاه حاضر شود.
+- **`بی‌بی‌سی فارسی`** [تحقیقات استرالیا پیرامون یهودستیزی؛ افزایش امکانات مبارزه با «تروریسم» نمی‌توانست مانع حمله در «بوندای» سیدنی شود](https://www.bbc.com/persian/articles/cm5y1114wlvzo?at_medium=RSS&at_campaign=rss) — `19:34 IRST` / `16:04 UTC`
+  > کمیسیون سلطنتی استرالیا که برای بررسی «یهودستیزی» و در پی حمله ساحل بوندای تشکیل شده بود، اعلام کرد که اختصاص منابع بیشتر برای «مقابله با تروریسم» نمی‌توانست مانع تیراندازی مرگبار در این مکان شود.
+- **`ایران اینترنشنال`** [ساکت الهامی استعفا داد: وقتی عرضه گرفتن حق تیمم را ندارم، باید بروم!](https://www.iranintl.com/202612186557) — `19:17 IRST` / `15:47 UTC`
+  > ساکت الهامی، سرمربی پیکان، پس از تساوی مقابل چادرملو اردکان، با انتقاد از تصمیم‌های داوری اعلام کرد از بازیکنان و مسئولان این باشگاه خداحافظی کرده است.
+- **`دویچه‌وله فارسی`** [پایان مهلت انحلال گروه‌های مسلح؛ الزیدی وارد جرف‌الصخر شد](https://www.dw.com/fa-ir/پایان-مهلت-انحلال-گروه‌های-مسلح؛-الزیدی-وارد-جرف‌الصخر-شد/a-80263590?maca=per-rss-per-all-1491-xml-mrss) — `19:17 IRST` / `15:47 UTC`
+  > نخست‌وزیر عراق هم‌زمان با پایان مهلت تعیین‌شده برای انحلال گروه‌های شبه‌نظامی و تحویل سلاح‌، از شهری بازدید کرد که پیش‌‌تر در کنترل کتائب حزب‌الله بود. او اعلام کرد که اکنون تمامی گروه‌های مسلح تحت فرمان او قرار دارند.
+- **`ایران اینترنشنال`** [دستیار سهراب بختیاری‌زاده: بازیکنان استقلال از مساوی جوری ناراحت بودند که انگار باخته‌ایم](https://www.iranintl.com/202612186708) — `19:07 IRST` / `15:37 UTC`
+  > اوزجان بیزاتی، مربی استقلال، پس از تساوی این تیم مقابل فجرسپاسی گفت: «از شخصیت بالای بازیکنانمان تشکر می‌کنم. آن‌ها از نتیجه مساوی به‌گونه‌ای ناراحت بودند که انگار بازی را باخته‌ایم. این واکنش، شخصیت بالای تیم را نشان می‌دهد.»
+- **`بی‌بی‌سی فارسی`** [تیراندازی در نماز جمعه حاجی‌آباد در زیرکوه چهار کشته و شماری مجروح برجای گذاشت](https://www.bbc.com/persian/articles/cm62p23p0p0qo?at_medium=RSS&at_campaign=rss) — `19:05 IRST` / `15:35 UTC`
+  > در پی تیراندازی پس از برگزاری نماز جمعه در شهر حاجی‌آباد، مرکز شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر کشته و ۱۰ نفر دیگر زخمی شدند. علی امینی، فرماندار زیرکوه، گفته است که فرد ضارب پس از پایان نماز جمعه به سوی نمازگزاران تیراندازی کرده است.
 
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`AP News Wire`** [Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - AP News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5) — `12:50 IRST` / `09:20 UTC`
-  > Global benchmarks mostly rise after an AI stock rally sent Wall Street higher    AP News
-- **`AP News Wire`** [House ethics panel refers GOP Rep. Andy Ogles for possible prosecution - AP News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5) — `00:08 IRST` / `20:38 UTC`
-  > House ethics panel refers GOP Rep. Andy Ogles for possible prosecution    AP News
-- **`AP News Wire`** [TikTok fined $2 billion as EU targets features that keep users scrolling - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjVUSzlyZEhJY1E2cGN4cF96R1lSSGJLQ1JaRGw3SlJ3Q1N2aHpWZndDNklkb3hHbXZuLWNNNE04Z1RhY2dZTndwZHRsQm9sTkhYNkFoN1NXakdONWdqNGJCOC1jTld4RjVQelRCOHIxcXdwS2FMQ2U2ei0tSC1OX2hpRmM4YmIyUEJuWlhYbW55VGlxbVhHd0NaTDhyU1k1bkE?oc=5) — `20:41 IRST` / `17:11 UTC`
-  > TikTok fined $2 billion as EU targets features that keep users scrolling    AP News
-- **`AP News Wire`** [Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5) — `19:17 IRST` / `15:47 UTC`
-  > Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030    AP News
-- **`AP News Wire`** [Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5) — `18:29 IRST` / `14:59 UTC`
-  > Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto    AP News
-- **`AP News Wire`** [Philippine senators remove Vice President Sara Duterte from office over unexplained wealth - AP News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5) — `18:00 IRST` / `14:30 UTC`
-  > Philippine senators remove Vice President Sara Duterte from office over unexplained wealth    AP News
-- **`AP News Wire`** [Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3VJRHVBbGl2bEg0bTE4VnBSTGpyX1ZLR1Jhd0lMSTJOT0ZSanEzQUY5NlpkUW8tcTJQb2h3WGdkZHllTnZQTXNjVlBqb2pkclRUTVpKLXFUMnFMU3lCeDVTRjZFZ3huenBEalNwbzFPcXNpdnlaZm9aZGNjZ1ZTNjh2NDVsUkdOajM4R1VBYmdUMml3bW1mZXE2bExzbTk5UXc?oc=5) — `14:28 IRST` / `10:58 UTC`
-  > Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys    AP News
-- **`AP News Wire`** [California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5) — `13:39 IRST` / `10:09 UTC`
-  > California police chase uncovers more than $200M worth of stolen Nvidia chips    AP News
-- **`AP News Wire`** [Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says - AP News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk90YUhFelMyc0VXcm1SVzV2RzhJYmRtNE5qMk5WRjdSLXAwb2NlSzZTbzVhRXFDNk51a0o2SE9fekloQzVZMTJUYlZwZlR0X2NjWEVkbFJOTlg3UFIyZmM3WlVyb2NpeXZzN0d4aXJDZHNSVWFfZjVsMW5fTzIyYjV3aEpIZG5ERkZlYlVkT0hIaWdsQU1jaXVmLUR0NXJDRV94YkIzd19fVGxpMlBmclJmTXluNjNMTmlqbEVxMA?oc=5) — `03:21 IRST` / `23:51 UTC`
-  > Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says    AP News
-- **`AP News Wire`** [False testimony, fabricated records: US judges call out ICE for pattern of deception - AP News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk1uUDJhV3V2dG1nR1FxUmZVT0hwdUZyV2JuOE1TTHg3QWRFdGFzaFAzd2hqaUc5djd2WjI4S2JxWE9VZFpkd1NfYTRHU0xqd3ZIMVcxTjZRZ3R2cEJ2U3djajNsV19fTHZCcGt1dGJpQzBZT0RlZ3VUZXRMOU8wMlRJSFdlS3IyUXQ1aWRKZVlycEFvVHFjM0VnTDlCMHozSTlNbXhFbHp2R1VkWGxBdzczVlI?oc=5) — `00:13 IRST` / `20:43 UTC`
-  > False testimony, fabricated records: US judges call out ICE for pattern of deception    AP News
+- **`Reuters Wire`** [EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5) — `20:07 IRST` / `16:37 UTC`
+  > EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe    Reuters
+- **`Reuters Wire`** [Bitcoin likely to remain subdued next year after a painful 2026 - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5) — `19:46 IRST` / `16:16 UTC`
+  > Bitcoin likely to remain subdued next year after a painful 2026    Reuters
+- **`AP News Wire`** [US stocks rise toward the finish of their first winning week in the last 3 - AP News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5) — `19:29 IRST` / `15:59 UTC`
+  > US stocks rise toward the finish of their first winning week in the last 3    AP News
+- **`Reuters Wire`** [Wall St rises as megacaps, financials offset Micron warning impact - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5) — `19:21 IRST` / `15:51 UTC`
+  > Wall St rises as megacaps, financials offset Micron warning impact    Reuters
+- **`Reuters Wire`** [Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5) — `17:57 IRST` / `14:27 UTC`
+  > Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan    Reuters
+- **`Reuters Wire`** [German upper house supports review that could lead to AfD ban - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA?oc=5) — `17:24 IRST` / `13:54 UTC`
+  > German upper house supports review that could lead to AfD ban    Reuters
+- **`Reuters Wire`** [Paris luxury hotels offer discounts as unrest deters tourists - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5) — `16:21 IRST` / `12:51 UTC`
+  > Paris luxury hotels offer discounts as unrest deters tourists    Reuters
+- **`Reuters Wire`** [Rule of law key for advancing Ukraine's EU membership talks, commissioner says - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW9WUHhWWDFSa0N0MXBQN2xfRnZ0X2pGcWpVeFpCQ09uYmxTNmh5VUhDSmVFOTlTRWg1SVFlNE95OS1vdXh0aFNKWkRMNWdYY1N5S3NqLUt3OUhfb3V1RnNJZkV4M2pvck9KM3Vvdm1teWloM2xIQktVZE5keUFMZ0FvMjhmZWJkT0MxN0dtU21BSUtZODB4bWFXR1V6YWVSeXp0Y0ZHX09Nb2QxTUpfUA?oc=5) — `15:49 IRST` / `12:19 UTC`
+  > Rule of law key for advancing Ukraine's EU membership talks, commissioner says    Reuters
+- **`Reuters Wire`** [Facebook-owner Meta's legal challenge against UK media regulator fails - Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUtsX0djN09DRHV3UHNuX2ZJRXFhYkZOOFUxUjZySDRuQnl1eDBDY2cxWG04RC1pNnh6TFJ5bExlaHgzTmtucl9PSUtsbVBaREtqeVc2d0N4VVRrYWhQaTU3eDZwU2VtT21nSzR2WG9GdTRUV2pfNjhEcDVyWTNaSnZBUDFKX29YU3VRSHR1NVR2SHNmNS1NMTluRQ?oc=5) — `14:57 IRST` / `11:27 UTC`
+  > Facebook-owner Meta's legal challenge against UK media regulator fails    Reuters
+- **`Reuters Wire`** [Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5) — `14:46 IRST` / `11:16 UTC`
+  > Former German chancellor Schroeder leaves Russian company board after EU sanctions    Reuters
+- **`Reuters Wire`** [Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5) — `14:30 IRST` / `11:00 UTC`
+  > Gaza’s new gunmen: Inside the Palestinian militias working for Israel    Reuters
+- **`AP News Wire`** [Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal - AP News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5) — `03:59 IRST` / `00:29 UTC`
+  > Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal    AP News
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
