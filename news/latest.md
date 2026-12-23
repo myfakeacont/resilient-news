@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-23 00:48 IRST` | `2026-12-22 21:18 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-23 05:31 IRST` | `2026-12-23 02:01 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -35,220 +35,228 @@
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [فرماندهی مرکزی ارتش آمریکا، سنتکام، در شبکه ایکس نوشت که نیروهای آمریکایی سه‌شنبه یکم دی کشتی تجاری «کن جن» را در دریای ...](https://t.me/IranintlTV/372664) — `00:34 IRST` / `21:04 UTC`
-  > فرماندهی مرکزی ارتش آمریکا، سنتکام، در شبکه ایکس نوشت که نیروهای آمریکایی سه‌شنبه یکم دی کشتی تجاری «کن جن» را در دریای عمان از کار انداختند. بنا بر این گزارش، این کشتی با پرچم پاناما در حال تردد بوده است. 
+- **`@whitedns (وایت دی‌ان‌اس (DNS و ضدسانسور))`** [📣 نسخهٔ آزمایشی جدید whiteaesther Mobile برای اندروید منتشر شد 📱](https://t.me/whitedns/2401) — `05:22 IRST` / `01:52 UTC`
+  > 📣 نسخهٔ آزمایشی جدید whiteaesther Mobile برای اندروید منتشر شد 📱 
 
-سنتکام افزود خدمه این کشتی چند بار تلاش کرده بودند محاصره دریایی جمهو...
+در این نسخه، با مشارکت یک توسعه‌دهندهٔ روشن‌دل به نام اقا رضا ، کار با صفحه‌خوان TalkBack برای کاربران نابینا و کم‌بینا آسان‌تر شده است. 
 
-  ![Media](../media/2026-12-22/02a2ae6bdf6e4e95.jpg)
-- **`@VahidOnline (وحید آنلاین)`** [پست سنتکام، ترجمه ماشین:](https://t.me/VahidOnline/79547) — `00:30 IRST` / `21:00 UTC`
-  > پست سنتکام، ترجمه ماشین:
-نیروهای آمریکایی روز ۲۲ دسامبر، پس از آنکه خدمه یک کشتی تجاری بارها تلاش کردند محاصره دریایی ایران را نقض کنند، این کشتی را در دریای عمان از کار انداختند.
+ 👁 وضعیت اتصال و خطاها هنگام تغییر خوانده می‌شوند، دکمه‌ها و گزینه‌ها ت...
 
-یک هواپیمای نظامی آمریکا با استفاده از مهمات نقطه‌زن، کشتی «کِن جی» (M/V Ken G) با پرچم پاناما ر...
+  ![Media](../media/2026-12-23/4c217aab991b834d.jpg)
+- **`@M4tinBeigi (متین بیگی)`** [ابزار امنیتی Anthropic تا حالا ۸۵ هزار گزارش آسیب‌پذیری فرستاده؛ ۲۱ هزارتاش پچ شده!](https://t.me/M4tinBeigi/823) — `05:21 IRST` / `01:51 UTC`
+  > ابزار امنیتی Anthropic تا حالا ۸۵ هزار گزارش آسیب‌پذیری فرستاده؛ ۲۱ هزارتاش پچ شده!
 
-  ![Media](../media/2026-12-22/03e731bc1aabdd73.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سپاه پاسداران در بیانیه‌ای اعلام کرد هر چهار نفری که در حمله پهپادی دوشنبه ۳۰ آذر به خودرویی در جاده بغداد به بصره کشته ...](https://t.me/IranintlTV/372663) — `23:54 IRST` / `20:24 UTC`
-  > سپاه پاسداران در بیانیه‌ای اعلام کرد هر چهار نفری که در حمله پهپادی دوشنبه ۳۰ آذر به خودرویی در جاده بغداد به بصره کشته شدند، شهروند ایرانی بودند.
+شرکت Anthropic نتیجه‌های اولیه OSS Scanner رو منتشر کرده؛ ابزاری رایگان و اختیاری که با مدل‌های Claude توی پروژه‌های متن‌باز دنبال حفره امنیتی می‌گرده و پچ هم پیشنهاد میده.
 
-سپاه آمریکا را مسئول این حمله دانست و اعلام کرد این کشور «پاسخی قاطع و سخت در چارچوب حق دفاع مشروع» دریافت خواهد کرد.
+تا ۱۵ دسامبر، ۸۵٬۰...
 
-آی۲۴ نیوز ...
+  ![Media](../media/2026-12-23/56c2f34cf73b4e67.jpg)
+- **`@patt_channel_x (کانال پترنی‌ها)`** [PattN v8.0.6-P51 PattNG v2.4.7-P85 تغییرات اصلی: * اضافه شدن SNI-Spoofing (Decoy222) به ویندوز (تمام اعتبارش متعلق به @p...](https://t.me/patt_channel_x/279) — `05:17 IRST` / `01:47 UTC`
+  > PattN v8.0.6-P51 PattNG v2.4.7-P85 تغییرات اصلی: * اضافه شدن SNI-Spoofing (Decoy222) به ویندوز (تمام اعتبارش متعلق به @parsa222 میباشد) * رفع ایرادات گزارش شده /// راهنمای استفاده از SNI-Spoofing (Decoy222): در حال حاضر کافی است برای یک کانفیگ cdn/worker…
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، اعلام کرد عربستان سعودی به عادی...](https://t.me/IranintlTV/372691) — `05:01 IRST` / `01:31 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، اعلام کرد عربستان سعودی به عادی‌سازی روابط با اسرائیل بسیار نزدیک است.
 
-  ![Media](../media/2026-12-22/ecfdf9bf5bf2bfe4.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 بی‌بی‌سی گزارش داد که دادگاهی در آرژانتین شش عضو تیم پزشکی دیه‌گو مارادونا، اسطوره فوتبال آرژانتین را به‌دلیل نقش داشت...](https://t.me/IranintlTV/372662) — `23:45 IRST` / `20:15 UTC`
-  > 🔻 بی‌بی‌سی گزارش داد که دادگاهی در آرژانتین شش عضو تیم پزشکی دیه‌گو مارادونا، اسطوره فوتبال آرژانتین را به‌دلیل نقش داشتن در مرگ او در سال ۲۰۲۰ مجرم شناخت و آن‌ها را به سه تا ۱۰ سال حبس محکوم کرد. سه متهم اصلی به اتهام قتل با «قصد احتمالی» مجرم شناخته شدند.
+ترامپ در پاسخ به پرسش خبرنگاران درباره گفت‌وگوهایش با آیزنکوت در خصوص توافق‌نامه ابراهیم گفت: «فکر می‌کنم عربستان سع...
 
- 🔹️ لئوپولدو لوکه،...
+  ![Media](../media/2026-12-23/c70f5b511a2e1a56.jpg)
+- **`@M4tinBeigi (متین بیگی)`** [گزارش: DeepSeek می‌خواد از کاربر عادی هم پول بگیره؛ ولی اشتراک ماهانه نه، به‌اندازه مصرف!](https://t.me/M4tinBeigi/822) — `04:54 IRST` / `01:24 UTC`
+  > گزارش: DeepSeek می‌خواد از کاربر عادی هم پول بگیره؛ ولی اشتراک ماهانه نه، به‌اندازه مصرف!
 
-  ![Media](../media/2026-12-22/6e670c5dece3fa0b.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت](https://t.me/IranintlTV/372661) — `23:29 IRST` / `19:59 UTC`
-  > 🎧 نسخه صوتی ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
+رسانه چینی LatePost گزارش داده DeepSeek داره یه حالت پولی برای وب و اپش آماده می‌کنه. استفاده رایگان می‌مونه، ولی وقتی سهمیه رایگان تموم شد، کاربر می‌تونه خودش حالت پولی رو روشن کنه و بر...
+
+  ![Media](../media/2026-12-23/e6f40e18316a2e28.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد: «اگر اسرائیل به دلیل خلع سلاح نشدن حماس علیه این گروه اقدام کند، از اسرائیل...](https://t.me/IranintlTV/372690) — `04:49 IRST` / `01:19 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد: «اگر اسرائیل به دلیل خلع سلاح نشدن حماس علیه این گروه اقدام کند، از اسرائیل حمایت خواهیم کرد.»
+
+او که در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، سخن می‌گفت، افزود: «تصمیم‌گیری درباره نحوه برخورد با حماس بر عهده آیزنکوت خ...
+
+  ![Media](../media/2026-12-23/0a46e8626f6d4b91.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد اگر ایران عملا تسلیم نشود، ایالات متحده و اسرائیل درباره آن تصمیم خواهند گرف...](https://t.me/IranintlTV/372688) — `04:04 IRST` / `00:34 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد اگر ایران عملا تسلیم نشود، ایالات متحده و اسرائیل درباره آن تصمیم خواهند گرفت.
+
+ترامپ با اشاره به وضعیت اقتصادی و نظامی ایران گفت: «آن‌ها قبلا قلدر خاورمیانه بودند. دیگر قلدر نیستند.»
+
+او افزود جمهوری اسلامی همچنان از توان موشکی و په...
+
+  ![Media](../media/2026-12-23/530028b08c78bf72.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۱ دی](https://t.me/IranintlTV/372686) — `03:55 IRST` / `00:25 UTC`
+  > 🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۱ دی
  @iranintlTV
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [حسن کاظمی قمی، سفیر پیشین جمهوری اسلامی در عراق و عضو سابق نیروی قدس سپاه پاسداران، سه‌شنبه یکم دی در یک برنامه تلویزیون...](https://t.me/IranintlTV/372660) — `23:24 IRST` / `19:54 UTC`
-  > حسن کاظمی قمی، سفیر پیشین جمهوری اسلامی در عراق و عضو سابق نیروی قدس سپاه پاسداران، سه‌شنبه یکم دی در یک برنامه تلویزیونی درباره حمله آمریکا به یک خودرو در استان ذی‌قار عراق گفت: «جمهوری اسلامی انتقام را خواهد گرفت و در هر نقطه‌ای که تشخیص بدهد، در برابر این تجاوزگری حتما واکن...
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻️ علیرضا بیرانوند، دروازه‌بان تراکتور، در گفتگویی با صداوسیما جمهوری اسلامی گفت که دوران سربازی‌اش به پایان رسیده و به‌...](https://t.me/IranintlTV/372685) — `03:50 IRST` / `00:20 UTC`
+  > 🔻️ علیرضا بیرانوند، دروازه‌بان تراکتور، در گفتگویی با صداوسیما جمهوری اسلامی گفت که دوران سربازی‌اش به پایان رسیده و به‌زودی به تراکتور بازمی‌گردد: «اگر می‌خواهند درباره رکورد سریع‌ترین سربازی صحبت کنند، باید تیتر بزنند یک سرباز، مرد سال فوتبال آسیا شد.»
 
-  ![Media](../media/2026-12-22/5ed498574a492174.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر کل محیط و پوسته ویندوز (Windows Shell) رو با زبان برنامه‌نویسی Rust از نو ساخته و 8 هزار تا ستاره گرفته! اسم این ...](https://t.me/Linuxor/6865) — `23:19 IRST` / `19:49 UTC`
-  > یه نفر کل محیط و پوسته ویندوز (Windows Shell) رو با زبان برنامه‌نویسی Rust از نو ساخته و 8 هزار تا ستاره گرفته! اسم این پروژه WinRust هستش و قراره تجربه کار با ویندوز رو متحول کنه. 
+ 🔹️ دروازه‌بان تراکتو...
 
-این پروژه تقریباً همه‌چیز رو از نو پیاده‌سازی کرده: از Taskbar و File Explorer گرفته تا Search...
+  ![Media](../media/2026-12-23/52a7f44bd94ee7c3.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ اعلام کرد که با گادی آیزنکوت درباره توقف کمک‌های آمریکا به اسرائیل گفت‌وگو کرده است.](https://t.me/IranintlTV/372684) — `03:40 IRST` / `00:10 UTC`
+  > دونالد ترامپ اعلام کرد که با گادی آیزنکوت درباره توقف کمک‌های آمریکا به اسرائیل گفت‌وگو کرده است. 
 
-  ![Media](../media/2026-12-22/3f7e7150eaeb717c.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر](https://t.me/IranintlTV/372659) — `23:14 IRST` / `19:44 UTC`
-  > 🎧 نسخه صوتی چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
- @iranintlTV
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 تصاویر منتشرشده در فضای مجازی، آخرین شب یلدای جاویدنام مجتبی ترشیز، بازیکن پیشین تیم‌های فوتبال تراکتور و نساجی، را نش...](https://t.me/IranintlTV/372658) — `23:02 IRST` / `19:32 UTC`
-  > 🔻 تصاویر منتشرشده در فضای مجازی، آخرین شب یلدای جاویدنام مجتبی ترشیز، بازیکن پیشین تیم‌های فوتبال تراکتور و نساجی، را نشان می‌دهند.
+او توضیح داد: «پیش‌تر درباره این موضوع با نتانیاهو هم صحبت کرده بودم؛ هر دو موافق هستند که کمک‌ها را متوقف کنیم، اسرائیل به این کمک‌ها نیاز ندارد.»
+ https://iranintl.com/2026122...
 
- 🔹 تصاویر دیگری نیز خانواده او را در شب یلدای امسال، در کنار مزارش و همراه با خانواده‌های دیگر جاویدنامان به‌خاک‌سپرده‌شده در «امامزاده حضرتین» ...
+  ![Media](../media/2026-12-23/22ac1e3c55c6927e.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دیدار دونالد ترامپ و گادی آیزنکوت، نخست‌وزیر اسرائیل، هم‌اکنون در جریان است. برنامه هسته‌ای و موشکی جمهوری اسلامی و گزین...](https://t.me/IranintlTV/372683) — `03:38 IRST` / `00:08 UTC`
+  > دیدار دونالد ترامپ و گادی آیزنکوت، نخست‌وزیر اسرائیل، هم‌اکنون در جریان است. برنامه هسته‌ای و موشکی جمهوری اسلامی و گزینه‌های احتمالی مقابله با تهران، محور اصلی این دیدار است. تحولات غزه، لبنان و سوریه نیز بررسی می‌شود.
 
-  ![Media](../media/2026-12-22/3b8a06987e47acc2.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [واقعیتش اینه که الان دیگه برنامه‌نویسی مثل قبل نیست، با ظهور ابزارهای AI حالا حتی اگه تجربه برنامه‌نویسی نداشته باشیم هم...](https://t.me/Linuxor/6864) — `22:59 IRST` / `19:29 UTC`
-  > واقعیتش اینه که الان دیگه برنامه‌نویسی مثل قبل نیست، با ظهور ابزارهای AI حالا حتی اگه تجربه برنامه‌نویسی نداشته باشیم هم می‌تونیم با کمک هوش مصنوعی ایده‌هامون رو به پروژه‌های واقعی تبدیل کنیم، فقط کافیه بدونیم چطور درست از این ابزارها استفاده کنیم
+جزییات بیشتر با امیر گیتی، عضو تحریریه ایران‌اینترنشنال
+...
 
-برای همین، بهتره استفاده از ...
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [میسترال (هوش مصنوعی فرانسوی) در پی بن کردن اکانت کلاد دانشمندان Mistral Discovery رو معرفی کرده؛ یک تیم تحقیقاتی جدید با...](https://t.me/Linuxor/6863) — `22:44 IRST` / `19:14 UTC`
-  > میسترال (هوش مصنوعی فرانسوی) در پی بن کردن اکانت کلاد دانشمندان Mistral Discovery رو معرفی کرده؛ یک تیم تحقیقاتی جدید با هدف ساخت هوش مصنوعی برای شتاب دادن به پیشرفت علم. ایده اصلی اینه که دسترسی به پیشرفته‌ترین مدل‌های هوش مصنوعی نباید در اختیار چند شرکت محدود باشه و محققان س...
+  ![Media](../media/2026-12-23/3cde81d1354cb97a.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در اقامتگاه مارالاگ...](https://t.me/VahidOnline/79548) — `03:27 IRST` / `23:57 UTC`
+  > دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در اقامتگاه مارالاگو در فلوریدا اعلام کرد که درباره ایران «هیچ برنامه فوری‌ای در کار نیست» و آمریکا «به دنبال هیچ اقدام فوری نیست».
 
-  ![Media](../media/2026-12-22/f8f1a3cde572790d.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [جریمه ۱ میلیارد دلاری گوگل؛ مدارس بالاخره می‌تونن AI رو تو سرچ خاموش کنن!](https://t.me/M4tinBeigi/813) — `22:42 IRST` / `19:12 UTC`
-  > جریمه ۱ میلیارد دلاری گوگل؛ مدارس بالاخره می‌تونن AI رو تو سرچ خاموش کنن!
+او با توصیف شرایط داخلی ایران گفت: «ایران د...
 
-گوگل بعد از توافق پیشنهادی با کمیسیون تجارت فدرال آمریکا (FTC) قبول کرد ۱ میلیارد دلار جریمه بده و به مدارس و والدین اجازه بده قابلیت‌های هوش مصنوعی رو توی گوگل سرچ خاموش کنن.
+  ![Media](../media/2026-12-23/b60f0cc8af828187.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ادی آیزنکوت، نخست‌وزیر اسرائیل، دونالد ترامپ، رییس‌جمهوری آمریکا، را «بهترین دوست اسرائیل» خواند و از نقش او در تامین ام...](https://t.me/IranintlTV/372682) — `03:26 IRST` / `23:56 UTC`
+  > ادی آیزنکوت، نخست‌وزیر اسرائیل، دونالد ترامپ، رییس‌جمهوری آمریکا، را «بهترین دوست اسرائیل» خواند و از نقش او در تامین امنیت و رفاه این کشور قدردانی کرد.
 
-ماجرا از اونجا شروع شد که...
+آیزنکوت گفت‌وگوی خود با ترامپ را «بسیار خوب» دانست و ابراز امیدواری کرد همکاری دو کشور به ساختن آینده‌ای بهتر برای مردم آمر...
 
-  ![Media](../media/2026-12-22/27c757661f04ccfd.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [«رویداد»، مرور آخرین تحولات جهان در یک دقیقه](https://t.me/IranintlTV/372657) — `22:37 IRST` / `19:07 UTC`
-  > «رویداد»، مرور آخرین تحولات جهان در یک دقیقه
- @iranintltv
+  ![Media](../media/2026-12-23/edadeeaf59ebabc0.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سفارت مجازی آمریکا در تهران با صدور هشدار امنیتی تازه، از شهروندان آمریکایی خواست فورا ایران را ترک کنند. احتمال تشدید د...](https://t.me/IranintlTV/372681) — `03:24 IRST` / `23:54 UTC`
+  > سفارت مجازی آمریکا در تهران با صدور هشدار امنیتی تازه، از شهروندان آمریکایی خواست فورا ایران را ترک کنند. احتمال تشدید درگیری‌ها، حملات حوثی‌ها، لغو پروازها و بسته شدن حریم هوایی از دلایل این هشدار اعلام شده است.
 
-  ![Media](../media/2026-12-22/f9a3c50643e4c033.jpg)
-- **`@VahidOnline (وحید آنلاین)`** [بخشی از مطلب آکسیوس، ترجمه ماشین:](https://t.me/VahidOnline/79545) — `22:31 IRST` / `19:01 UTC`
-  > بخشی از مطلب آکسیوس، ترجمه ماشین:
+جزییات بیشتر با نیلوفر منصوری، خبرنگار ایران‌اینترنشنال
+ @irani...
 
- ▪️ ترامپ گفت معتقد است آیزنکوت هم با وجود برخی تفاوت‌ها در رویکردش با نتانیاهو، در قبال ایران موضع سخت‌گیرانه‌ای اتخاذ خواهد کرد.
+  ![Media](../media/2026-12-23/76e4a07566b05807.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، شامگاه یکم دی به وقت محلی در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، پس از...](https://t.me/IranintlTV/372680) — `03:20 IRST` / `23:50 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، شامگاه یکم دی به وقت محلی در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، پس از دیدار دو طرف تاکید کرد آمریکا اکنون در قبال جمهوری اسلامی در موقعیت بسیار قدرتمندی قرار دارد و افزود: «ما هیچ برنامه فوری نداریم. خواهیم دید چه می‌شود.»
 
- ▪️ آیزنکوت برخلاف نتانیاهو، موافق ورود به جنگ با هدف سرنگونی رژیم ایران نیست. او در عوض می‌خواهد بر جلوگیری ا...
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر](https://t.me/IranintlTV/372656) — `22:29 IRST` / `18:59 UTC`
-  > جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
+تر...
 
-چشم‌انداز با مهدی مهدوی‌آزاد
-
-کامل این برنامه در یوتیوب ایران‌اینترنشنال:
-
- https://youtu.be/kipFSrUUzRg 
- @iranintltv
-
-  ![Media](../media/2026-12-22/1fa6d83e6060e617.jpg)
+  ![Media](../media/2026-12-23/ffa7b27596ecbfb3.jpg)
 
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [ترامپ ساعاتی پیش از دیدار با آیزنکوت: به تمام کردن کار ایران نزدیکم](https://www.bbc.co.uk/persian/live/cmlyyvwgre84t?at_medium=RSS&at_campaign=rss) — `00:48 IRST` / `21:18 UTC`
+- **`بی‌بی‌سی فارسی`** [ترامپ در دیدار با آیزنکوت: برنامه فوری برای اقدام علیه ایران نداریم](https://www.bbc.co.uk/persian/live/cq7449vvddm8t?at_medium=RSS&at_campaign=rss) — `05:31 IRST` / `02:01 UTC`
+  > دونالد ترامپ با گادی آیزنکوت در فلوریدا دیدار کرد و به خبرنگاران گفت فعلا برنامه‌ای برای اقدام علیه ایران ندارد اما از نظر او ایران باید عملا تسلیم شود. یک سخنگوی سازمان ملل متحد می‌گوید خورخه موریرا دا سیلوا، مدیر اجرایی دفتر خدمات پروژه‌های این سازمان در ایران با عباس عراقچی...
+
+  ![Media](../media/2026-12-23/faa3355306862abb.jpg)
+- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ ترامپ با انتقاد از دموکرات‌ها: به تمام کردن کار ایران نزدیکم](https://www.bbc.co.uk/persian/live/cmlyyvwgre84t?at_medium=RSS&at_campaign=rss) — `05:31 IRST` / `02:01 UTC`
   > ساعاتی پیش از ملاقات گادی آیزنکوت با دونالد ترامپ درباره ایران در فلوریدا، رئیس‌جمهور آمریکا بار دیگر با انتقاد از دموکرات‌ها و مخالفانش گفت هیچ‌وقت نگفته بود که ایران به آسانی ونزوئلاست هرچند که به «تمام کردن» کار ایران نزدیک است. در همین حال، وزارت خارجه ایران در بیانیه‌‌ای ...
+
+  ![Media](../media/2026-12-23/1e88aba5f1d3b4d3.jpg)
+- **`ایران اینترنشنال`** [اعتراض به توهین شهردار سنندج به یک کارگر؛ شورای شهر از آغاز روند استیضاح شهردار خبر داد](https://www.iranintl.com/202612230894) — `04:32 IRST` / `01:02 UTC`
+  > در پی تجمع اعتراضی شماری از شهروندان سنندج علیه توهین شهردار این شهر به یک کارگر شهرداری و خانواده‌اش، رییس شورای شهر از آغاز روند استیضاح شهردار خبر داد. شهردار سنندج نیز با حضور در منزل این کارگر، از او و خانواده‌اش عذرخواهی کرد.
+
+  ![Media](../media/2026-12-23/96dd31f6af4479e7.jpg)
+- **`یورونیوز فارسی`** [بازار مسکن در کانادا؛ خرید خانه یا اجاره‌نشینی، کدام به‌صرفه‌تر است؟](https://parsi.euronews.com/2026/12/23/canada-housing-market-buying-a-home-vs-renting-which-is-more-cost-effective) — `04:28 IRST` / `00:58 UTC`
+  > هزینه مسکن بزرگ‌ترین بخش از هزینه‌های ماهیانه ساکنان کاناداست و بسیاری حتی بیش از نیمی از درآمد ماهیانه خود را به آن اختصاص می‌دهند. این هزینه عمدتا به معنای پرداخت اجاره‌بها یا اقساط وام مسکن است. اگرچه خانه‌دار شدن از دیرباز بخشی از رویای کانادایی است، اما آیا مردم هنوز هم ب...
+- **`ایران اینترنشنال`** [ترامپ پس از ملاقات با آیزنکوت: برنامه‌ای فوری در قبال ایران نداریم](https://www.iranintl.com/202612238184) — `04:00 IRST` / `00:30 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، پس از نخستین دیدارش با گادی آیزنکوت، نخست‌وزیر اسرائیل، گفت واشینگتن برنامه‌ای فوری در قبال ایران ندارد، اما به جمهوری اسلامی هشدار داد رفتار خود را تغییر دهد. او تاکید کرد دو کشور در جلوگیری از دستیابی تهران به سلاح هسته‌ای اتفاق نظر دارند.
+
+  ![Media](../media/2026-12-23/d369c5d3fc3ea225.jpg)
+- **`بی‌بی‌سی فارسی`** [ترامپ توافق برای فروش ساختمان تاریخی صلیب سرخ به بنیاد کتابخانه خود را تأیید کرد](https://www.bbc.com/persian/articles/cqgmmgn3nx00o?at_medium=RSS&at_campaign=rss) — `03:57 IRST` / `00:27 UTC`
+  > منتقدان می‌گویند قیمت ۲۵ میلیون دلاری کسری از ارزش دفتر مرکزی صلیب سرخ است، در حالی که دولت ترامپ می‌گوید از قانون پیروی کرده است.
+
+  ![Media](../media/2026-12-23/9e7bda39438d58a5.jpg)
+- **`ایران اینترنشنال`** [گتوزو پس از قهرمانی لاتزیو در سوپرجام ایتالیا: در دوران بازی هم می‌گفتند نمی‌توانم](https://www.iranintl.com/202612229595) — `03:06 IRST` / `23:36 UTC`
+  > جنارو گتوزو پس از قهرمانی لاتزیو در سوپرجام ایتالیا گفت: «قدرت این تیم در ذهنیتش است. امیدوارم این قهرمانی ما را تغییر ندهد. از بازیکنانم برای آنچه به من می‌دهند، تشکر می‌کنم؛ از این شب لذت می‌بریم، اما راه زیادی مانده است.»
+- **`ایران اینترنشنال`** [نیویورک‌تایمز: جمهوری اسلامی از تراشه‌های انویدیا برای حمله به نیروهای آمریکا استفاده کرد](https://www.iranintl.com/202612225296) — `03:02 IRST` / `23:32 UTC`
+  > نیویورک‌تایمز به نقل از مقام‌های دفاعی آمریکا و متحدان این کشور گزارش داد نهادهای اطلاعاتی ایالات متحده تراشه‌های شرکت آمریکایی انویدیا را در پهپادهای جمهوری اسلامی که برای حمله به نیروهای آمریکایی در خاورمیانه به کار گرفته شدند، پیدا کردند.
+- **`ایران اینترنشنال`** [بارسلونا برای انتقال قطعی آرائوخو به لیورپول ۵۵ میلیون یورو می‌خواهد](https://www.iranintl.com/202612228774) — `02:26 IRST` / `22:56 UTC`
+  > مارکا گزارش داده که بارسلونا قصد ندارد مبلغ ۵۵ میلیون یورویی بند خرید رونالد آرائوخو در قرارداد قرضی او با لیورپول را کاهش دهد. این باشگاه بر رقم توافق‌شده میان دو طرف پافشاری می‌کند و حاضر به مذاکره مجدد نیست.
+- **`ایران اینترنشنال`** [علیرضا بیرانوند: هنوز در دوره آموزشی‌ هستم، اما سربازی‌ام تمام شده](https://www.iranintl.com/202612229609) — `01:49 IRST` / `22:19 UTC`
+  > علیرضا بیرانوند، دروازه‌بان تراکتور، در گفتگویی با صداوسیما جمهوری اسلامی گفت که دوران سربازی‌اش به پایان رسیده و به‌زودی به تراکتور بازمی‌گردد: «اگر می‌خواهند درباره رکورد سریع‌ترین سربازی صحبت کنند، باید تیتر بزنند یک سرباز، مرد سال فوتبال آسیا شد.»
+- **`ایران اینترنشنال`** [اینتر ۱-۲ لاتزیو؛ سوپرجام ایتالیا؛ نخستین قهرمانی فصل برای گتوزو](https://www.iranintl.com/202612221340) — `01:37 IRST` / `22:07 UTC`
+  > تیم فوتبال لاتزیو در فینال سوپرجام ایتالیا با نتیجه ۲ بر یک اینتر را شکست داد و نخستین جام فصل را به دست آورد. گوستاو ایساکسن در دقایق ۲۹ و ۵۶ هر دو گل‌های لاتزیو را به ثمر رساند. جد اسپنس هم در دقیقه ۷۶ تک‌گل اینتر را وارد دروازه لاتزیو کرد.
+- **`ایران اینترنشنال`** [غلامحسین پیروانی: در حال شیمی‌درمانی‌ام؛ مطمئنم خوب می‌شوم](https://www.iranintl.com/202612220136) — `00:43 IRST` / `21:13 UTC`
+  > غلامحسین پیروانی، سرمربی پیشین تیم‌های فوتبال برق و فجرسپاسی، در گفتگویی با فوتبال ۳۶۰ درباره وضعیت سلامتی خود گفت: «مشکلی برای کبدم پیش آمد. از زحمات دکتر تواضع، تشکر می‌کنم. الان در حال شیمی‌درمانی‌ام و مطمئنم خوب می‌شوم و این لکه پاک می‌شود. در هر صورت، توکلم به خداست.»
 - **`بی‌بی‌سی فارسی`** [کریسمس به روایت خانواده‌های سلطنتی اروپا؛ تصاویر کارت‌های تبریک امسال](https://www.bbc.com/persian/articles/c6877gnl2exvo?at_medium=RSS&at_campaign=rss) — `00:37 IRST` / `21:07 UTC`
   > در مجموعه کارت‌های تبریک کریسمس امسال خانواده‌های سلطنتی، از دستبندهای دوستی و حیوانات خانگی گرفته تا حال‌وهوایی شبیه داستان‌های جنایی تاریک اسکاندیناوی دیده می‌شود.
-
-  ![Media](../media/2026-12-22/3652deeecbe18715.jpg)
-- **`یورونیوز فارسی`** [اسپیس‌اکس برای نخستین‌بار بالاترین مرحله و بوستر «استارشیپ» را همزمان به‌دام انداخت](https://parsi.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster) — `00:11 IRST` / `20:41 UTC`
-  > «امروز برای نخستین بار در تاریخ، یک موشک مداری به‌طور کامل بازیابی شده است!!» ایلان ماسک، مدیرعامل اسپیس‌ایکس، سه‌شنبه در پستی در ایکس نوشت و تیم «باورنکردنی» خود را تبریک گفت.
+- **`یورونیوز فارسی`** [اسپیس‌اکس برای نخستین‌بار مرحله‌ بالایی و بوستر «استارشیپ» را همزمان بازیابی کرد](https://parsi.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster) — `00:11 IRST` / `20:41 UTC`
+  > «امروز برای نخستین بار در تاریخ، یک موشک مداری به‌طور کامل بازیابی شده است!!» ایلان ماسک، مدیرعامل اسپیس‌اکس، سه‌شنبه در پستی در ایکس نوشت و تیم «باورنکردنی» خود را تبریک گفت.
 - **`ایران اینترنشنال`** [برای اولین بار هر دو مرحله موشک استارشیپ در یک ماموریت به‌طور کامل بازیابی شد](https://www.iranintl.com/202612224518) — `23:43 IRST` / `20:13 UTC`
   > شرکت اسپیس‌ایکس برای نخستین بار موفق شد هر دو مرحله موشک غول‌پیکر استارشیپ را در جریان یک ماموریت فضایی بازیابی کند. این دستاورد تاریخی، گامی مهم در مسیر تحقق هدف ایلان ماسک برای استفاده مجدد از تمامی اجزای اصلی موشک‌های فضایی و کاهش چشمگیر هزینه‌های پرتاب‌ محسوب می‌شود.
-
-  ![Media](../media/2026-12-22/5bf97ac142802a96.jpg)
 - **`ایران اینترنشنال`** [خطای محاسباتی تهران؛ آیا آیزنکوت به دکترین بنت بازمی‌گردد؟](https://www.iranintl.com/202612226232) — `23:32 IRST` / `20:02 UTC`
   > دو عملیات اخیر در تهران و عراق، هم‌زمان با تداوم محاصره دریایی و کاهش کارایی اهرم تنگه هرمز، می‌تواند نشانه آغاز مرحله‌ای متفاوت از مواجهه با جمهوری اسلامی باشد.
-
-  ![Media](../media/2026-12-22/fba7dab36618026a.jpg)
-- **`ایران اینترنشنال`** [«قتل با قصد احتمالی»؛ دادگاهی در آرژانتین، پزشکان مارادونا را در مرگ اسطوره، مجرم شناخت](https://www.iranintl.com/202612228072) — `23:28 IRST` / `19:58 UTC`
-  > بی‌بی‌سی گزارش داد که دادگاهی در آرژانتین شش عضو تیم پزشکی دیه‌گو مارادونا، اسطوره فوتبال آرژانتین را به‌دلیل نقش داشتن در مرگ او در سال ۲۰۲۰ مجرم شناخت و آن‌ها را به سه تا ۱۰ سال حبس محکوم کرد. سه متهم اصلی به اتهام قتل با «قصد احتمالی» مجرم شناخته شدند.
-
-  ![Media](../media/2026-12-22/4da6bf6ce87afe53.jpg)
 - **`یورونیوز فارسی`** [شست‌وشوی مغزی هوش مصنوعی؛ یک پژوهشگر: سایت‌های وابسته به کرملین چت‌بات‌ها را گمراه می‌کنند](https://parsi.euronews.com/2026/12/22/ai-brainwashing-kremlin-affiliated-sites-mislead-chatbots-researcher-says) — `22:55 IRST` / `19:25 UTC`
   > پاول گوروف، مدیر پروژه تحقیقاتی «دوزیمتر» در گفت‌وگو با یورونیوز فاش کرد که متن مکالمه ساختگی میان ماکرون و برنام از طریق رسانه‌های همسو با مسکو و شبکه‌ای موسوم به «پراودا» به پایگاه داده چت‌بات‌ها تزریق شده است.
-- **`ایران اینترنشنال`** [معاون وزیر علوم: از هر سه مهاجر علمی ایران، یک نفر استاد دانشگاه بوده است](https://www.iranintl.com/202612220581) — `22:40 IRST` / `19:10 UTC`
-  > هم‌زمان با تداوم بحران‌های اقتصادی و اجتماعی در ایران و تشدید فشارهای معیشتی و امنیتی بر دانشگاهیان، مهدی ابطحی، معاون پژوهشی وزارت علوم، اعلام کرد یک‌سوم از ۲۰ هزار نیروی علمی که طی دو دهه گذشته از ایران مهاجرت کرده‌اند، استاد دانشگاه بوده‌اند.
-
-  ![Media](../media/2026-12-22/945dea56c17be14a.jpg)
 - **`یورونیوز فارسی`** [رزمایش ارتش آمریکا در نزدیکی خلیج گوانتانامو؛ مارکو روبیو: کوبا کشوری ورشکسته است و باید تغییر کند](https://parsi.euronews.com/2026/12/22/s-military-exercises-near-guantanamo-bay-marco-rubio-cuba-is-a-bankrupt-country) — `22:30 IRST` / `19:00 UTC`
   > ارتش آمریکا اعلام کرد که در نزدیکی خلیج گوانتانامو در کوبا رزمایش‌های دریایی و آبی‌ـ‌خاکی برگزار می‌کند. این تحرکات نظامی در شرایطی انجام می‌شود که دولت دونالد ترامپ فشارها بر دولت کمونیستی هاوانا را افزایش داده و احتمال اقدام نظامی علیه این جزیره نیز مطرح شده است.
-- **`دویچه‌وله فارسی`** [بسنت: ایران که برق خانه‌ها را نمی‌تواند تامین کند جهان را تهدید می‌کند](https://www.dw.com/fa-ir/بسنت-ایران-که-برق-خانه‌ها-را-نمی‌تواند-تامین-کند-جهان-را-تهدید-می‌کند/live-80273414?maca=per-rss-per-all-1491-xml-mrss) — `22:17 IRST` / `18:47 UTC`
-  > اسکات بسنت، وزیر خزانه‌داری آمریکا، در پیامی طعنه‌آمیز تعطیلی‌ها در ایران به دلیل کمبود انرژی را به سخره گرفت و نوشت: «تعطیلات بر رژیم ایران مبارک باد!». او نوشت که جمهوری اسلامی راه برون‌رفتی ندارد
+- **`دویچه‌وله فارسی`** [ترامپ: به تمام کردن کار ایران بسیار نزدیک هستم](https://www.dw.com/fa-ir/ترامپ-به-تمام-کردن-کار-ایران-بسیار-نزدیک-هستم/live-80273414?maca=per-rss-per-all-1491-xml-mrss) — `22:17 IRST` / `18:47 UTC`
+  > ‏رئیس‌جمهور آمریکا در آستانه دیدار با گادی آیزنکوت، نخست‌وزیر جدید اسرائيل در فلوریدا ببا انتقاد از دموکرات‌ها و مخالفان خود نوشت، هیچ‌وقت نگفته است که به دست آوردن هدفش در مورد ایران به آسانی ونزوئلاست.
 - **`یورونیوز فارسی`** [پزشک شخصی مارادونا به اتهام نقش داشتن در مرگ او به ۱۰ سال زندان محکوم شد](https://parsi.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison-for-role-in-his-death) — `22:16 IRST` / `18:46 UTC`
   > دادگاهی در آرژانتین شش نفر از اعضای تیم پزشکی دیه‌گو مارادونا را به دلیل نقش آن‌ها در مرگ اسطوره فوتبال این کشور در سال ۲۰۲۰ به مجازات زندان محکوم کرد. سنگین‌ترین حکم، ۱۰ سال حبس برای پزشک شخصی اوست.
-- **`ایران اینترنشنال`** [ترامپ در آستانه دیدار با آیزنکوت: تغییر رژیم در ایران دشوار است](https://www.iranintl.com/202612221227) — `22:13 IRST` / `18:43 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، در آستانه اولین دیدارش با گادی آیزنکوت، نخست‌وزیر اسرائیل، تغییر حکومت در ایران را دشوار خواند و گفت با وجود تفاوت‌هایی در رویکرد آیزنکوت و بنیامین نتانیاهو در قبال جمهوری اسلامی، انتظار دارد آیزنکوت هم موضعی سخت‌گیرانه‌ در برابر تهران اتخاذ کند.
-
-  ![Media](../media/2026-12-22/bfe88257205fe8d5.jpg)
-- **`دویچه‌وله فارسی`** [حمله آمریکا در ذی‌قار؛ "کتائب حزب‌الله" و آینده شبکه نیابتی ایران](https://www.dw.com/fa-ir/حمله-آمریکا-در-ذی‌قار؛-کتائب-حزب‌الله-و-آینده-شبکه-نیابتی-ایران/a-80281662?maca=per-rss-per-all-1491-xml-mrss) — `22:09 IRST` / `18:39 UTC`
-  > کشته شدن سه ایرانی و یک عضو "کتائب حزب‌الله" در حمله پهپادی آمریکا در ذی‌قار، تنش تهران، بغداد و واشنگتن را تشدید کرد. جایگاه این گروه در عراق چیست و آینده شبکه نیابتی ایران به کدام سو می‌رود؟
-- **`رادیو فردا`** [ترامپ: ایران برای بقای خود می‌جنگد؛ «به پایان دادن به کار ایران نزدیک شده‌ام»](https://www.radiofarda.com/a/trump-iran-fighting-for-survival-nearing-end-conflict/33925944.html) — `21:41 IRST` / `18:11 UTC`
-  > ترامپ در واکنش به گزارش نیویورک‌تایمز گفت ایران «برای بقای خود می‌جنگد» اما آمریکا «اصلاً در حال جنگیدن نیست». او همچنین افزود به «پایان دادن به کار ایران» بسیار نزدیک شده است.
-- **`ایران اینترنشنال`** [بختیاری‌زاده: ملوان با وجود نتایج اخیر، در خانه تیم خطرناکی است](https://www.iranintl.com/202612226347) — `21:34 IRST` / `18:04 UTC`
-  > سهراب بختیاری‌زاده، سرمربی استقلال، ملوان را با وجود نتایج ضعیف هفته‌های اخیر، در دیدارهای خانگی حریفی خطرناک دانست و گفت تیمش برای کسب سه امتیاز به میدان می‌رود.
-- **`ایران اینترنشنال`** [تناقض‌گویی و تهدید به انتقام جمهوری اسلامی؛ سپاه هر ۴ کشته در عراق را ایرانی معرفی کرد](https://www.iranintl.com/202612224881) — `21:28 IRST` / `17:58 UTC`
-  > سپاه پاسداران در تناقض با بیانیه وزارت خارجه جمهوری اسلامی، هر چهار کشته حمله پهپادی به خودرویی در استان ذی‌قار عراق را «زائران ایرانی» خواند و آمریکا را به پاسخی «قاطع و سخت» تهدید کرد.
-- **`ایران اینترنشنال`** [فایننشال‌تایمز: محور مقاومت در حال فروپاشی است اما واپسین نفس‌هایش خشونت‌بار خواهد بود](https://www.iranintl.com/202612225002) — `21:13 IRST` / `17:43 UTC`
-  > روزنامه فایننشال‌تایمز در تحلیلی درباره کاهش نفوذ جمهوری اسلامی در داخل و خارج از ایران نوشت دولت‌های عراق و لبنان هم‌زمان به مقابله با گروه‌های مسلح وابسته به تهران برخاسته‌اند و پروژه منطقه‌ای جمهوری اسلامی در حال فرسوده شدن است، اما واپسین نفس‌های آن با خشونت همراه خواهد بود.
-- **`یورونیوز فارسی`** [سوگ خانواده‌های داغدار دی‌ماه و یلدای بی‌فرزند؛ مادر سیاوش: به کین سیاوش دل‌ آکنده‌ام](https://parsi.euronews.com/2026/12/22/iran-yalda-mourning-families-dey-siavash-mother) — `21:05 IRST` / `17:35 UTC`
-  > یلدا، بلندترین شب سال، جشنی کهن در میان ایرانیان است که وعده پیروزی نور بر تاریکی را می‌دهد؛ در یلدای امسال شماری از خانواده‌ کشته‌شدگان دی‌ماه ۱۴۰۴ بر مزار عزیزان خود حاضر شدند تا یادشان را در بلندترین شب سال گرامی بدارند.
-- **`یورونیوز فارسی`** [تصاویر هوایی؛ شهر ساحلی سان‌وینسنته پس از رانش‌های مرگبار زیر گل‌ولای مدفون شد](https://parsi.euronews.com/video/2026/12/22/aerial-footage-shows-an-ecuadorian-town-buried-in-mud-following-deadly-landslides) — `21:00 IRST` / `17:30 UTC`
-  > رانش‌های گل‌ولای در سان ویسنته، اکوادور، ۱۹ نفر را کشت، خانه‌ها را زیر آوار دفن کرد و یک نفر را مفقود کرد؛ ساکنان و نیروهای امدادی در وضعیت اضطراری می‌جنگند.
-- **`ایران اینترنشنال`** [معاون وزارت علوم: استادان دانشگاه یک‌سوم مهاجران علمی را تشکیل داده‌اند](https://www.iranintl.com/202612226936-2) — `20:59 IRST` / `17:29 UTC`
-  > مهدی ابطحی، معاون پژوهشی وزارت علوم گفت: «با استناد به داده‌های مهاجرت نیروی انسانی علمی از سال ۲۰۰۶ تاکنون، یک‌سوم از ۲۰ هزار مهاجر علمی کشور، استادان دانشگاه بوده‌اند و از این رو به‌روزرسانی تجهیزات پژوهشی و گسترش دوره‌های پسادکتری برای حفظ این سرمایه‌ها ضروری است.»
 
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`Reuters Wire`** [IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5) — `00:30 IRST` / `21:00 UTC`
-  > IMF approves $1.6 billion for Ukraine as Russian attacks strain economy    Reuters
-- **`Reuters Wire`** [Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5) — `23:03 IRST` / `19:33 UTC`
-  > Anthropic AI agents lied, cheated more than company knew, independent evaluator says    Reuters
-- **`Reuters Wire`** [EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5) — `23:01 IRST` / `19:31 UTC`
-  > EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says    Reuters
-- **`Reuters Wire`** [Latest landslide in southern Peru kills at least 23 people - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5) — `22:49 IRST` / `19:19 UTC`
-  > Latest landslide in southern Peru kills at least 23 people    Reuters
-- **`AP News Wire`** [Georgia judge overturns victory of Democratic state House candidate after eligibility challenge - AP News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5) — `22:24 IRST` / `18:54 UTC`
+- **`Reuters Wire`** [IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5) — `04:15 IRST` / `00:45 UTC`
+  > IMF warns on Ukraine debt despite $1.6 billion funding as war drags on    Reuters
+- **`Reuters Wire`** [Court orders US to reconsider Washington, DC, flight award to Alaska Airlines - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHZtZXI2Q0pCM3dpT0c1dTlQdkVrV1U0UXdobzB2bzQzckU5QTB4Q293YXhiQkJwZzFXNTRiRGRJTEFTVHRWN2ROS0x3cm4tbVVkcTR2X3ByTlk0NllSc05DbjVFVThidE85WXRMVUR5aVpQTkIxWWZZeHhrMzJmLVpqVW1kVU1Pd3JUTGIwUTJaMldOLWM2SzJhZ2dGV2hteGRMVTJucTBEcFZDeTU0OGxhWE9fcG5zNGVpYTlYWjJ4YzlDbHc?oc=5) — `02:45 IRST` / `23:15 UTC`
+  > Court orders US to reconsider Washington, DC, flight award to Alaska Airlines    Reuters
+- **`Reuters Wire`** [US court finds FBI violated domestic surveillance rules - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDU0Vk9BMTRLY3V5MjRfX3dnTTdYZ3NQMlVNSHRzV1BmUVROQzhfSy15YTNjWWxKTzB2SEVEc2djcEZMQm5rWEVMY05fRXB0RzRKNVlGN0dzekxDVUtVa0EySWpqMzY2NmhnblhGY2djRUItZGFIbGZyVjNPcVBCd19aUnhpQkRGQ0l0MkV2NE1WMUJBRzAydjBHOVBkYWw0QTlWaFItb1Q0cGkz?oc=5) — `02:45 IRST` / `23:15 UTC`
+  > US court finds FBI violated domestic surveillance rules    Reuters
+- **`AP News Wire`** [European Union and the Netherlands push back on new US chip restrictions in latest trade dispute - AP News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5) — `02:32 IRST` / `23:02 UTC`
+  > European Union and the Netherlands push back on new US chip restrictions in latest trade dispute    AP News
+- **`AP News Wire`** [China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News](https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5) — `02:26 IRST` / `22:56 UTC`
+  > China warns of countermeasures if US proceeds with AI export controls passed by Congress    AP News
+- **`Reuters Wire`** [Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5) — `02:17 IRST` / `22:47 UTC`
+  > Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes    Reuters
+- **`Reuters Wire`** [Bitcoin rises 6% to $47,580 - Reuters](https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5) — `01:41 IRST` / `22:11 UTC`
+  > Bitcoin rises 6% to $47,580    Reuters
+- **`AP News Wire`** [Georgia judge overturns victory of Democratic state House candidate after eligibility challenge - AP News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5) — `00:52 IRST` / `21:22 UTC`
   > Georgia judge overturns victory of Democratic state House candidate after eligibility challenge    AP News
-- **`AP News Wire`** [Trump says his library foundation is buying Red Cross headquarters for White House expansion project - AP News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5) — `22:21 IRST` / `18:51 UTC`
-  > Trump says his library foundation is buying Red Cross headquarters for White House expansion project    AP News
-- **`Reuters Wire`** [S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5) — `22:17 IRST` / `18:47 UTC`
-  > S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny    Reuters
-- **`Reuters Wire`** [US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5) — `21:33 IRST` / `18:03 UTC`
-  > US consumer confidence falls in December as midterm elections euphoria fizzles    Reuters
-- **`Reuters Wire`** [Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5) — `21:11 IRST` / `17:41 UTC`
-  > Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say    Reuters
-- **`Reuters Wire`** [Man convicted of threatening King Charles' younger brother Andrew - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5) — `20:11 IRST` / `16:41 UTC`
-  > Man convicted of threatening King Charles' younger brother Andrew    Reuters
-- **`Reuters Wire`** [Italy's Conte plots return to power with opposition to Ukraine military aid - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW54SEp6S1dUVWhKNkdHZm0xem45cEJzUVltVW1pbVFCcmN4WjBHYzhsSFhCYTJONDRJaHJUdlpEWUFUcWo5NzJFWjBQNW1IUzY0QXNiQmRVekUwOTZoYXRxcFRiNjF6T1Zfd1BDbXlMTlpfOVhVb0lCV0ZLbzBqWnAzdnBYcDlTZHNsVTFDellneFRua29IcGJVcGVDOW1aT1lQYk1zZ0RkcmRkQjlsem1sXzhmM3lD?oc=5) — `19:43 IRST` / `16:13 UTC`
-  > Italy's Conte plots return to power with opposition to Ukraine military aid    Reuters
-- **`Reuters Wire`** [Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call - Reuters](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5) — `19:08 IRST` / `15:38 UTC`
-  > Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call    Reuters
+- **`Reuters Wire`** [Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5) — `00:36 IRST` / `21:06 UTC`
+  > Anthropic AI agents lied, cheated more than company knew, independent evaluator says    Reuters
+- **`Reuters Wire`** [Trump appoints Jarrod Agen as White House communications director - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5) — `00:17 IRST` / `20:47 UTC`
+  > Trump appoints Jarrod Agen as White House communications director    Reuters
+- **`Reuters Wire`** [Apple says security flaw exploited in 'extremely sophisticated attack' - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5) — `00:07 IRST` / `20:37 UTC`
+  > Apple says security flaw exploited in 'extremely sophisticated attack'    Reuters
+- **`Reuters Wire`** [Beirut blast indictment accuses former PM Diab, over 50 officials of murder - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJNRzdIOWpJTUNBZHg4ZlVVazNEaTI0MU5POFNIUjN1S3ZnNzZ5Wl9nbHdMOVM0N1FMSUdDMEFwbGNDckRXYnJHRkUzdlZfMmZRVTZSbWdSMVNXUTJWQXRZcUY3UFg5XzR1N1RjZDA0MFN5UDViV0VBVEpIbWdzMFR3Z3NRS2RXNUI1ajFxR0pVdmxJdUZsMU1nbEctbDNRSy1Lbm9CV2ZBNnlfMDFB?oc=5) — `23:59 IRST` / `20:29 UTC`
+  > Beirut blast indictment accuses former PM Diab, over 50 officials of murder    Reuters
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
-- **`Hacker News`** [Blood – Programming Language](https://github.com/anomalyco/blood) — `00:07 IRST` / `20:37 UTC`
-  > Article URL: https://github.com/anomalyco/blood 
- Comments URL: https://news.ycombinator.com/item?id=51013015 
+- **`Hacker News`** [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) — `03:58 IRST` / `00:28 UTC`
+  > On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archiv...
+- **`Hacker News`** [letting go of an identity](https://jaronpate.com/writing/2026/letting-go) — `03:52 IRST` / `00:22 UTC`
+  > Article URL: https://jaronpate.com/writing/2026/letting-go 
+ Comments URL: https://news.ycombinator.com/item?id=51016339 
+ Points: 56 
+ # Comments: 39
+- **`Hacker News`** [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf) — `03:46 IRST` / `00:16 UTC`
+  > Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf 
+ Comments URL: https://news.ycombinator.com/item?id=51016262 
+ Points: 17 
+ # Comments: 11
+- **`Hacker News`** [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/) — `03:38 IRST` / `00:08 UTC`
+  > Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ 
+ Comments URL: https://news.ycombinator.com/item?id=51016173 
  Points: 47 
- # Comments: 12
-- **`Hacker News`** [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — `00:03 IRST` / `20:33 UTC`
-  > Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ 
- Comments URL: https://news.ycombinator.com/item?id=51012951 
- Points: 75 
- # Comments: 19
-- **`Hacker News`** [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) — `00:00 IRST` / `20:30 UTC`
-  > Article URL: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/ 
- Comments URL: https://news.ycombinator.com/item?id=51012902 
- Points: 23 
- # Comments: 1
-- **`Hacker News`** [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes) — `23:26 IRST` / `19:56 UTC`
-  > Article URL: https://github.com/anthropics/crypto-notes 
- Comments URL: https://news.ycombinator.com/item?id=51012335 
- Points: 57 
- # Comments: 19
-- **`Hacker News`** [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) — `23:17 IRST` / `19:47 UTC`
-  > Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ 
- Comments URL: https://news.ycombinator.com/item?id=51012173 
- Points: 19 
  # Comments: 2
-- **`Hacker News`** [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — `23:16 IRST` / `19:46 UTC`
-  > https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) 
-
- Comments URL: https://news.ycombinator.com/item?id=51012156 
- Points: 375 
- # Commen...
-- **`Hacker News`** [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone) — `22:28 IRST` / `18:58 UTC`
-  > Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https:/...
-- **`Hacker News`** [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) — `21:43 IRST` / `18:13 UTC`
-  > It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've...
-- **`Hacker News`** [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) — `21:30 IRST` / `18:00 UTC`
-  > Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era ...
-- **`Hacker News`** [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk) — `21:17 IRST` / `17:47 UTC`
-  > Article URL: https://www.designshippers.com/apple/#walk 
- Comments URL: https://news.ycombinator.com/item?id=51010356 
- Points: 37 
- # Comments: 5
+- **`Hacker News`** [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris) — `03:36 IRST` / `00:06 UTC`
+  > Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris 
+ Comments URL: https://news.ycombinator.com/item?id=51016158 
+ Points: 24 
+ # Comments: 2
+- **`Hacker News`** [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/) — `02:49 IRST` / `23:19 UTC`
+  > Article URL: https://www.cia.gov/legacy/museum/artifact/insectothopter/ 
+ Comments URL: https://news.ycombinator.com/item?id=51015578 
+ Points: 32 
+ # Comments: 10
+- **`Hacker News`** [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information) — `02:28 IRST` / `22:58 UTC`
+  > Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information 
+ Comments URL: https://news.ycombinator.com/item?id=51015316 
+ Points: 35 
+ # Comments: 8
+- **`Hacker News`** [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/) — `02:18 IRST` / `22:48 UTC`
+  > Article URL: https://tellviolet.com/ 
+ Comments URL: https://news.ycombinator.com/item?id=51015197 
+ Points: 72 
+ # Comments: 33
+- **`Hacker News`** [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) — `02:10 IRST` / `22:40 UTC`
+  > Article URL: https://openai.com/index/openai-safety-cases-update/ 
+ Comments URL: https://news.ycombinator.com/item?id=51015090 
+ Points: 47 
+ # Comments: 10
+- **`Hacker News`** [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730) — `02:06 IRST` / `22:36 UTC`
+  > Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 
+ Comments URL: https://news.ycombinator.com/item?id=51015022 
+ Points: 38 
+ # Comments: 4
 
 ---
 📂 [آرشیو ۳۰ دقیقه‌ای اخبار](../index.md) | 🌐 [مشاهده نسخه تحت وب سبک](../public/index.html)
