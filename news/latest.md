@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-25 02:52 IRST` | `2026-12-24 23:22 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-25 08:52 IRST` | `2026-12-25 05:22 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -20,249 +20,251 @@
   > عصمت‌الدوله در قرن 21    X
 - **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [عصمت‌الدوله در قرن 21 - X](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sN0NBTzU3cnJ5Nm5lRWJoaVRwcFNObjFyZ2NVSUI1WVctSEh3WFVxVHdyZVBtcVgyZkZkdEhFYnlid3poRE9RWTJrUk5KS3cySUFvNlhscXNxWTJPeks3dTl3SlFhMzNQZ3pWUg?oc=5) — `12:30 IRST` / `09:00 UTC`
   > عصمت‌الدوله در قرن 21    X
+- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [عصمت‌الدوله در قرن 21 - X](https://news.google.com/rss/articles/CBMibEFVX3lxTE50eUg5cUZkOGY2WTdnWlc2ZkZmMXdDVDFpQVVhdl8zd0NqSkN5V2RtTmZNbENrYUtmNlE0Zk9XNV9JYzY4WDlwRm1XbWp2X1dUVndqUmhIWVc0LWxRdnBLUEZTbUxjYU5wY2xNXw?oc=5) — `12:30 IRST` / `09:00 UTC`
+  > عصمت‌الدوله در قرن 21    X
 - **`@bookunt (بوکونت)`** [دوسش داشتم 😂 - X](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1Yi1OY2ZLTHptV0p5ZGlCSFNzNXRZb1VOSV8wUlJKWS15eHdKNzZES29HMXdCYWxEclRWTVdlZ0JWcjVrdC1FdVFwcDRSX3ZuQng1SUpVX2N3Mnhk?oc=5) — `21:51 IRST` / `18:21 UTC`
   > دوسش داشتم 😂    X
+- **`@MitraHejazipour (میترا حجازی‌پور)`** [📢 BREAKING: Two individuals linked to the Islamic Republic’s nuclear program have been killed near Asafabad, outside Tehran. (confirmed by state media) - X](https://news.google.com/rss/articles/CBMickFVX3lxTFBwWlpGU2dfc1dodGRUS29wSWxGOFVYeU5aSXY4ZGFGdFE3bUYxMGFVTWs5RVVrSll6RGctN3Q1Z0pkTlVvMGZLdWpNbWVEVnRITEw3ZTBOaUVSS1I5M3NrY28zRmJLRU9hU1JFLXYzVXpLdw?oc=5) — `16:47 IRST` / `13:17 UTC`
+  > 📢 BREAKING: Two individuals linked to the Islamic Republic’s nuclear program have been killed near Asafabad, outside Tehran. (confirmed by state media)    X
 - **`@MitraHejazipour (میترا حجازی‌پور)`** [Why is everyone wearing this ribbon? 🎗❤️ We wear the Lion and Sun ribbon to honor those who gave their lives for a free Iran and to stand with those still fighting for it. #lightwillprevail - X](https://news.google.com/rss/articles/CBMickFVX3lxTE5DOHhtYTZtRFlZY0dyYk84SGRxTWZOOXg0THNoR2ZFVzJUMFBoYUhaOXFXN0dBTTRsWFR3M3RoOVdKRXRkaHN5Zjd2TF9oUjRjbF9jODNMemctVWVGcGhYNnE2WW85QnJneWJkOTJLbHhBQQ?oc=5) — `13:13 IRST` / `09:43 UTC`
   > Why is everyone wearing this ribbon? 🎗❤️ We wear the Lion and Sun ribbon to honor those who gave their lives for a free Iran and to stand with those still fighting for it. #lightwillprevail    X
 - **`@MitraHejazipour (میترا حجازی‌پور)`** [Iranian girls are on another level. A whole other level.🔥🔥 - X](https://news.google.com/rss/articles/CBMickFVX3lxTFBNNXlOcmhLb0otTEV6STBZdlRfeXpJZ29QR19KeThmQWxXVFRZTS1HNFFOQVRYMVJuSkM1WW1kM1pEVDlwWHhBMTNSN3F5YmFUVk96Z2VxVVVrQnRlNnBkdGl6Nm5rS0dZWDV0X2kzRVR2UQ?oc=5) — `22:42 IRST` / `19:12 UTC`
   > Iranian girls are on another level. A whole other level.🔥🔥    X
 - **`@MitraHejazipour (میترا حجازی‌پور)`** [Iranian girls are on another level. A whole other level.🔥🔥 - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yeERuazBnQTAwQ1RLdFJja0ZkOVhEY200bU51VGVsZzZBTWNYenJ2V3k3UFlHYjJBeDlQMTVvUzV3NFpTLUpHZnJEOVQwSW9wYThhajZ5YmtnTUs5SzFBTFF4cWpWblU?oc=5) — `22:42 IRST` / `19:12 UTC`
   > Iranian girls are on another level. A whole other level.🔥🔥    X
-- **`@PahlaviComms (دفتر رسانه‌ای رضا پهلوی)`** ["Long live the Shah!" Carved into fresh snow in Isfahan, Iran. https://t.co/WpDOckJtUY - X](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HYWJ6M1ptU0dibXQwSVBCSlkxcUlqUXg5b0hhWmFSNkl3c2JWMldzWDRXUkNqZEluV1ZMeHlfay03MVVaaTBsODJ4aXNIRVh3N1lwNXEtWUtNTnpsT2xqMmw4UmlNcGFseUVsa2dR?oc=5) — `20:51 IRST` / `17:21 UTC`
-  > "Long live the Shah!" Carved into fresh snow in Isfahan, Iran. https://t.co/WpDOckJtUY    X
-- **`@MatinSenPai (متین سنپای (فناوری و دور زدن))`** [let's gooo - X](https://news.google.com/rss/articles/CBMibEFVX3lxTE9abGx0SUtyZDdlY1JOMkhuVzVpR05kQ2JNVHhPZW10Y2s4LTJlaWFSNlBNM0NybzhkYnpqdnZZZTJrQnV3SmhHQTVFamNRMFdJaUtHYWQ0Tllaa3NmR0hfYUg3Wk5QS2dVS09oeg?oc=5) — `15:09 IRST` / `11:39 UTC`
-  > let's gooo    X
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، پنجشنبه سوم دی در فلوریدا، در واکنش به گزارش نیویورک‌تایمز درباره استفاده جمهوری اسلام...](https://t.me/IranintlTV/372956) — `02:51 IRST` / `23:21 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، پنجشنبه سوم دی در فلوریدا، در واکنش به گزارش نیویورک‌تایمز درباره استفاده جمهوری اسلامی از تراشه‌های انویدیا در پهپادهایش گفت: «پس این تراشه‌ها چندان خوب نیستند، چون خسارت زیادی وارد نمی‌کنند.»
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [نظر شما درباره حجاب اجباری چیست؟](https://t.me/IranintlTV/372990) — `08:49 IRST` / `05:19 UTC`
+  > نظر شما درباره حجاب اجباری چیست؟
+در نظرسنجی پوشش، کار و وضع اقتصادی زنان شرکت کنید و نتیجه را همان لحظه ببینید.
 
-ترامپ افزود: «ایران در حال نابودی است. اگر از تر...
+  ![Media](../media/2026-12-25/33caf4ef498961a5.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [صفحه فارسی وزارت خارجه آمریکا، جمعه چهارم دی در شبکه ایکس نوشت رژیم ایران از حقیقت وحشت دارد و بازداشت و ضرب‌وشتم مهدی م...](https://t.me/IranintlTV/372989) — `08:48 IRST` / `05:18 UTC`
+  > صفحه فارسی وزارت خارجه آمریکا، جمعه چهارم دی در شبکه ایکس نوشت رژیم ایران از حقیقت وحشت دارد و بازداشت و ضرب‌وشتم مهدی محمودیان، فعال سیاسی در ایران، تا حد بستری شدن در بیمارستان «نشانه قدرت نیست، بزدلی است». 
 
-  ![Media](../media/2026-12-24/00dad1174bc12ed3.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | پنجشنبه ۳ دی](https://t.me/IranintlTV/372955) — `02:51 IRST` / `23:21 UTC`
-  > 🎧 نسخه صوتی اخبار شبانگاهی | پنجشنبه ۳ دی
- @iranintlTV
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علیرضا کیانی در قسمت ۲۵ برنامه‌ی «فریدون» به این نکته اشاره می‌کند که سپاه پاسداران تلاش داشت از تنگه‌ی هرمز به عنوان بر...](https://t.me/IranintlTV/372954) — `02:40 IRST` / `23:10 UTC`
-  > علیرضا کیانی در قسمت ۲۵ برنامه‌ی «فریدون» به این نکته اشاره می‌کند که سپاه پاسداران تلاش داشت از تنگه‌ی هرمز به عنوان برگ برنده استفاده کند ولی آمریکا با محاصره دریایی این برگ برنده را به یک تیغ برّنده علیه جمهوری اسلامی تبدیل کرده است.
+وزارت خارجه آمریکا افزود این اقدام در پی افشاگری محمودیان درباره ا...
+
+  ![Media](../media/2026-12-25/35fa563f805b1c81.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [رجب طیب اردوغان در سال ۲۰۲۶ کوشید جایگاه ترکیه را در معادلات امنیتی جهان تقویت کند؛ از میزبانی رهبران ناتو در آنکارا تا ...](https://t.me/IranintlTV/372988) — `08:28 IRST` / `04:58 UTC`
+  > رجب طیب اردوغان در سال ۲۰۲۶ کوشید جایگاه ترکیه را در معادلات امنیتی جهان تقویت کند؛ از میزبانی رهبران ناتو در آنکارا تا گسترش همکاری‌های نظامی با کشورهای خاورمیانه و جنوب آسیا.
+گزارشی از فرزیا ثابتی، خبرنگار ایران‌اینترنشنال 
  @iranintltv
 
-  ![Media](../media/2026-12-24/18d9c16092725164.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [علیرضا کیانی در قسمت ۲۵ برنامه‌ی «فریدون» بر این نکته تاکید می‌کند که سپاه پاسداران علی‌رغم تلاش برای تسلط بر وزارت اطلا...](https://t.me/IranintlTV/372953) — `02:36 IRST` / `23:06 UTC`
-  > علیرضا کیانی در قسمت ۲۵ برنامه‌ی «فریدون» بر این نکته تاکید می‌کند که سپاه پاسداران علی‌رغم تلاش برای تسلط بر وزارت اطلاعات، دچار ضعف سیستماتیک است و این ضعف خود را در دو جنگ اخیر نشان داده است.
+  ![Media](../media/2026-12-25/6de90d98bf89684a.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وزارت خارجه چین گزارش نیویورک‌تایمز درباره انتقال تراشه‌های انویدیا به جمهوری اسلامی را بی‌اساس خواند.](https://t.me/IranintlTV/372987) — `08:27 IRST` / `04:57 UTC`
+  > وزارت خارجه چین گزارش نیویورک‌تایمز درباره انتقال تراشه‌های انویدیا به جمهوری اسلامی را بی‌اساس خواند.
+این روزنامه گزارش داد تهران از این تراشه‌ها در حملات پهپادی علیه نیروهای آمریکایی استفاده کرده است.
+جزییات بیشتر در گفت‌وگو با علیرضا محبی، خبرنگار ایران‌اینترنشنال
  @iranintltv
 
-  ![Media](../media/2026-12-24/0aab46a5aaa1ac1b.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [تست A/B با نمونه کم، گول‌تون می‌زنه](https://t.me/M4tinBeigi/879) — `02:29 IRST` / `22:59 UTC`
-  > تست A/B با نمونه کم، گول‌تون می‌زنه
+  ![Media](../media/2026-12-25/8c4b42ecb2fd710d.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [محسن مسگران، استاد دانشگاه و مشاور پروژه شکوفایی ایران، گفت افزایش میانگین بارندگی کشور، تفاوت‌های جغرافیایی و ادامه بحر...](https://t.me/IranintlTV/372986) — `08:17 IRST` / `04:47 UTC`
+  > محسن مسگران، استاد دانشگاه و مشاور پروژه شکوفایی ایران، گفت افزایش میانگین بارندگی کشور، تفاوت‌های جغرافیایی و ادامه بحران آب را پنهان می‌کند.
+او افزود بارش‌های مقطعی نمی‌تواند کسری انباشته آب‌های زیرزمینی و پیامدهای چند دهه مدیریت نادرست، از جمله فرونشست زمین، را جبران کند.
+ ...
 
-اگه بعد از ۵۰ کلیک گفتین نسخه B برنده‌ست، احتمالاً دارین نویز رو جشن می‌گیرین.
-
-قبل از شروع تست مشخص کنین چقدر نمونه لازم دارین و تست رو وسط راه با دیدن یه عدد خوب قطع نکنین.
-
-یه متغیر رو هر بار عوض کنین؛ تیتر، عکس و دکمه رو با هم عوض کنین ...
-
-  ![Media](../media/2026-12-24/65a2ecbd988c0827.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [غسان عاشور: تحلیلگر مسائل خاورمیانه، گفت جمهوری اسلامی با حمله به نفتکش‌های فعال در آب‌های عراق و بین‌المللی، تلاش می‌کن...](https://t.me/IranintlTV/372952) — `02:27 IRST` / `22:57 UTC`
-  > غسان عاشور: تحلیلگر مسائل خاورمیانه، گفت جمهوری اسلامی با حمله به نفتکش‌های فعال در آب‌های عراق و بین‌المللی، تلاش می‌کند مانع صادرات نفت عراق شود. او افزود این اقدامات در پی افزایش فشار بغداد بر گروه‌های شبه‌نظامی نزدیک به تهران و کنترل مرزها صورت می‌گیرد.
+  ![Media](../media/2026-12-25/ebcc2801d0b094f0.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سال ۲۰۲۶ با تشدید تنش میان واشینگتن و تهران و خطر گسترش درگیری در خاورمیانه و جنوب آسیا همراه بود.](https://t.me/IranintlTV/372985) — `07:54 IRST` / `04:24 UTC`
+  > سال ۲۰۲۶ با تشدید تنش میان واشینگتن و تهران و خطر گسترش درگیری در خاورمیانه و جنوب آسیا همراه بود.
+پاکستان در این شرایط کوشید با در پیش گرفتن دیپلماسی متوازن، به میانجی کلیدی دو طرف تبدیل شود.
+گزارشی از جواد همدانی، خبرنگار ایران‌اینترنشنال
  @iranintltv
 
-  ![Media](../media/2026-12-24/dd2dfd858048d2bc.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [فروغ کنعانی، پژوهشگر جامعه‌شناسی، گفت جمهوری اسلامی با امنیتی‌سازی اعتراضات، صدور احکام سنگین و تحت فشار قرار دادن خانوا...](https://t.me/IranintlTV/372951) — `02:19 IRST` / `22:49 UTC`
-  > فروغ کنعانی، پژوهشگر جامعه‌شناسی، گفت جمهوری اسلامی با امنیتی‌سازی اعتراضات، صدور احکام سنگین و تحت فشار قرار دادن خانواده بازداشت‌شدگان، به دنبال ایجاد ترس و بازدارندگی در جامعه است. او افزود این بازدارندگی محدود است و عوامل نارضایتی مردم همچنان پابرجاست.
+  ![Media](../media/2026-12-25/476f8fdc88ebe9cb.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، در شب کریسمس گفت واشینگتن در حال دستیابی به یک پیروزی بزرگ در ایران است و نفت ایران و ...](https://t.me/IranintlTV/372984) — `07:52 IRST` / `04:22 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، در شب کریسمس گفت واشینگتن در حال دستیابی به یک پیروزی بزرگ در ایران است و نفت ایران و تنگه هرمز را تحت کنترل دارد. او همچنین از احتمال کسب درآمد آمریکا از نفت ایران سخن گفت، اما در این زمینه جزئیات بیشتری ارائه نکرد.
  @iranintltv
 
-  ![Media](../media/2026-12-24/372363a152775986.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [اسکات بسنت، وزیر خزانه‌داری آمریکا، ادعای سپاه درباره مین‌گذاری در تنگه هرمز را رد کرد و گفت این آبراه برای همه به‌جز سپ...](https://t.me/IranintlTV/372950) — `02:15 IRST` / `22:45 UTC`
-  > اسکات بسنت، وزیر خزانه‌داری آمریکا، ادعای سپاه درباره مین‌گذاری در تنگه هرمز را رد کرد و گفت این آبراه برای همه به‌جز سپاه باز است. او افزود نیروی دریایی آنها از بین رفته و باقی‌مانده آن به قایق‌های ماهیگیری محدود شده است.
+  ![Media](../media/2026-12-25/d11c05a9db08feab.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [حیدر العبودی، سخنگوی دولت عراق، گفت هیاتی برای اعتراض به حملات علیه نفتکش‌ها و زیرساخت‌های عراق به تهران می‌رود.](https://t.me/IranintlTV/372983) — `07:42 IRST` / `04:12 UTC`
+  > حیدر العبودی، سخنگوی دولت عراق، گفت هیاتی برای اعتراض به حملات علیه نفتکش‌ها و زیرساخت‌های عراق به تهران می‌رود.
+او خسارت حملات را ۷۰۰ میلیون دلار اعلام کرد و هشدار داد ادامه آنها هزینه حمل‌ونقل و بیمه را افزایش می‌دهد.
+جزییات بیشتر با تروسکه صادقی، خبرنگار ایران‌اینترنشنال
+ @...
 
-جزییات بیشتر با امیر گیتی، عضو تحریریه ایران‌اینترنشن...
+  ![Media](../media/2026-12-25/5539d495edc2e66d.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [کامیار بهرنگ، عضو تحریریه ایران‌اینترنشنال، پیام کریسمس سپاه پاسداران را تهدیدی علیه مردم ایران، کشورهای منطقه و آمریکا ...](https://t.me/IranintlTV/372982) — `07:34 IRST` / `04:04 UTC`
+  > کامیار بهرنگ، عضو تحریریه ایران‌اینترنشنال، پیام کریسمس سپاه پاسداران را تهدیدی علیه مردم ایران، کشورهای منطقه و آمریکا خواند.
+او گفت سپاه ناتوانی در فروش نفت را دستاورد جلوه داده و حمله این نهاد به پادشاهی‌خواهان نشان‌دهنده نگرانی جمهوری اسلامی از جایگاه شاهزاده رضا پهلوی است...
 
-  ![Media](../media/2026-12-24/9c8e428ec6a8da44.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [فناوری RAG یعنی مدل اول می‌خونه، بعد جواب میده](https://t.me/M4tinBeigi/878) — `02:01 IRST` / `22:31 UTC`
-  > فناوری RAG یعنی مدل اول می‌خونه، بعد جواب میده
-
-مدل زبانی به‌تنهایی از سندهای شما خبر نداره؛ RAG یعنی قبل از جواب دادن، از بین فایل‌ها و دیتابیس‌تون تیکه‌های مرتبط رو پیدا می‌کنه و میده به مدل.
-
-نتیجه‌ش جواب دقیق‌تر و کمتر توهمه، مخصوصاً برای پشتیبانی و جست‌وجو توی اسناد داخلی...
-
-  ![Media](../media/2026-12-24/04cf9c4ce3b53447.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [آویگدور لیبرمن، وزیر دفاع اسرائیل، در مصاحبه‌ای اختصاصی با جروزالم‌پست گفت اسرائیل برای مقابله با تهدید موشک‌های بالستیک...](https://t.me/IranintlTV/372949) — `01:52 IRST` / `22:22 UTC`
-  > آویگدور لیبرمن، وزیر دفاع اسرائیل، در مصاحبه‌ای اختصاصی با جروزالم‌پست گفت اسرائیل برای مقابله با تهدید موشک‌های بالستیک ایران دیپلماسی را ترجیح می‌دهد، اما هر اقدامی را که لازم باشد انجام خواهد داد.
-
-لیبرمن در این مصاحبه که پنج‌شنبه سوم دی منتشر شد، در پاسخ به پرسشی درباره اح...
-
-  ![Media](../media/2026-12-24/5cfd5044c3dfb92d.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سیامک جوادی، مدرس و پژوهشگر اقتصاد مالی و از نویسندگان پروژه شکوفایی ایران، گفت ناترازی انرژی، کاهش درآمدهای نفتی و محدو...](https://t.me/IranintlTV/372948) — `01:45 IRST` / `22:15 UTC`
-  > سیامک جوادی، مدرس و پژوهشگر اقتصاد مالی و از نویسندگان پروژه شکوفایی ایران، گفت ناترازی انرژی، کاهش درآمدهای نفتی و محدودیت منابع مالی دولت، رکود تورمی را تشدید می‌کند و چشم‌انداز اقتصادی ایران را تیره‌تر کرده است.
+  ![Media](../media/2026-12-25/7b7a4ea68b5e18e5.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [امیر گیتی، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات عباس عراقچی درباره شرایط جمهوری اسلامی گفت وزیر خارجه باید...](https://t.me/IranintlTV/372981) — `07:24 IRST` / `03:54 UTC`
+  > امیر گیتی، عضو تحریریه ایران‌اینترنشنال، با انتقاد از اظهارات عباس عراقچی درباره شرایط جمهوری اسلامی گفت وزیر خارجه باید درک دقیقی از وضعیت زندگی مردم داشته باشد.
+او افزود بحران انرژی و محدودیت صادرات نفت، ناکارآمدی مقام‌های جمهوری اسلامی را نشان می‌دهد.
  @iranintltv
 
-  ![Media](../media/2026-12-24/231123e828cc5f20.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [جاناتان سایح، تحلیلگر بنیاد دفاع از دموکراسی‌ها، گفت تفاوت رویکرد ارتش و موساد در مواجهه با جمهوری اسلامی، نقش موساد را ...](https://t.me/IranintlTV/372947) — `01:34 IRST` / `22:04 UTC`
-  > جاناتان سایح، تحلیلگر بنیاد دفاع از دموکراسی‌ها، گفت تفاوت رویکرد ارتش و موساد در مواجهه با جمهوری اسلامی، نقش موساد را در این تقابل پررنگ‌تر می‌کند. او افزود اهداف اسرائیل هنوز محقق نشده و افزایش تنش‌ها ممکن است به سود هر سه طرف باشد.
- @iranintltv
+  ![Media](../media/2026-12-25/dde469bfc27bf2bb.jpg)
+- **`@Rostamchannel (کانال رستم (دور زدن فیلترینگ))`** [📅 برنامه‌های رستم مدیا | جمعه ۴ دی:](https://t.me/Rostamchannel/8607) — `06:47 IRST` / `03:17 UTC`
+  > 📅 برنامه‌های رستم مدیا | جمعه ۴ دی:
 
-  ![Media](../media/2026-12-24/53a1f018648bd234.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [برای ایجنت هوش مصنوعی سقف هزینه بذارین](https://t.me/M4tinBeigi/877) — `01:34 IRST` / `22:04 UTC`
-  > برای ایجنت هوش مصنوعی سقف هزینه بذارین
+از رضاشاه و دکتر مصدق تا زنان امروز ایران
+کتاب مفهوم ساده روانکاوی
+آموزش زبان انگلیسی با انیمیشن
+آموزش صفر تا صد راه اندازی میوز
+توضیح تمام مدل‌های هوش مصنوعی در ۷ دقیقه
+سوگ قاره گمشده
+چرا ایران این‌همه پایتخت عوض کرده؟
+وقتی سوریه برای یافت...
 
-ایجنت‌ها می‌تونن توی یه حلقه گیر کنن و بی‌صدا کلی توکن بسوزونن؛ آخر ماه قبضش میاد و تازه می‌فهمین چی شده.
+  ![Media](../media/2026-12-25/39cc83aaf92fc6d7.jpg)
+- **`@whitedns`** [🌐 https://whitedns.online](https://t.me/whitedns/2405) — `05:25 IRST` / `01:55 UTC`
+  > 🌐 https://whitedns.online 
+ 🆔 @WhiteDNS
 
-قبل از اجرا سقف بودجه، حداکثر تعداد قدم و تایم‌اوت بذارین و لاگ هر فراخوانی مدل رو نگه دارین.
+  ![Media](../media/2026-12-25/4ab9342a0e4b4bdf.jpg)
+- **`@M4tinBeigi (متین بیگی)`** [یه انبار خفن برای Muse پیدا شده؛ بیشتر از ۵۲۰۰ اسکیل توی یه ریپو!](https://t.me/M4tinBeigi/885) — `04:59 IRST` / `01:29 UTC`
+  > یه انبار خفن برای Muse پیدا شده؛ بیشتر از ۵۲۰۰ اسکیل توی یه ریپو!
 
-مدل ارزون‌تر رو برای کارای ساده بذا...
+پروژه متن‌باز Muse Hub، ۱۵ دستیار متخصص، نزدیک ۴۰۰ ورک‌فلو، ۲۷۳ کانکتور و بیشتر از ۵۵۰ استارتر آماده داره؛ از مهندسی نرم‌افزار و اتوماسیون تا ریسرچ، طراحی و برنامه‌ریزی.
 
-  ![Media](../media/2026-12-24/4cffad06fa02c1d7.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [سایت رو عوض کردی ولی تغییر رو نمی‌بینی؟ کشه](https://t.me/M4tinBeigi/876) — `01:07 IRST` / `21:37 UTC`
-  > سایت رو عوض کردی ولی تغییر رو نمی‌بینی؟ کشه
+قرار نیست همه رو یه‌جا نصب کنی؛ اسکیل م...
 
-خیلی وقتا مشکل از کد نیست، از کش مرورگره؛ فایل قدیمی CSS یا جاوااسکریپت هنوز داره لود میشه و شما فکر می‌کنین تغییر اعمال نشده.
+  ![Media](../media/2026-12-25/f65f2698bbd8c80e.jpg)
+- **`@VahidOnline (وحید آنلاین)`** [ترامپ، ترجمه ماشین:](https://t.me/VahidOnline/79573) — `04:42 IRST` / `01:12 UTC`
+  > ترامپ، ترجمه ماشین:
+ 1️⃣ خبرنگار: نیویورک‌تایمز دریافته که در برخی پهپادهای ایرانی تراشهٔ انویدیا به کار رفته. این یعنی ناکامی انویدیا و نظام کنترل صادرات؟
 
-با Ctrl+Shift+R هارد رفرش کنین، یا توی DevTools گزینه Disable cache رو وقتی پنل بازه فعال کنین.
-
-برای کا...
-
-  ![Media](../media/2026-12-24/03fe7a0f4c52e46b.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [کد پیامکی ضعیف‌ترین راه ورود دو مرحله‌ایه](https://t.me/M4tinBeigi/875) — `00:39 IRST` / `21:09 UTC`
-  > کد پیامکی ضعیف‌ترین راه ورود دو مرحله‌ایه
-
-اگه برای ورود دو مرحله‌ای هنوز کد پیامکی می‌گیرین، یه قدم عقب‌ترین؛ سیم‌کارت می‌تونه جابه‌جا بشه و پیامک هم شنود یا دزدیده میشه.
-
-بهتره از اپلیکیشن احراز هویت مثل Google Authenticator یا 1Password استفاده کنین و برای حساب‌های مهم، کلی...
-
-  ![Media](../media/2026-12-24/a0aa1224bb43e9d2.jpg)
+ترامپ: خب، پس تراشه‌ها چندان خوب نیستند، چون خسارت زیادی نمی‌زنند. ایران دارد نابود می‌شود. پس اگر تراشهٔ خاصی به کار می...
+- **`@VahidOnline (وحید آنلاین)`** [سپاه پاسداران در پیامی که گفته به مناسبت کریسمس خطاب به مردم آمریکا منتشر می‌کند، ضمن انتقاد از سیاست‌های واشنگتن در خاو...](https://t.me/VahidOnline/79572) — `04:33 IRST` / `01:03 UTC`
+  > سپاه پاسداران در پیامی که گفته به مناسبت کریسمس خطاب به مردم آمریکا منتشر می‌کند، ضمن انتقاد از سیاست‌های واشنگتن در خاورمیانه و حمایت این کشور از اسرائیل، هشدار داد که در صورت ازسرگیری حملات نظامی علیه ایران، تولید نفت و گاز در منطقه ممکن است برای چند سال مختل یا متوقف شود؛ ا...
 
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [انتقاد تلویحی مقتدی صدر از ایران: هدف قرار دادن کشتی‌ها در آب‌های عراق قابل توجیه نیست](https://www.bbc.co.uk/persian/live/cmpqqd2yx92pt?at_medium=RSS&at_campaign=rss) — `02:53 IRST` / `23:23 UTC`
+- **`بی‌بی‌سی فارسی`** [سپاه پاسداران: در صورت حملات هوایی جدید، تولید نفت و گاز در منطقه را کامل متوقف می‌کنیم](https://www.bbc.co.uk/persian/live/c84gg2yp31get?at_medium=RSS&at_campaign=rss) — `08:52 IRST` / `05:22 UTC`
+  > همزمان با گزارش‌ها از افزایش سوانح دریایی برای کشتی‌ها در آبهای عراق، سپاه پاسداران در اطلاعیه جدید خود تهدید کرده است که در صورت حملات هوایی جدید به ایران، «تولید روزانه ۲۵ میلیون بشکه نفت و دو میلیارد مترمکعب گاز طبیعی در منطقه به‌کلی متوقف خواهد شد و تولید نفت و گاز سراسر خ...
+
+  ![Media](../media/2026-12-25/cac4db5628fcf20c.jpg)
+- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ مقتدی صدر: هدف قرار دادن کشتی‌ها در آب‌های عراق قابل توجیه نیست](https://www.bbc.co.uk/persian/live/cmpqqd2yx92pt?at_medium=RSS&at_campaign=rss) — `08:52 IRST` / `05:22 UTC`
   > مقتدی صدر، روحانی بانفوذ شیعه عراقی در بیانیه‌ای هدف قرار دادن نفتکش‌های عراقی را محکوم کرد و خواستار توقف این حملات شد. او در این بیانیه که در شبکه ایکس منتشر کرد حمله به کشتی‌های عراقی و کشورهای همسایه را «غیر قابل توجیه» خواند. آقای صدر گفت که «عراق عرصه‌ تجاوز به جمهوری اس...
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت؛ آغاز آتش‌بس ۴۸ ساعته کریسمس میان روسیه و اوکراین](https://www.bbc.co.uk/persian/live/cq7449vvddm8t?at_medium=RSS&at_campaign=rss) — `02:53 IRST` / `23:23 UTC`
-  > با رسیدن به نیمه شب چهارشنبه، آتش‌بس کریسمس میان اوکراین و روسیه رسما آغاز شده است. این آتش‌بس نخستین مرحله از سه دوره توقف درگیری‌هاست که برای تعطیلات کریسمس و سال نو در نظر گرفته شده است. اعتراضات هواداران حزب‌الله لبنان شدت بیشتری گرفته است و معترضان، بیشتر خیابان‌های بیروت...
+
+  ![Media](../media/2026-12-25/5cd9aadbcf448e00.jpg)
+- **`ایران اینترنشنال`** [هاآرتص: لحن آیزنکوت درباره ایران پس از دیدار با ترامپ تندتر شده است](https://www.iranintl.com/202612253760) — `08:11 IRST` / `04:41 UTC`
+  > رسانه‌های اسرائیلی گزارش دادند گادی آیزنکوت، نخست‌وزیر اسرائیل، پس از دیدار با دونالد ترامپ، موضع تندتری درباره برنامه‌های تسلیحات نامتعارف جمهوری اسلامی اتخاذ کرده است. واشینگتن و تل‌آویو همچنین بر سر خطوط قرمز مشترکی برای اقدام نظامی احتمالی علیه ایران توافق کرده‌اند.
+
+  ![Media](../media/2026-12-25/e3b3681a24274846.jpg)
+- **`ایران اینترنشنال`** [هزینه‌های درمان معیشت بازنشستگان و بحران انرژی اشتغال کارگران را تهدید می‌کند](https://www.iranintl.com/202612253488) — `07:14 IRST` / `03:44 UTC`
+  > دو فعال کارگری در گفت‌وگو با ایلنا درباره افزایش هزینه‌های درمان بازنشستگان و تهدید امنیت شغلی کارگران هشدار دادند. هم‌زمان با کسر بیش از پنج و نیم میلیون تومان بابت بیمه از حقوق یک زوج بازنشسته، قطعی برق و کمبود سوخت، ادامه فعالیت کارخانه‌ها را با خطر مواجه کرده است.
+
+  ![Media](../media/2026-12-25/20ed851cd0cd72f9.jpg)
+- **`ایران اینترنشنال`** [وال‌استریت ژورنال: جمهوری اسلامی هم‌زمان با جنگ با آمریکا، سرکوب داخلی را تشدید کرد](https://www.iranintl.com/202612251332) — `06:02 IRST` / `02:32 UTC`
+  > وال‌استریت ژورنال در گزارشی تحقیقی نوشت جمهوری اسلامی هم‌زمان با جنگ با آمریکا، کارزاری گسترده برای جلوگیری از خیزشی دیگر در ایران به راه انداخته است؛ کارزاری که اعدام معترضان، شکنجه، اعتراف‌گیری اجباری، فشار بر خانواده‌های دادخواه و تهدید ایرانیان خارج از کشور را شامل می‌شود.
+
+  ![Media](../media/2026-12-25/ab57b140ed5d7e18.jpg)
+- **`بی‌بی‌سی فارسی`** [غاری که زادگاه عیسی مسیح دانسته می‌شود، پس از حدود ۶۰۰ سال مرمت می‌شود](https://www.bbc.com/persian/articles/c9333e6r3km3o?at_medium=RSS&at_campaign=rss) — `05:06 IRST` / `01:36 UTC`
+  > انتظار می‌رود عملیات مرمت یکی از مقدس‌ترین مکان‌های مسیحیت تا اواسط سال ۲۰۲۷ به پایان برسد.
+
+  ![Media](../media/2026-12-25/e33b7652d85f0cb6.jpg)
+- **`بی‌بی‌سی فارسی`** [طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت](https://www.bbc.com/persian/articles/cj2006ek9wr0o?at_medium=RSS&at_campaign=rss) — `04:51 IRST` / `01:21 UTC`
+  > در کنار اختلال در سفر، هشدارهای سیل برای مناطق ساحلی ایالات متحده و کانادا، از جمله بخش‌هایی از کنتیکت، صادر شده است.
+
+  ![Media](../media/2026-12-25/d51824a3fc4e4881.jpg)
+- **`ایران اینترنشنال`** [۱۴ روز پایانی زندگی مارادونا؛ ورم شدید، بی‌اشتهایی و هشدارهایی که از سوی پزشکان پیگیری نشد](https://www.iranintl.com/202612252901) — `04:48 IRST` / `01:18 UTC`
+  > خبرگزاری افه اسپانیا به متن حکم ۲۵۶ صفحه‌ای دادگاهی در آرژانتین دست یافته است که جزئیات ۱۴ روز پایانی زندگی دیه‌گو مارادونا را شرح می‌دهد. این دادگاه دو روز پیش شش عضو تیم پزشکی، اسطوره فوتبال آرژانتین را به‌دلیل نقش داشتن در مرگ او در سال ۲۰۲۰ مجرم شناخته بود.
+- **`ایران اینترنشنال`** [تلگراف: وانت نیسان آبی به نماد ترورهای مرموز در ایران تبدیل شده است](https://www.iranintl.com/202612252524) — `04:08 IRST` / `00:38 UTC`
+  > روزنامه تلگراف با اشاره به نقش وانت نیسان آبی در ترور محسن فخری‌زاده و انفجار منجر به کشته شدن رضا شهرابی فراهانی نوشت این خودرو به نمادی از عملیات منتسب به موساد تبدیل شده و اسرائیل احتمالا نسل جوان‌تر متخصصان برنامه‌های نظامی ایران را هدف گرفته است.
+- **`ایران اینترنشنال`** [اوکراین و روسیه با آغاز آتش‌بس کریسمس یکدیگر را به نقض آن متهم کردند](https://www.iranintl.com/202612259752) — `03:49 IRST` / `00:19 UTC`
+  > اوکراین و روسیه پنج‌شنبه سوم دی نخستین مرحله از سه آتش‌بس برنامه‌ریزی‌شده برای تعطیلات پایان سال را آغاز کردند. با وجود کاهش شدت درگیری‌ها، دو کشور یکدیگر را به نقض آتش‌بس متهم کردند و مسکو پیشنهاد کی‌یف برای تمدید آن را نپذیرفت.
+- **`ایران اینترنشنال`** [ترامپ به جمهوری اسلامی هشدار داد اگر درست رفتار نکند، مدت زیادی دوام نخواهد آورد](https://www.iranintl.com/202612247864) — `03:25 IRST` / `23:55 UTC`
+  > دونالد ترامپ، رییس‌جمهوری آمریکا، در شب کریسمس بار دیگر به جمهوری اسلامی هشدار داد که اگر «درست رفتار نکند»، مدت زیادی دوام نخواهد آورد. او همچنین تاکید کرد آمریکا نفت ایران و تنگه هرمز را تحت کنترل دارد.
+- **`ایران اینترنشنال`** [پنج نفر در انفجار خودروهای کتائب حزب‌الله عراق کشته شدند؛ آمریکا دخالت را رد کرد](https://www.iranintl.com/202612248782) — `02:45 IRST` / `23:15 UTC`
+  > دو منبع امنیتی از کشته شدن دست‌کم پنج نفر در حادثه مربوط به دو خودروی متعلق به کتائب حزب‌الله عراق در جنوب بغداد خبر دادند. در حالی که علت این حادثه همچنان نامشخص است، یک مقام آمریکایی به ایران‌اینترنشنال گفت نیروهای این کشور در آن نقشی نداشتند.
+- **`ایران اینترنشنال`** [قرار بازداشت غلامحسین صارمی با وجود ابتلای او به سرطان تمدید شد](https://www.iranintl.com/202612243931) — `01:57 IRST` / `22:27 UTC`
+  > بر اساس اطلاعات رسیده به ایران‌اینترنشنال، قرار بازداشت موقت غلامحسین صارمی، فعال حقوق کودک و کار، با وجود ابتلای او به سرطان پروستات بار دیگر تمدید شد. حدود سه ماه پس از بازداشت غلامحسین صارمی، نگرانی‌ها درباره دسترسی او به داروهای ضروری و پزشک متخصص همچنان پابرجاست.
 - **`ایران اینترنشنال`** [قربانی خطاب به استقلال: خلیفه حیف می‌شود، بگذارید در آلومینیوم بماند](https://www.iranintl.com/202612241708) — `01:14 IRST` / `21:44 UTC`
   > پیروز قربانی، سرمربی آلومینیوم در صداوسیما درباره جدایی محمد خلیفه و بهرام گودرزی از این تیم گفت: «یک‌سری توافقات قبل از ما با استقلال انجام شده. من مصاحبه کردم و گفتم مخالفم؛ همین الان هم می‌گویم. طبیعتا دوست ندارم بازیکن ما به استقلال برود، ولی خب توافقات انجام شده است.»
-
-  ![Media](../media/2026-12-24/f3e133e56a44a473.jpg)
-- **`ایران اینترنشنال`** [پیش‌بینی سوپرکامپیوتر اپتا؛ فینال لیگ قهرمانان ۲۰۲۷، احتمالا میان بارسلونا و رئال مادرید](https://www.iranintl.com/202612244449) — `00:44 IRST` / `21:14 UTC`
-  > روزنامه مارکا گزارش داد که سوپرکامپیوتر اپتا با شبیه‌سازی رقابت‌های فصل ۲۷-۲۰۲۶، بارسلونا و رئال مادرید را دارای بیشترین شانس قهرمانی و حضور در فینال لیگ قهرمانان اروپا دانست. بر اساس این پیش‌بینی، منچستریونایتد نیز با احتمال ۳۸.۸۸ درصد سقوط روبه‌روست.
-
-  ![Media](../media/2026-12-24/813ebccffe5ee1e3.jpg)
 - **`دویچه‌وله فارسی`** ["انسان‌ها ساس نیستند"؛نمایشگاه اعتراضی مرتضی پروین در زندان تهران بزرگ](https://www.dw.com/fa-ir/انسان‌ها-ساس-نیستند-؛نمایشگاه-اعتراضی-مرتضی-پروین-در-زندان-تهران-بزرگ/a-80293410?maca=per-rss-per-all-1491-xml-mrss) — `23:54 IRST` / `20:24 UTC`
   > مرتضی پروین، هنرمند زندانی، با استفاده از خون، ساس و خودکار، ۳۰ اثر اکسپرسیونیستی را در زندان تهران بزرگ به نمایش گذاشت. او در پیامی صوتی از شرایط غیرانسانی نگهداری زندانیان و سرکوب معترضان انتقاد کرد.
 - **`رادیو فردا`** [آتش‌سوزی دو خودرو در منطقه جرف‌الصخر؛ وزارت بهداشت عراق می‌گوید هیچکس مصدوم نشد](https://www.radiofarda.com/a/explosion-in-kataib-hezbollah-stronghold-in-iraq/33927370.html) — `23:21 IRST` / `19:51 UTC`
   > .
-
-  ![Media](../media/2026-12-24/48ef01732bdb7761.jpg)
-- **`ایران اینترنشنال`** [فلیک، سرمربی بارسلونا: اگر قرار باشد یک جام را انتخاب کنم، لیگ قهرمانان اروپا خواهد بود](https://www.iranintl.com/202612248550) — `22:49 IRST` / `19:19 UTC`
-  > هانسی فلیک، سرمربی بارسلونا، در آستانه آغاز سال ۲۰۲۷، در گفت‌وگویی با روزنامه اسپورت گفت: «اگر قرار باشد یک جام را انتخاب کنم، احتمالا لیگ قهرمانان اروپا خواهد بود؛ چون این بزرگ‌ترین جامی است که می‌توان به دست آورد.»
-
-  ![Media](../media/2026-12-24/3200560537df6d46.jpg)
-- **`ایران اینترنشنال`** [وزارت بهداشت: ۶۶۶ نفر در مراسم اعتکاف در مساجد مسموم شدند](https://www.iranintl.com/202612246547) — `22:42 IRST` / `19:12 UTC`
-  > وزارت بهداشت اعلام کرد ۶۶۶ نفر در مراسم اعتکاف در مساجد ۳۹ شهرستان از ۱۸ استان با گاز مونوکسید کربن مسموم شدند. ۴۱۹ نفر ترخیص و ۲۲۷ نفر در محل درمان شدند و ۲۰ نفر بستری‌اند. رییس مرکز اطلاع‌رسانی این وزارتخانه، این حوادث را «زنگ هشداری جدی» خواند.
 - **`یورونیوز فارسی`** [دو روایت متفاوت از گفت‌وگوی ماکرون و پزشکیان؛ از اخطار سایبری پاریس تا شرط رفع تحریم‌های تهران](https://parsi.euronews.com/2026/12/24/two-different-accounts-of-macrons-conversation-with-doctors) — `22:30 IRST` / `19:00 UTC`
   > امانوئل ماکرون، رئیس‌جمهوری فرانسه پس از گفت‌وگوی تلفنی با مسعود پزشکیان، همتای ایرانی خود اعلام کرد که «شدیدترین محکومیت» پاریس را در قبال «اقدامات خصمانه» ایران علیه فرانسه ابلاغ کرده و خواستار توقف فوری آن‌ها شده است.
-- **`ایران اینترنشنال`** [کارگران پیمانکاری گاز در جنوب ایران در اعتراض به تبعیض و تاخیر در پرداخت حقوق اعتصاب کردند](https://www.iranintl.com/202612247866) — `22:21 IRST` / `18:51 UTC`
-  > شورای سازماندهی اعتراضات کارگران غیررسمی نفت اعلام کرد کارگران پیمانکاری شرکت زاگرس جنوبی در ایستگاه تقویت فشار گاز وراوی در لامرد استان فارس، پنجشنبه سوم دی در اعتراض به تبعیض استخدامی، نابرابری مزدی، تاخیر در پرداخت حقوق و بی‌ثباتی شغلی اعتصاب و تجمع کردند.
-- **`ایران اینترنشنال`** [تداوم صدرنشینی استقلال و پالایش نفت آبادان در لیگ برتر فوتسال زنان](https://www.iranintl.com/202612244129) — `22:06 IRST` / `18:36 UTC`
-  > هفته نهم لیگ برتر فوتسال زنان با برگزاری پنج مسابقه در دو گروه به پایان رسید و استقلال تهران و پالایش نفت آبادان با پیروزی مقابل حریفان خود، صدرنشینی‌شان را حفظ کردند.
 - **`یورونیوز فارسی`** [ارتش کویت: پدافند هوایی کشور برای مقابله با «حملات پهپادی دشمن» به حالت اعلام آماده‌باش در آمده است](https://parsi.euronews.com/2026/12/24/kuwaiti-army-the-countrys-air-defenses-have-been-put-on-alert) — `22:05 IRST` / `18:35 UTC`
   > ستاد کل ارتش کویت از درگیری سامانه‌های پدافند هوایی این کشور با حملات پهپادهای متخاصم خبر داد و اعلام کرد صدای انفجارهای احتمالی ناشی از عملیات رهگیری این اهداف در آسمان است.
 - **`یورونیوز فارسی`** [ناهید کیانی و کلیشه‌ها درباره زنان ورزشکار: «می‌گویند اگر ازدواج کنید، شوهرتان را می‌زنید»](https://parsi.euronews.com/2026/12/24/nahid-kiani-and-stereotypes-about-female-athletes) — `21:12 IRST` / `17:42 UTC`
   > ناهید کیانی، تکواندوکار تیم ملی ایران و دارنده مدال نقره المپیک ۲۰۲۴ پاریس در بخشی از یک برنامه تلویزیونی درباره شوخی‌هایی صحبت کرده است که به گفته او درباره ازدواج زنان رزمی‌کار رواج دارد؛ از جمله این‌که اگر همسرشان به آن‌ها زور بگوید، می‌توانند او را بزنند.
 - **`یورونیوز فارسی`** [سرطان لوزالمعده؛ مکرون در مناقشه بر سر دسترسی به درمانی امیدبخش وارد شد](https://parsi.euronews.com/2026/12/24/pancreatic-cancer-emmanuel-macron-intervenes-in-the-battle-for-access-to-a-promising-treat) — `21:03 IRST` / `17:33 UTC`
   > داروی جدید «راسونک» که از نوامبر در اتحادیه اروپا مجاز است، در قالب پوشش بیمه درمانی برای بیماران فرانسوی در دسترس نبود. پس از پیگیری‌های والری پِشت، مبتلا به سرطان پانکراس، اکنون این وضعیت برطرف شده است.
-- **`دویچه‌وله فارسی`** [محکومیت زوج اسرائیلی به اتهام جاسوسی برای ایران](https://www.dw.com/fa-ir/محکومیت-زوج-اسرائیلی-به-اتهام-جاسوسی-برای-ایران/a-80293168?maca=per-rss-per-all-1491-xml-mrss) — `21:00 IRST` / `17:30 UTC`
-  > دادگاهی در اسرائیل روز پنجشنبه ۲۴ دسامبر (۳ دی) یک زوج ساکن شهر لود در مرکز این کشور را به اتهام همکاری با عوامل اطلاعاتی جمهوری اسلامی و ارتکاب جرایم علیه امنیت ملی مجرم شناخت.
-- **`ایران اینترنشنال`** [آمریکا و چین با وجود تنش بر سر تراشه‌ها، آتش‌بس تجاری را برای شش ماه دیگر تمدید کردند](https://www.iranintl.com/202612243844) — `20:59 IRST` / `17:29 UTC`
-  > ایالات متحده و چین توافق کردند آتش‌بس تجاری خود را برای شش ماه دیگر تمدید کنند. با این حال، احتمال تشدید تنش‌ها همچنان وجود دارد، زیرا پکن در حال بررسی اقدامات تلافی‌جویانه در واکنش به مصوبه جدید آمریکا برای محدود کردن دسترسی چین به تراشه‌های پیشرفته هوش مصنوعی است.
-- **`ایران اینترنشنال`** [بیفوما در پاسخ به تارتار: کوتاهی کردم، قول می‌دهم جبران کنم](https://www.iranintl.com/202612247326) — `20:58 IRST` / `17:28 UTC`
-  > تیوی بیفوما، مهاجم پرسپولیس در واکنش به گلایه مهدی تارتار در صفحه اینستاگرام خود نوشت: «تارتار یکی از بهترین مربیانی است که با ایشان کار کرده‌ام. ناراحتی او برای من بسیار سنگین است و اصلا دوست ندارم تصور کند که نسبت به تیم یا مسئولیت حرفه‌ای خودم بی‌تفاوت بوده‌ام.»
-- **`یورونیوز فارسی`** [حوثی‌های یمن ارتفاعات راهبردی مشرف بر تعز را تصرف کردند؛ یک میلیون نفر گرفتار شده‌اند](https://parsi.euronews.com/2026/12/24/yemens-houthis-seize-strategic-heights-overlooking-taiz-one-million-people-trapped) — `20:48 IRST` / `17:18 UTC`
-  > حوثی‌های یمن اعلام کردند که یکی از ارتفاعات راهبردی مشرف بر شهر تعز را به تصرف خود درآورده‌اند؛ اقدامی که موقعیت نظامی آنها را در محاصره طولانی‌مدت این شهر در جنوب غربی یمن تقویت می‌کند.
-- **`دویچه‌وله فارسی`** [اختصاصی دویچه وله؛ چگونه حکم اعدام میلاد آرمون و نوید نجاران متوقف شد](https://www.dw.com/fa-ir/اختصاصی-دویچه-وله؛-چگونه-حکم-اعدام-میلاد-آرمون-و-نوید-نجاران-متوقف-شد/a-80293138?maca=per-rss-per-all-1491-xml-mrss) — `20:44 IRST` / `17:14 UTC`
-  > یک منبع آگاه به دویچه وله گفت با دستور شورای عالی امنیت ملی و با توجه به نقص در پرونده، حکم اعدام دو تن از متهمان پرونده اکباتان متوقف شده است. به گفته او بر اساس مستندات، حکم این دو حداکثر پنج سال زندان است و نه اعدام.
-- **`ایران اینترنشنال`** [هشدار شین‌بت درباره تلاش جمهوری اسلامی برای به خشونت کشاندن اعتراضات در اسرائیل](https://www.iranintl.com/202612245038) — `20:37 IRST` / `17:07 UTC`
-  > سازمان امنیت داخلی اسرائیل، شین‌بت، در آستانه تظاهرات گسترده مخالفان دولت گادی آیزنکوت در تل‌آویو، هشدار داد جمهوری اسلامی در تلاش است با سوءاستفاده از اعتراضات، به شکاف‌های اجتماعی در اسرائیل دامن بزند و شهروندان این کشور را به اقدامات خشونت‌آمیز ترغیب کند.
 
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`Reuters Wire`** [Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5) — `01:20 IRST` / `21:50 UTC`
-  > Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures    Reuters
-- **`Reuters Wire`** [Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say - Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5) — `00:44 IRST` / `21:14 UTC`
-  > Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say    Reuters
+- **`Reuters Wire`** [Japan agrees record $10 bln in US troop hosting payment - Reuters](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5) — `07:19 IRST` / `03:49 UTC`
+  > Japan agrees record $10 bln in US troop hosting payment    Reuters
+- **`Reuters Wire`** [Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5) — `06:46 IRST` / `03:16 UTC`
+  > Japan's record budget rides tax windfall, but long-term fiscal risks loom    Reuters
+- **`Reuters Wire`** [Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5) — `06:33 IRST` / `03:03 UTC`
+  > Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world    Reuters
+- **`AP News Wire`** [Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5) — `05:25 IRST` / `01:55 UTC`
+  > Russia and Ukraine accuse each other of violating Christmas ceasefire    AP News
+- **`AP News Wire`** [Trump questions suspected Russian sabotage behind Serbia blasts - AP News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5) — `04:58 IRST` / `01:28 UTC`
+  > Trump questions suspected Russian sabotage behind Serbia blasts    AP News
+- **`Reuters Wire`** [Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5) — `04:35 IRST` / `01:05 UTC`
+  > Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system    Reuters
+- **`Reuters Wire`** [Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5) — `04:12 IRST` / `00:42 UTC`
+  > Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes    Reuters
+- **`Reuters Wire`** [Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5) — `04:00 IRST` / `00:30 UTC`
+  > Japan plans $2.3 billion rare earth push at remote Pacific island    Reuters
+- **`Reuters Wire`** [Australia's east coast battered by rare Christmas Day storms - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5) — `03:48 IRST` / `00:18 UTC`
+  > Australia's east coast battered by rare Christmas Day storms    Reuters
+- **`Reuters Wire`** [Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5) — `03:42 IRST` / `00:12 UTC`
+  > Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'    Reuters
+- **`Reuters Wire`** [Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5) — `03:25 IRST` / `23:55 UTC`
+  > Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite    Reuters
 - **`Reuters Wire`** [EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5) — `00:22 IRST` / `20:52 UTC`
   > EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say    Reuters
-- **`Reuters Wire`** [Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5) — `23:15 IRST` / `19:45 UTC`
-  > Libyan authorities reopen Tripoli International Airport after 12 years of closure    Reuters
-- **`Reuters Wire`** [Cuba on edge as rumors of potential US military action rattle island - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5) — `23:13 IRST` / `19:43 UTC`
-  > Cuba on edge as rumors of potential US military action rattle island    Reuters
-- **`Reuters Wire`** [Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5) — `22:38 IRST` / `19:08 UTC`
-  > Floods kill 115 in Congo's capital this week, health ministry report shows    Reuters
-- **`AP News Wire`** [US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5) — `22:32 IRST` / `19:02 UTC`
-  > US, China extend trade truce but Trump says he'll let controls on computer chip exports become law    AP News
-- **`Reuters Wire`** [Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5) — `22:22 IRST` / `18:52 UTC`
-  > Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power    Reuters
-- **`Reuters Wire`** [Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5) — `22:14 IRST` / `18:44 UTC`
-  > Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker    Reuters
-- **`Reuters Wire`** [Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5) — `22:12 IRST` / `18:42 UTC`
-  > Trump signs memo seeking ways to prevent offshoring of white-collar jobs    Reuters
-- **`AP News Wire`** [Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5) — `21:13 IRST` / `17:43 UTC`
-  > Russia and Ukraine accuse each other of violating Christmas ceasefire    AP News
-- **`Reuters Wire`** [Ebola cases in rebel-held Congo exceed official figures, documents show - Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUdxVjlXNHBqZ3hsWFJSV21WbW9pZVdJWGdyMTV1UVFGa3pxQkFnRGk5dklvZWZpWDdCZGNPSHNKSGJQNDRUSVg4UHhwQ3hWZHo0Nl9Wc0hFbTlwV0dJY0szWHNOblBJNHBDUzhHcXl5eWxVRWhHWG5HWmotSDBWVG1aN1BzdWVGRWRIblhPZDJLcHpqbEkxZVZ6QzQ3QXlsemZQQi0wRG1UT0t3N3ctQ0lkSC11SFpkUTdtand5dmN2SWJsbzZGMVg0SEhsLTlhbkF5dXB3?oc=5) — `19:39 IRST` / `16:09 UTC`
-  > Ebola cases in rebel-held Congo exceed official figures, documents show    Reuters
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
-- **`Hacker News`** [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine) — `02:07 IRST` / `22:37 UTC`
-  > Article URL: https://github.com/ombrine/ombrine 
- Comments URL: https://news.ycombinator.com/item?id=51043687 
- Points: 5 
+- **`Hacker News`** [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey) — `06:39 IRST` / `03:09 UTC`
+  > Article URL: https://github.com/Ionavel/WPSplinter-askey 
+ Comments URL: https://news.ycombinator.com/item?id=51045685 
+ Points: 3 
+ # Comments: 0
+- **`Hacker News`** [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) — `06:28 IRST` / `02:58 UTC`
+  > Article URL: https://nithinbekal.com/posts/ruby-4-1/ 
+ Comments URL: https://news.ycombinator.com/item?id=51045612 
+ Points: 63 
+ # Comments: 9
+- **`Hacker News`** [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) — `06:19 IRST` / `02:49 UTC`
+  > Article URL: https://status.zerotier.com/posts/details/PEAUZTB 
+ Comments URL: https://news.ycombinator.com/item?id=51045551 
+ Points: 45 
+ # Comments: 25
+- **`Hacker News`** [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm) — `04:34 IRST` / `01:04 UTC`
+  > Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm 
+ Comments URL: https://news.ycombinator.com/item?id=51044928 
+ Points: 39 
  # Comments: 5
-- **`Hacker News`** [Nvidia appoints interim crisis team for the next time something goes Huang](https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310) — `02:02 IRST` / `22:32 UTC`
-  > Article URL: https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310 
- Comments URL: https://news.ycombinator.com/item?id=51043635 
- Points: 10 
- # Comments: 2
 - **`Hacker News`** [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/) — `01:28 IRST` / `21:58 UTC`
   > Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ 
  Comments URL: https://news.ycombinator.com/item?id=51043296 
- Points: 35 
- # Comments: 3
+ Points: 236 
+ # Comments: 70
 - **`Hacker News`** [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) — `01:12 IRST` / `21:42 UTC`
   > Article URL: https://calif.io/research/airdrop 
  Comments URL: https://news.ycombinator.com/item?id=51043148 
- Points: 41 
- # Comments: 0
+ Points: 211 
+ # Comments: 69
 - **`Hacker News`** [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) — `00:10 IRST` / `20:40 UTC`
   > Article URL: https://arjunbajaj.com/roc-is-sans-io/ 
  Comments URL: https://news.ycombinator.com/item?id=51042528 
- Points: 61 
- # Comments: 14
-- **`Hacker News`** [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) — `23:32 IRST` / `20:02 UTC`
-  > Article URL: https://github.com/openai/codex/issues/70477 
- Comments URL: https://news.ycombinator.com/item?id=51042083 
- Points: 407 
- # Comments: 172
+ Points: 114 
+ # Comments: 16
 - **`Hacker News`** [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — `23:18 IRST` / `19:48 UTC`
   > Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 
  Comments URL: https://news.ycombinator.com/item?id=51041924 
- Points: 165 
- # Comments: 26
-- **`Hacker News`** [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html) — `22:03 IRST` / `18:33 UTC`
+ Points: 421 
+ # Comments: 113
+- **`Hacker News`** [An Ode to Header Files (2025)](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html) — `22:03 IRST` / `18:33 UTC`
   > Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html 
  Comments URL: https://news.ycombinator.com/item?id=51041097 
- Points: 89 
- # Comments: 62
-- **`Hacker News`** [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui) — `21:59 IRST` / `18:29 UTC`
-  > Article URL: https://github.com/margelo/nitro-ui 
- Comments URL: https://news.ycombinator.com/item?id=51041036 
- Points: 42 
- # Comments: 22
+ Points: 117 
+ # Comments: 89
 - **`Hacker News`** [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html) — `21:26 IRST` / `17:56 UTC`
   > Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html 
  Comments URL: https://news.ycombinator.com/item?id=51040683 
- Points: 63 
- # Comments: 51
+ Points: 100 
+ # Comments: 95
 
 ---
 📂 [آرشیو ۳۰ دقیقه‌ای اخبار](../index.md) | 🌐 [مشاهده نسخه تحت وب سبک](../public/index.html)
