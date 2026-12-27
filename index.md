@@ -2,7 +2,7 @@
 
 سامانه مانیتورینگ چندرسانه‌ای خودکار از منابع مستقل فارسی، کانال‌های تلگرام، توییتر و خبرگزاری‌های مادر بین‌المللی با **هزینه صفر (Zero LLM Tokens)** و سازگار با محدودیت‌های شدید اینترنت ملی در ایران.
 
-⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-27 01:09 IRST`
+⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-27 04:47 IRST`
 
 ### 🚀 راه‌های دسترسی سریع در شرایط فیلترینگ و اینترنت ملی:
 1. **فایل متنی سبک (Raw Markdown):** دریافت مستقیم [`news/latest.md`](news/latest.md) از طریق CDN گیت‌هاب با حجم اندک.
@@ -13,66 +13,76 @@
 
 ## 📌 مهم‌ترین سرخط‌های جاری
 
-- **`بی‌بی‌سی فارسی`** [عراقچی: پس از حمله به تاسیسات هسته‌ای، پرسش‌های مشروعی درباره ادامه عضویت ایران در ان‌پی‌تی‌ مطرح است](https://www.bbc.co.uk/persian/live/cm5yydge172et?at_medium=RSS&at_campaign=rss) — `01:09 IRST` / `21:39 UTC`
-  > عباس عراقچی، وزیر امور خارجه ایران گفت پس از حمله به تاسیسات هسته‌ای ایران، پرسش‌هایی درباره ادامه عضویت این کشور در ان‌پی‌تی (معاهده منع گسترش سلاح‌های هسته‌ای) مطرح است.
-اوایل مهرماه امسال، علی نیکزاد، نایب‌رئیس مجلس ایران، روز سه‌شنبه از بررسی طرح سه‌فوریتی خروج ایران از ان...
-- **`بی‌بی‌سی فارسی`** [آنچه گذشت: محکومیت یک زوج در اسرائیل با اتهام جاسوسی برای ایران](https://www.bbc.co.uk/persian/live/c84gg2yp31get?at_medium=RSS&at_campaign=rss) — `01:09 IRST` / `21:39 UTC`
-  > دادستانی اسرائیل اعلام کرد یک زوج ساکن شهر لُد، اتهام جاسوسی برای ایران را پذیرفتند. جرم آنها رصد اماکن امنیتی، از جمله مقر سازمان موساد در تل‌آویو، و همچنین زیرساخت‌های حیاتی و پناهگاه‌ها اعلام شده است. بر اساس اسناد دادگاه آنها سه سال با دو مأمور ایرانی در ارتباط بوده‌اند. س...
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ارتش اسرائیل کشته شدن بلال ابوعیسی، رییس ستاد نظامی حزب‌الله لبنان، را در حمله هوایی به مخفیگاه او در منطقه ضاحیه، در جن...](https://t.me/IranintlTV/373213) — `01:00 IRST` / `21:30 UTC`
-  > ارتش اسرائیل کشته شدن بلال ابوعیسی، رییس ستاد نظامی حزب‌الله لبنان، را در حمله هوایی به مخفیگاه او در منطقه ضاحیه، در جنوب بیروت، تایید کرد. ابوعیسی مسئول هدایت عملیات نظامی حزب‌الله علیه اسرائیل و بازسازی توان نظامی این گروه بود.
+- **`بی‌بی‌سی فارسی`** [اسرائیل می‌گوید رئیس ستاد نظامی حزب‌الله و یک عضو ارشد حماس را کشته است](https://www.bbc.co.uk/persian/live/cq3990gl18lxt?at_medium=RSS&at_campaign=rss) — `04:47 IRST` / `01:17 UTC`
+  > ارتش اسرائیل می‌گوید که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله ، و شکیب عویوی، از اعضای دفتر رهبری حماس را در کرانه باختری کشته است. بلال ابو عیسی در آبان ۱۴۰۴، پس از کشته شدن هیثم علی طباطبایی، به این سمت منصوب شده بود. بر اساس گزارش‌ها او در جبل لبنان هدف قرار گرفت. این نخست...
 
-ارتش اسرائیل شنبه پنجم دی در بیانیه‌ای اعلام ...
+  ![Media](media/2026-12-27/6dd47968d81b9426.jpg)
+- **`بی‌بی‌سی فارسی`** [آنچه گذشت: ارتش اسرائیل می‌گوید که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله، را کشته است](https://www.bbc.co.uk/persian/live/cm5yydge172et?at_medium=RSS&at_campaign=rss) — `04:47 IRST` / `01:17 UTC`
+  > ارتش اسرائیل تایید کرده است که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله ، را در جبل لبنان کشته است. بلال ابو عیسی در آبان ۱۴۰۴، پس از کشته شدن هیثم علی طباطبایی، به این سمت منصوب شده بود. این نخستین بار طی چند ماه گذشته است که چنین حمله هوایی‌ در منطقه‌ای فراتر از جنوب لبنان انج...
 
-  ![Media](media/2026-12-26/7b634280f4e33bf3.jpg)
-- **`Reuters Wire`** [Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5) — `00:35 IRST` / `21:05 UTC`
-  > Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights    Reuters
-- **`Reuters Wire`** [Israeli military says it struck Hezbollah's chief of staff - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5) — `00:29 IRST` / `20:59 UTC`
-  > Israeli military says it struck Hezbollah's chief of staff    Reuters
-- **`ایران اینترنشنال`** [ایرائولا، سرمربی لیورپول: کمک‌داور پس از گل تساوی هال‌سیتی از من عذرخواهی کرد](https://www.iranintl.com/202612269117) — `00:26 IRST` / `20:56 UTC`
-  > آندونی ایرائولا، سرمربی لیورپول اعلام کرد کمک‌داور پس از گل تساوی هال‌سیتی از او عذرخواهی کرده است. هال‌سیتی زمانی گل زد که جو گومز به دستور داور برای یک دقیقه بیرون از زمین بود و لیورپول ۱۰ نفره بازی می‌کرد.
+  ![Media](media/2026-12-27/18d61ca98620bc06.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 حامد حدادی کاپیتان سابق تیم ملی بسکتبال ایران در حاشیه مراسم قهرمانی تیم هاکی روی یخ زنان استقلال گفت: «من هنوز هیچ مب...](https://t.me/IranintlTV/373224) — `04:34 IRST` / `01:04 UTC`
+  > 🔻 حامد حدادی کاپیتان سابق تیم ملی بسکتبال ایران در حاشیه مراسم قهرمانی تیم هاکی روی یخ زنان استقلال گفت: «من هنوز هیچ مبلغی نگرفتم اما فدای سر هواداران استقلال. یک‌سری آدم در آنجا بودند که دوست داشتند من شکایت کنم اما من از بچگی تیم فوتبال استقلال را دوست داشتم و حالا در رشته‌...
 
-  ![Media](media/2026-12-26/86977fc5a360be6b.jpg)
-- **`@MatinSenPaii (متین سنپای (شبکه و فیلترشکن))`** [اقا بیاید اینجا صدا وصل شد https://www.youtube.com/watch?v=ojJr03ZyrPo](https://t.me/MatinSenPaii/6166) — `00:26 IRST` / `20:56 UTC`
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [معترضان در تل‌آویو در جریان تجمعی علیه دولت آیزنکوت، با روشن کردن آتش در بزرگراه آیالون و پرتاب مواد آتش‌بازی، این مسیر ...](https://t.me/IranintlTV/373212) — `00:25 IRST` / `20:55 UTC`
-  > معترضان در تل‌آویو در جریان تجمعی علیه دولت آیزنکوت، با روشن کردن آتش در بزرگراه آیالون و پرتاب مواد آتش‌بازی، این مسیر را مسدود کردند. در جریان این اعتراض، ستون‌های دود از آتش‌های روشن‌شده به هوا برخاست و جمعیت زیادی از معترضان بزرگراه را اشغال کردند. نیروهای امنیتی اسرائیل ن...
+  ![Media](media/2026-12-27/1fa0799c7b4eb484.jpg)
+- **`ایران اینترنشنال`** [کتائب حزب‌الله پس از بازگشت هیات عراقی از تهران به نیروهایش دستور توقف اقدامات را داد](https://www.iranintl.com/202612277811) — `03:53 IRST` / `00:23 UTC`
+  > در پی بازگشت هیاتی از عراق از سفر به ایران، کتائب حزب‌الله، گروه شبه‌نظامی مورد حمایت جمهوری اسلامی، از نیروهایش خواست تا زمان صدور دستورهای جدید از سوی رهبر این گروه، از هرگونه اقدام خودداری کنند.
 
-  ![Media](media/2026-12-26/c7eb28dba06850d1.jpg)
-- **`@M4tinBeigi (متین بیگی)`** [زیبا نیست؟](https://t.me/M4tinBeigi/932) — `00:20 IRST` / `20:50 UTC`
-  > زیبا نیست؟
- https://github.com/m4tinbeigi-official
+  ![Media](media/2026-12-27/49d4d9783e076de4.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [رویترز گزارش داد کتائب حزب‌الله عراق، گروه شبه‌نظامی مورد حمایت جمهوری اسلامی، شنبه پنجم دی در بیانیه‌ای در کانال تلگرام...](https://t.me/IranintlTV/373223) — `03:32 IRST` / `00:02 UTC`
+  > رویترز گزارش داد کتائب حزب‌الله عراق، گروه شبه‌نظامی مورد حمایت جمهوری اسلامی، شنبه پنجم دی در بیانیه‌ای در کانال تلگرام خود از نیروهایش خواست تا زمان صدور دستورهای جدید از هرگونه اقدامی خودداری کنند.
 
-  ![Media](media/2026-12-26/1e23fc1146bbd798.jpg)
-- **`Hacker News`** [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/) — `00:14 IRST` / `20:44 UTC`
-  > Article URL: https://ukpirateradio.co.uk/ 
- Comments URL: https://news.ycombinator.com/item?id=51066416 
- Points: 32 
- # Comments: 0
-- **`رادیو فردا`** [ارتش اسرائیل می‌گوید رئیس ستاد نظامی حزب‌الله لبنان را هدف قرار داده است](https://www.radiofarda.com/a/israeli-military-says-it-struck-senior-hezbollah-member/33928379.html) — `00:12 IRST` / `20:42 UTC`
-  > ارتش اسرائیل روز شنبه پنجم دی اعلام کرد در حمله هوایی به جنوب بیروت، یک مقام ارشد نظامی گروه حزب‌الله لبنان را هدف قرار داده است.
+این گروه پیش‌تر از ساکنان اطراف سفارت آمریکا در بغداد خواسته بود دست‌کم ۲۵۰...
 
-  ![Media](media/2026-12-26/971b411ac8594834.jpg)
-- **`ایران اینترنشنال`** [پس از صدرنشینی و سه پیروزی پی‌درپی؛ جرایم بازیکنان و کادر فنی پرسپولیس بخشیده شد](https://www.iranintl.com/202612267505) — `00:06 IRST` / `20:36 UTC`
-  > باشگاه پرسپولیس اعلام کرد با پیشنهاد پیمان حدادی، مدیرعامل باشگاه و تصویب هیأت‌مدیره، جرایم بازیکنان و اعضای کادر فنی تیم فوتبال این باشگاه که پس از شکست خانگی مقابل فجرسپاسی اعلام شده بود، به طور کامل بخشیده شد.
+  ![Media](media/2026-12-27/27c63d3729668d6a.jpg)
+- **`بی‌بی‌سی فارسی`** [جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟](https://www.bbc.com/persian/articles/cxnvv36dyq55o?at_medium=RSS&at_campaign=rss) — `03:24 IRST` / `23:54 UTC`
+  > اقتصاد کشورهای خلیج فارس قرن‌هاست با دریا پیوند دارد از ماهیگیری و تجارت مروارید گرفته تا صادرات نفت و گاز و تبدیل شدن منطقه به یکی از مراکز اصلی انرژی و تجارت جهانی.
 
-  ![Media](media/2026-12-26/f2dd7194d54e0308.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [خبرگزاری فرانسه شنبه پنجم دی با بررسی داده‌های پروازی گزارش داد ارتش آمریکا در ۲۴ ساعت گذشته ۱۹ هواپیمای سوخت‌رسان نظامی...](https://t.me/IranintlTV/373211) — `00:01 IRST` / `20:31 UTC`
-  > خبرگزاری فرانسه شنبه پنجم دی با بررسی داده‌های پروازی گزارش داد ارتش آمریکا در ۲۴ ساعت گذشته ۱۹ هواپیمای سوخت‌رسان نظامی را به ایالت فلوریدا، در نزدیکی کوبا، منتقل کرده است. این جابه‌جایی هم‌زمان با گمانه‌زنی‌ها درباره احتمال عملیات نظامی آمریکا علیه کوبا صورت گرفته است.
+  ![Media](media/2026-12-27/ad29d8ed5cc82f57.jpg)
+- **`Hacker News`** [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) — `03:08 IRST` / `23:38 UTC`
+  > Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models 
+ Comments URL: https://news.ycombinator.com/item?id=51068225 
+ Points: 22 
+ # Comments: 5
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | شنبه ۵ دی](https://t.me/IranintlTV/373222) — `02:56 IRST` / `23:26 UTC`
+  > 🎧 نسخه صوتی اخبار شبانگاهی | شنبه ۵ دی
+ @iranintlTV
+- **`Hacker News`** [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html) — `02:49 IRST` / `23:19 UTC`
+  > Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html 
+ Comments URL: https://news.ycombinator.com/item?id=51068052 
+ Points: 22 
+ # Comments: 4
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه](https://t.me/IranintlTV/373221) — `02:49 IRST` / `23:19 UTC`
+  > 🎧 نسخه صوتی سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+ @iranintlTV
+- **`ایران اینترنشنال`** [واکنش تند مارسکا به اشتباه‌های دوناروما: شاید به او استراحت بدهیم](https://www.iranintl.com/202612260761) — `02:39 IRST` / `23:09 UTC`
+  > جان‌لوییجی دوناروما، دروازه‌بان منچسترسیتی در دقیقه ۴۱ در بازی امشب با نیوکاسل با پرتاب دستی، توپ را به مورفی، مهاجم حریف رساند، اشتباهی که منجر به گل تساوی شد. این چهارمین اشتباه منجر به گل او در این فصل و بیشترین آمار در لیگ برتر است.
 
-این ...
+  ![Media](media/2026-12-27/ad1885d3f0fb536d.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «با نزدیک شدن به نخستین سالگرد کشتار معترضان در دی‌ماه، ایران با پدیده‌ای ...](https://t.me/IranintlTV/373220) — `02:31 IRST` / `23:01 UTC`
+  > مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «با نزدیک شدن به نخستین سالگرد کشتار معترضان در دی‌ماه، ایران با پدیده‌ای بی‌سابقه روبه‌روست؛ برگزاری هم‌زمان هزاران مراسم سالگرد کشته شدگان. هراس جمهوری اسلامی از این رویداد، به افزایش فشار بر خانواده‌های دادخواه برای جلوگیری از ب...
 
-  ![Media](media/2026-12-26/2384a587e694646b.jpg)
-- **`AP News Wire`** [Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5) — `23:59 IRST` / `20:29 UTC`
-  > Russia hits Kyiv with missiles after Christmas truce ends, killing 1    AP News
-- **`Hacker News`** [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) — `23:53 IRST` / `20:23 UTC`
-  > Article URL: https://rysana.com/ftlc 
- Comments URL: https://news.ycombinator.com/item?id=51066178 
- Points: 14 
- # Comments: 10
+  ![Media](media/2026-12-27/33eb201db094c2de.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «هم‌زمان با تشدید سرما و شیوع آنفولانزا در ایران، اصرار آموزش‌وپرورش بر حض...](https://t.me/IranintlTV/373219) — `02:30 IRST` / `23:00 UTC`
+  > مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «هم‌زمان با تشدید سرما و شیوع آنفولانزا در ایران، اصرار آموزش‌وپرورش بر حضور دانش‌آموزان در مدارسی که سیستم‌های گرمایشی آنها خاموش است، نگرانی خانواده‌ها را افزایش داده؛ وضعیتی که به یک بحران ملی تبدیل شده و سلامت دانش‌آموزان را به...
+
+  ![Media](media/2026-12-27/c2962925e6130a32.jpg)
+- **`AP News Wire`** [Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5) — `02:26 IRST` / `22:56 UTC`
+  > Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba    AP News
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سقوط دومینووار خاکریزهای سپاه در خاورمیانه؛ دیروز دمشق، امروز بیروت و بغداد.](https://t.me/IranintlTV/373218) — `02:25 IRST` / `22:55 UTC`
+  > سقوط دومینووار خاکریزهای سپاه در خاورمیانه؛ دیروز دمشق، امروز بیروت و بغداد.
+
+دولت لبنان در مسیر خلع سلاح حزب‌الله و علی‌الزیدی در عراق رویاروی جمهوری اسلامی و کتائب حزب‌الله.
+
+آیا پس از اخراج جمهوری اسلامی از سوریه، حالا نوبت به پایان نفوذ چند دهه‌ای سپاه در عراق و لبنان رسید...
+
+  ![Media](media/2026-12-27/645f2c6ab55fc9f3.jpg)
 
 ---
 
 ## 🗄 آرشیو بولتن‌های ۳۰ دقیقه‌ای (Interval Archive)
 
+- 📅 [2026-12-27 - ساعت 01:00](news/2026-12-27/01-00.md)
 - 📅 [2026-12-26 - ساعت 21:30](news/2026-12-26/21-30.md)
 - 📅 [2026-12-26 - ساعت 17:30](news/2026-12-26/17-30.md)
 - 📅 [2026-12-26 - ساعت 12:30](news/2026-12-26/12-30.md)
@@ -132,7 +142,6 @@
 - 📅 [2026-12-08 - ساعت 04:00](news/2026-12-08/04-00.md)
 - 📅 [2026-12-07 - ساعت 14:30](news/2026-12-07/14-30.md)
 - 📅 [2026-12-07 - ساعت 03:00](news/2026-12-07/03-00.md)
-- 📅 [2026-12-06 - ساعت 21:30](news/2026-12-06/21-30.md)
 
 ---
 توسعه‌یافته برای استقرار سبک و مداوم بر روی اوبونتو ARM64.
