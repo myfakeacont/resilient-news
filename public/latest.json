@@ -1,75 +1,997 @@
 {
-  "generated_at_utc": "2026-12-29T18:39:19.966223+00:00",
-  "generated_at_tehran": "2026-12-29T22:09:19.966223+03:30",
+  "generated_at_utc": "2026-12-30T00:17:14.350831+00:00",
+  "generated_at_tehran": "2026-12-30T03:47:14.350831+03:30",
   "article_count": 100,
   "articles": [
     {
-      "hash": "c8d0db422c653593",
-      "title": "حمله آمریکا به کوبا؛ نشست اضطراری شورای امنیت سازمان ملل",
+      "hash": "25c9d6ee320c85df",
+      "title": "ایران به کره جنوبی برای حضور نظامی در تنگه هرمز هشدار داد",
+      "link": "https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss",
+      "summary": "اسماعیل بقائی، سخنگوی وزارت خارجه ایران، تصمیم کره جنوبی برای گسترش محدوده عملیاتی یگان «چونگ‌هه» به تنگه هرمز را غیرمسئولانه و غیرقابل توجیه خوانده و نسبت به عواقب آن هشدار داده است. در جلسه اضطراری شورای امنیت در مورد حمله آمریکا به کوبا، چین، روسیه و سازمان ملل متحد این حمله را محکوم کردند. دبیرکل سازمان ملل حمله را غیرقانونی خواند و چین هم آمریکا را به پیشبر «قانون جنگل» متهم کرد. در مقابل سفی...",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-30T00:17:17.625438+00:00",
+      "published_epoch": 1798589837,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c94/live/23d02610-03e3-11f2-83aa-1be806eb3ef7.jpg"
+      ],
+      "local_media_path": "media/2026-12-30/c9bbe2ac5217ab8d.jpg"
+    },
+    {
+      "hash": "e9fe302aa6f2b90f",
+      "title": "آنچه گذشت؛ جلسه فوری شورای امنیت درباره حمله آمریکا به کوبا",
       "link": "https://www.bbc.co.uk/persian/live/cjx22e75vp4gt?at_medium=RSS&at_campaign=rss",
-      "summary": "در جلسه اضطراری شورای امنیت در مورد حمله آمریکا به کوبا، چین، روسیه و سازمان ملل متحد این حمله را محکوم کردند. دبیرکل سازمان ملل حمله را غیرقانونی خواند و چین هم آمریکا را به پیشبر «قانون جنگل» متهم کرد. بریتانیا هم گفت نمی‌تواند از این حمله حمایت کند. در مقابل سفیر آمریکا گفت که دونالد ترامپ به وظیفه خود برای حافطت از آمریکا عمل کرده و واشنگتن اجازه نخواهد داد کوبا به «حوثی‌های کارائیب» بدل شود. ...",
+      "summary": "اسماعیل بقائی، سخنگوی وزارت خارجه ایران، تصمیم کره جنوبی برای گسترش محدوده عملیاتی یگان «چونگ‌هه» به تنگه هرمز را غیرمسئولانه و غیرقابل توجیه خوانده و نسبت به عواقب آن هشدار داده است. در جلسه اضطراری شورای امنیت در مورد حمله آمریکا به کوبا، چین، روسیه و سازمان ملل متحد این حمله را محکوم کردند. دبیرکل سازمان ملل حمله را غیرقانونی خواند و چین هم آمریکا را به پیشبر «قانون جنگل» متهم کرد. در مقابل سفی...",
       "source_id": "bbc_persian",
       "source_name": "BBC Persian",
       "source_name_fa": "بی‌بی‌سی فارسی",
       "category": "persian",
-      "published_at": "2026-12-29T18:39:22.528269+00:00",
-      "published_epoch": 1798569562,
+      "published_at": "2026-12-30T00:17:17.625630+00:00",
+      "published_epoch": 1798589837,
       "rtl": true,
       "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06dc/live/8ac0a850-039c-11f2-95fd-433a5331e6e7.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d5b/live/a58c7630-03d5-11f2-987f-918cf10ebde9.png"
       ],
+      "local_media_path": "media/2026-12-30/b5ee184ed0361225.jpg"
+    },
+    {
+      "hash": "f55af0361391755a",
+      "title": "🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۸ دی",
+      "link": "https://t.me/IranintlTV/373677",
+      "summary": "🎧 نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۸ دی\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-30T00:13:40+00:00",
+      "published_epoch": 1798589620,
+      "rtl": true,
+      "raw_media_urls": [],
       "local_media_path": null
     },
     {
-      "hash": "d3b3f9f87973d670",
-      "title": "آنچه گذشت: ترامپ: نیروی فضایی آمریکا فعالیت بسیار کمی را در تاسیسات کوه کلنگ مشاهده کرده است",
-      "link": "https://www.bbc.co.uk/persian/live/c3grrn4xdj1vt?at_medium=RSS&at_campaign=rss",
-      "summary": "دونالد ترامپ گفت که نیروی فضایی آمریکا فعالیت چندانی را در تاسیسات هسته‌ای کوه کلنگ ایران مشاهده نکرده است اما همین فعالیت اندک هم قابل قبول نیست. این در حالیست که ایران بار دیگر تاکید کرد تا وقتی محاصره دریایی برداشته و تحریم‌ها لغو نشوند مذاکره با آمریکا معنایی نخواهد داشت.",
+      "hash": "e1d6083f653983e8",
+      "title": "کامبیز حسینی در مخالفت با مصادرهٔ سیاسی کشته‌شدگان دی‌ماه، از معنای «جاویدنام» می‌گوید و از مسئولیتی که این واژه بر دوش ...",
+      "link": "https://t.me/IranintlTV/373676",
+      "summary": "کامبیز حسینی در مخالفت با مصادرهٔ سیاسی کشته‌شدگان دی‌ماه، از معنای «جاویدنام» می‌گوید و از مسئولیتی که این واژه بر دوش ما می‌گذارد.\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\n https://youtu.be/YLMtIJ4-PNs \n @iranintltv",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:58:52+00:00",
+      "published_epoch": 1798588732,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/Te0lbfukjWDGaz9CPGUaLZh-o7M9Fv_11JFioR_68lRT6_pcYFK9yW_fXjg0Mons3n1wmM9OzN7gJ2YoXhBD3Yg58zd4WBqu0AAnT_5T8uwcjMe-8TtZr5xwyfRLgSRqUZfXN3fxcbZKMB6pZ2zqkxZ1J4XkZ_9FZUM_3hl44J12SlwRACcxR8xJ3QHKpTBt1agFf_XdCIYuOsbpvQvpZsPwcM9dvsCsWXaWTjCC5w_vK4UmAmqKCXRXS36nL-xt61Y1lJUTDPsuvj9AYUqNdBLfXpImE4AHuHqLfKY2qfPFIWzdDHDTsXAIoONg46Mee4uvnnpUMxDC6QJMtTkv4A"
+      ],
+      "local_media_path": "media/2026-12-30/0cd3a02f97e07fe6.jpg"
+    },
+    {
+      "hash": "00cd18a778743f77",
+      "title": "مسعود از کرج: «دخترم رو کشتن، هر روز هم زنگ می‌زنن و تهدیدمون می‌کنن که سالگرد نگیرید»",
+      "link": "https://t.me/IranintlTV/373675",
+      "summary": "مسعود از کرج: «دخترم رو کشتن، هر روز هم زنگ می‌زنن و تهدیدمون می‌کنن که سالگرد نگیرید»\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\n https://youtu.be/YLMtIJ4-PNs \n @iranintltv",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:50:43+00:00",
+      "published_epoch": 1798588243,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/llOUyM6Rllga10139vCt6mlMM9sY5MPl6lCyiMluebnVH_xbTnMaXyoc3Cb0XUopRAJWf-PpzY6I1eAGcZ7-kQTACJ8qZdw5Y6EyIrRPsfKB1gHoppKMEkgZvFfFAbIAPb3xuxOTGstK0OF-2uUfYD4xIq7dCQLKRKKYpcjAKmw6Bgkte7AHXvkUVldPHcnSqfNXFyz9pnRKFro0S4lQEoacwa1eNKiM3R2tvACSoRQE9T4zVvb0dO1KCNSASDnILb2A-sCXg6ZASfiFxI5Spcdg-12ZIe4-AQRQifACcUoEd0lRT5KMd6R2tJmibui7-mIC50Z_qEeuxkH2GmTw8w"
+      ],
+      "local_media_path": "media/2026-12-30/3332b236da211126.jpg"
+    },
+    {
+      "hash": "9fdb1a97163583ee",
+      "title": "غزال از قصر شیرین: «یکی از اقوام ما رو کشتن و مجبورمون کردن سکوت کنیم»",
+      "link": "https://t.me/IranintlTV/373674",
+      "summary": "غزال از قصر شیرین: «یکی از اقوام ما رو کشتن و مجبورمون کردن سکوت کنیم»\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\n https://youtu.be/YLMtIJ4-PNs \n @iranintltv",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:48:22+00:00",
+      "published_epoch": 1798588102,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/Peh4FMBGl8rXI4wqufYRh-jNcOYwLktpSArUEOnaSkCu5_LFs3yPb0fWHtaNM9BXESVBDEc2sYzN96DhB70l3XF8y4ZzgFtCAfleY6Rsp2fFNCfk-TlG8-A8QdoqBOYBTlpI8vhydUmA0j47w_Yf2tqouGJHH9UP9AnWoxEwO4sfO3Z0QMbaVu_Pk6jGhrYNlcszU1AcoJ-X_n9mXESqODuK_GsNJfiTwGbzL1lGFN3LYzyC-8Esh7JQJDIp3PhjkJSEx8cLruiv3Cev_uvRJvr2CEvTystB9iz3j-Jypx-e9qjYGfBAYesgLxwZDz88pn24RorGPi9sP_jIEugALw"
+      ],
+      "local_media_path": "media/2026-12-30/2743f473557e65ed.jpg"
+    },
+    {
+      "hash": "3c47abc27dcbe223",
+      "title": "در حال حاضر رو تمام اپراتورها حداقل یک حالت فعال وارپ وجود داره، اگه نمیتونید متصل بشین احتمالا یه مشکلی از سمت خودتون و...",
+      "link": "https://t.me/patt_channel_x/297",
+      "summary": "در حال حاضر رو تمام اپراتورها حداقل یک حالت فعال وارپ وجود داره، اگه نمیتونید متصل بشین احتمالا یه مشکلی از سمت خودتون وجود داره.",
+      "source_id": "tg_patt_channel_x",
+      "source_name": "@patt_channel_x",
+      "source_name_fa": "@patt_channel_x (کانال پترنی‌ها)",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:47:10+00:00",
+      "published_epoch": 1798588030,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "decd0c493f78618f",
+      "title": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «سرنگونی جمهوری اسلامی به خواست اصلی اکثریت مردم ایران تبدیل شده و آنچه با...",
+      "link": "https://t.me/IranintlTV/373673",
+      "summary": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «سرنگونی جمهوری اسلامی به خواست اصلی اکثریت مردم ایران تبدیل شده و آنچه باقی مانده، مسئله زمان است؛ حکومتی که مشروعیت، مقبولیت و کارآمدی خود را از دست داده و تنها با تکیه بر سرکوب در قدرت مانده، روزبه‌روز ضعیف‌تر و مردم در برابر آن قدرتمندتر می‌شوند.»\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:38:53+00:00",
+      "published_epoch": 1798587533,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/l0_sRHbnGLvXdbhDvtk0wMfT04zIBh-RQyJBRDO_INBdqN4T9DNwsWZtzkpvrkJhY2eWg6yzMHMLHjk9453p8A1LtEAuJ4W_OZf3xxKO5IsRqsPni2G8ihYY1OkxXwpDoY5cBY6qCwMbuo0QFLBUASswpLvVIpoudZ1slWxviVQPwH97gXrm9CIzlf7xF-OjnNzR3ArurO1ZZutVWVL_ElDRkdR9TqO8tN1jHTT0zJiMcGgGqKz8ccZCbObanXIYf4Z-9q0bRAuQzUgHQ8t-tzrZ8PVoJ0q2PYl00bG0Hr4MtTfghhUtbqZowUwRBsP95NE4XeYcSBxnyTPlJHFNKA"
+      ],
+      "local_media_path": "media/2026-12-30/65901f534ef3d860.jpg"
+    },
+    {
+      "hash": "aaafe545b6f3ae6f",
+      "title": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «مسدود شدن راه‌های تغییر مسالمت‌آمیز و تداوم سرکوب، شکاف میان مردم و جمهور...",
+      "link": "https://t.me/IranintlTV/373672",
+      "summary": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «مسدود شدن راه‌های تغییر مسالمت‌آمیز و تداوم سرکوب، شکاف میان مردم و جمهوری اسلامی را به نقطه‌ای رسانده که دیگر امکان مصالحه وجود ندارد؛ حکومتی که می‌خواهد با سرکوب در قدرت بماند، در برابر اکثریت مردمی قرار گرفته که خواهان سرنگونی هرچه سریع‌تر آن هستند.»\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:35:30+00:00",
+      "published_epoch": 1798587330,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/VEIFI09yDd6QybB2prkKRytvd02KoXOlcgsMzLQXOpRxXgCLvQdeadvM40OFWmtarNELLnBkNlIsz5L4NZ76yDGl-RLKUun0k15mm_74SStLQuLV8rigmEKn1mEWJTvfc0E5TAnqYGKV3D49xNDRyf1mXlxioumyPotBWyEX6UTshK72IS0HhIVNMeLMXmF0ifb3FudSe6iPYnEh5UML5xI9zlgEeIepyZdM_j0iunTCFI0sRy3v9GlAWZEjaMpeLT3G6rCNvFAa7dFbSFAh7Tt9eXlMlfmGX_fm4Q-g9GA9lhREdDPBDnDhBLkrBdjn5ERoyVwRao-ho5FgRJkJWg"
+      ],
+      "local_media_path": "media/2026-12-30/fe9dffba3d46c28c.jpg"
+    },
+    {
+      "hash": "eda1d1e9558352a1",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ \n Comments URL: https://news.ycombinator.com/item?id=51111927 \n Points: 29 \n # Comments: 0",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T23:33:38+00:00",
+      "published_epoch": 1798587218,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "caf685456b7c1009",
+      "title": "دوشنبه تهدید به حمله، سه‌شنبه سخن از نزدیکی به توافق؛ ترامپ واقعاً چه می‌خواهد؟",
+      "link": "https://t.me/IranintlTV/373671",
+      "summary": "دوشنبه تهدید به حمله، سه‌شنبه سخن از نزدیکی به توافق؛ ترامپ واقعاً چه می‌خواهد؟\n\nبازی دوگانه ترامپ با جمهوری اسلامی؛ فشار برای توافق یا زمینه‌سازی برای حمله مجدد؟\n\nارزیابی مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:32:56+00:00",
+      "published_epoch": 1798587176,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/bHQeup8g-YriGff8mybflMAuXtXkl10C_8ZUI4VZmEmU-V6YDOpTN4eMTqTPZrdjVfHGTgX_t5ClBv3qwYCr4tZwdVZXGfQFUBo14wqYSLCz9xU4p7F78T_50VEwwLykeR4IMqobQAm_0A3aRXQcEozb8IWF4wKL108y-rw2zgq6G729Qjx4_42oM5st1frX75Ji97aOeV4-ZTvZOMtG1PEim4vimoms3kDfuPDNaghKcKnnbTH1NAFZsPhzyWgPHCB7HDOQ2gBdhKTK1iPKCpS1OPIeh8eLoGZG7JCJkT3fMK51Zd5a_yjlnl5ccZqvZffjb2CbCCUwMMX9qs7FFg"
+      ],
+      "local_media_path": "media/2026-12-30/cd77b21a992f28fb.jpg"
+    },
+    {
+      "hash": "ccf9db944a99f7e6",
+      "title": "🎧 نسخه صوتی سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟",
+      "link": "https://t.me/IranintlTV/373670",
+      "summary": "🎧 نسخه صوتی سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:25:39+00:00",
+      "published_epoch": 1798586739,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "6e239a02074449e4",
+      "title": "🔻️ الساندرو دل‌پیرو، ستاره پیشین فوتبال ایتالیا در اجلاس جهانی ورزش در دبی پیشنهاد کرد تعداد بازیکنان فوتبال به ۱۰ نفر د...",
+      "link": "https://t.me/IranintlTV/373669",
+      "summary": "🔻️ الساندرو دل‌پیرو، ستاره پیشین فوتبال ایتالیا در اجلاس جهانی ورزش در دبی پیشنهاد کرد تعداد بازیکنان فوتبال به ۱۰ نفر در هر تیم کاهش یابد: بعضی مسابقات بیش از حد تاکتیکی و واقعا خسته‌کننده شده‌اند. دوست دارم بازی آزادانه‌تر و شادتر باشد. فقط ایده مطرح می‌کنم؛ دیوانه نیستم.»\n\n 🔹 اجلاس جهانی ورزش در دبی با نشستی درباره فوتبال به پایان رسید. شماری از اسطوره‌های این ورزش به همراه پیرلوییجی کولینا، یکی از شناخته‌شده‌ترین داوران تاریخ، در این نشست شرکت کردند.\n\n 🔹 دل‌پیرو پیشنهاد داد فوتبال به رقابتی ۱۰ نفره تبدیل شود. او گفت: «بعضی مسابقات واقعا خسته‌کننده‌اند و بیش از حد تاکتیکی شده‌اند. این فوتبالی نیست که دوست داشته باشم. مالکیت توپ سه یا چهار دقیقه ادامه پیدا می‌کند، تیم صاحب توپ به‌آرامی جلو می‌رود و تیم دیگر در یک خط منتظر می‌ماند و دفاع می‌کند.»\n\n 🔹 پیتر اشمایکل، دروازه‌بان پیشین منچستریونایتد هم در بخشی از نشست خواستار بازگشت به گذشته و کنار گذاشتن کمک‌داور ویدیویی شد.\n\n جزییات بیشتر \n\n @iranintltvsport",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:21:54+00:00",
+      "published_epoch": 1798586514,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/C-gS7tKVRjxb1iTGFo11u_ToWA58pNX-Sp5j-JR-TZexbdMHBgH5vDmaDMbaMXlgJ9_2dvlQApr-FNpBgDDU5o7EgJu5YmJ05MNIK7fVh2vygBNJgYO7LW8RDg_qMxK4PbwO82Rhw5nF5fUwAvfBaonKnQoWQXkvni6lXU4JXEhCSPrHtvndcup2rJVwYmp9yjFofkTaKlMeYQWSVXOT85AGk8bGrrKq_h-4WuxUlJMTIeV4UVUi1vU5N5UG-8stua39_F4svgoHN0uqhKcibPTavt4C3jMyAbxmHiwc9qghRsUlcBgIWxQ2KyoA3ZzbyZMHVJ71eAbA6KXXnumJRQ.jpg"
+      ],
+      "local_media_path": "media/2026-12-30/ea3a77020acae6ba.jpg"
+    },
+    {
+      "hash": "460ea6a01da72cb6",
+      "title": "🎧 نسخه صوتی برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟",
+      "link": "https://t.me/IranintlTV/373667",
+      "summary": "🎧 نسخه صوتی برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟\n @iranintlTV",
+      "source_id": "tg_IranintlTV",
+      "source_name": "@IranintlTV",
+      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
+      "category": "telegram",
+      "published_at": "2026-12-29T23:15:51+00:00",
+      "published_epoch": 1798586151,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "e501894c8b4be066",
+      "title": "Judge says paid access to Trump's social media posts likely unconstitutional - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
+      "summary": "Judge says paid access to Trump's social media posts likely unconstitutional    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T23:07:56+00:00",
+      "published_epoch": 1798585676,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "006759c92bd7127a",
+      "title": "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+      "link": "https://www.bbc.com/persian/articles/cq399vw8p2wlo?at_medium=RSS&at_campaign=rss",
+      "summary": "آمریکا پس از مواجهه با انتقادات شدید قدرت‌های جهانی در سازمان ملل متحد که از این کشور خواستند از حملات بیشتر علیه کوبا خودداری کند، اصرار کرد که کوبا یک «تهدید نظامی تهاجمی رو به رشد» محسوب می‌شود. مایک والتز، نماینده آمریکا در سازمان ملل متحد، گفت که این حملات با هدف محافظت از قلمرو آمریکا و خطوط کشتیرانی بین‌المللی انجام شده و به کوبا اجازه داده نخواهد شد که «پهپادهای انتحاری یک‌طرفه... درست در ...",
       "source_id": "bbc_persian",
       "source_name": "BBC Persian",
       "source_name_fa": "بی‌بی‌سی فارسی",
       "category": "persian",
-      "published_at": "2026-12-29T18:39:22.528534+00:00",
-      "published_epoch": 1798569562,
+      "published_at": "2026-12-29T22:50:14+00:00",
+      "published_epoch": 1798584614,
       "rtl": true,
       "raw_media_urls": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2cf/live/b8d674f0-02e7-11f2-93fb-ad5532332e86.jpg"
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26a5/live/11556670-03da-11f2-857b-116d6e26972c.jpg"
+      ],
+      "local_media_path": "media/2026-12-30/a7d652339bc068f1.jpg"
+    },
+    {
+      "hash": "b58e734f55508f30",
+      "title": "رویترز: اسرائیل در سال ۱۴۰۴ درباره تهدید پهپادهای ایرانی در کوبا به آمریکا هشدار داده بود",
+      "link": "https://www.iranintl.com/202612291579",
+      "summary": "رویترز گزارش داد اسرائیل تابستان ۱۴۰۴ اطلاعاتی درباره تحویل پهپادهای جمهوری اسلامی به کوبا و احتمال هدف قرار گرفتن اقامتگاه دونالد ترامپ در فلوریدا به او ارائه کرده بود. نهادهای اطلاعاتی آمریکا تاکنون تحویل پهپادها یا قصد تهران برای حمله به آمریکا را تایید نکرده‌اند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T22:36:11+00:00",
+      "published_epoch": 1798583771,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/b9df3616d3d9f50e97a2198f05466fa564436dc8-5400x3600.jpg?rect=0,387,5400,2826&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/a5e280e1a7c0d59e.jpg"
+    },
+    {
+      "hash": "9af6bbc31666e22c",
+      "title": "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
+      "link": "https://www.bbc.com/persian/articles/cqe99ne38vxko?at_medium=RSS&at_campaign=rss",
+      "summary": "یک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس بازداشت کردند و به آمریکا بردند. یک سال بعد، مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از همکارانش همچنان در قدرتند.",
+      "source_id": "bbc_persian",
+      "source_name": "BBC Persian",
+      "source_name_fa": "بی‌بی‌سی فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T22:28:35+00:00",
+      "published_epoch": 1798583315,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/698b/live/4fd36900-02c3-11f2-8f7a-674c63c71558.jpg"
+      ],
+      "local_media_path": "media/2026-12-30/89cc28d0ec22435a.jpg"
+    },
+    {
+      "hash": "b0526db665cd3d1f",
+      "title": "اورتون ۰-۰ منچسترسیتی؛ کلین‌شیت در بدموقع‌ترین تساوی برای سیتی بدست آمد",
+      "link": "https://www.iranintl.com/202612299592",
+      "summary": "تیم‌های فوتبال اورتون و منچسترسیتی در هفته هجدهم لیگ برتر بدون گل مساوی کردند. سیتی پس از این تساوی با سه امتیاز اختلاف نسبت به آرسنال در رتبه دوم قرار گرفت و فرصت حفظ حداقل فاصله را از دست داد.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T22:25:08+00:00",
+      "published_epoch": 1798583108,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/984bf52934bb30166ad7d529a23d4d2d1deba154-2016x1439.jpg?rect=0,192,2016,1055&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/533337bd67e31d75.jpg"
+    },
+    {
+      "hash": "0dbf38ca41af99ff",
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ \n Comments URL: https://news.ycombinator.com/item?id=51110905 \n Points: 170 \n # Comments: 92",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T22:09:08+00:00",
+      "published_epoch": 1798582148,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "765519b6e0d5ed8c",
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm9Uckp3ZUFKVmw1WkR3OWo0RGZpdUktdEJlR2NSMDVSSi1MSG1ZeTJsak5mNHN2OUJ6OWFWOVNQYWRiREVnaDhHR1d4anJJdmg5WFkwb0Y5cTNJUEtubzNUeGd4UEt3cXllbjFKVmplWktfbmd3VTJ5Q2RBSlhldmt6Rmc0ZWc1LWg4di1SU3FqMUJPYkZ1VDlMdXhJNnNLd2dBNw?oc=5",
+      "summary": "US judge blocks Kalshi, Coinbase stock perpetuals    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T21:58:35+00:00",
+      "published_epoch": 1798581515,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "c4bffecc31c6e4c1",
+      "title": "Two Arizona Air National Guard fighter jets collide on Tucson runway - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+      "summary": "Two Arizona Air National Guard fighter jets collide on Tucson runway    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T21:52:22+00:00",
+      "published_epoch": 1798581142,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "846d5be0668c197c",
+      "title": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1AwVTJNcmVIYm9TNm9ZX3ptX0MxdkdYZFMwVWl6UHA3Ny1wUUtUZk41dWNpS0Q5WlZ6T2dBUkVFNDFSVnZuRUczRnZlM3NkVEhoVG02MTNBbWg0X1BIemhRWjhHeW9FWUt5VUlXdHpGNXNwMUFlbXBpNW1nUTFTc1hfeV9NdXE3SkhwWEhWZU5mZHhkcWxuNFJIVUVZeUhycFNad25VM2RBdE5WNk5HZ29DbHdMenZNbFFMRjVNSnV0X1RGZ3c0THhKTQ?oc=5",
+      "summary": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T21:44:28+00:00",
+      "published_epoch": 1798580668,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "d643bdfe2bbd2ad5",
+      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T21:43:43+00:00",
+      "published_epoch": 1798580623,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "f4a814dfcfb71ac9",
+      "title": "String operations are evil, pick a better data structure instead",
+      "link": "https://boppreh.com/strings",
+      "summary": "Article URL: https://boppreh.com/strings \n Comments URL: https://news.ycombinator.com/item?id=51110347 \n Points: 50 \n # Comments: 15",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T21:29:12+00:00",
+      "published_epoch": 1798579752,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "74f60098abad1b30",
+      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+      "summary": "France, UK make rare break with NATO-ally US over Cuba strikes at UN    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T21:28:34+00:00",
+      "published_epoch": 1798579714,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "ede39b3fb5c9820f",
+      "title": "مدیرعامل استقلال در پایان نیم‌فصل: یک نتیجه نمی‌تواند معیار سنجش باشد",
+      "link": "https://www.iranintl.com/202612297267",
+      "summary": "مصطفی متدین، مدیرعامل استقلال پس از شکست آبی‌پوشان در برابر خیبر خرم‌آباد و از دست‌رفتن صدرنشینی نیم‌فصل اول لیگ برتر، در پیامی نوشت: «آنچه استقلال در نیم‌فصل نخست لیگ برتر به نمایش گذاشت، جلوه‌ای از تعهد، شایستگی، غیرت و ظرفیت بالای این مجموعه بود.»",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T21:20:46+00:00",
+      "published_epoch": 1798579246,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/5ff7be819fffc7f10b2ab6e98b8b4926dc3fed2e-1280x827.jpg?rect=0,115,1179,617&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/88871ae51117fc11.jpg"
+    },
+    {
+      "hash": "36ae34e8a8b9f5eb",
+      "title": "پایان خوش نیم‌فصل اول لیگ برتر فوتبال برای پرسپولیس",
+      "link": "https://www.iranintl.com/202612291753",
+      "summary": "با برگزاری دیدارهای معوقه هفته سیزدهم لیگ برتر فوتبال ایران، پرسپولیس در پی شکست استقلال مقابل خیبر خرم‌آباد، نیم‌فصل نخست را با صدرنشینی به پایان رساند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T21:12:36+00:00",
+      "published_epoch": 1798578756,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/065d11b88366d8c35b4184f0fdcf11b4280aadbb-1280x838.jpg?rect=79,78,1133,593&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/54635ff9408a5aae.jpg"
+    },
+    {
+      "hash": "87d079f899680478",
+      "title": "جشنواره «رقص خرس‌ها» در رومانی؛ صدها نفر با پوست خرس واقعی رقصیدند",
+      "link": "https://parsi.euronews.com/video/2026/12/29/hundreds-dance-in-real-bearskins-at-romanias-centuries-old-dancing-bears-festival",
+      "summary": "رقاصان با پوست خرس واقعی در شمال‌شرقی رومانی در آیینی باستانی رژه می‌روند؛ رسمی که گفته می‌شود بدی را دور کرده و برای سال نو خوش‌شانسی می‌آورد.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T21:02:46+00:00",
+      "published_epoch": 1798578166,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "4c0d526c9d8d2890",
+      "title": "خورخه ماسویدال و چند مبارز کوبایی یو‌اف‌سی از حمله نظامی آمریکا علیه کوبا حمایت کردند",
+      "link": "https://www.iranintl.com/202612290369",
+      "summary": "خورخه ماسویدال، چهره کوبایی‌تبار یو‌اف‌سی، در یک تجمع از حملات آمریکا به کوبا استقبال کرد و از دونالد ترامپ و مارکو روبیو تشکر کرد. او این حملات را گامی به سوی انتخابات آزاد، آزادی زندانیان سیاسی و تغییر حکومت در کوبا دانست.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T20:52:00+00:00",
+      "published_epoch": 1798577520,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/944ca8b8deaedd9998e1d989a75c3502078319e6-941x1255.jpg?rect=0,195,941,492&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/ebee832eea99fe28.jpg"
+    },
+    {
+      "hash": "5f58fa730940db2c",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” \n\n Comments URL: https:/...",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T20:50:58+00:00",
+      "published_epoch": 1798577458,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "59b360be90f5a561",
+      "title": "ایده طراحی جالب برای دونیت پول، یکی اینو ریالیشو درست کنه جالبه 😁 @Linuxor",
+      "link": "https://t.me/Linuxor/7081",
+      "summary": "ایده طراحی جالب برای دونیت پول، یکی اینو ریالیشو درست کنه جالبه 😁 @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T20:44:36+00:00",
+      "published_epoch": 1798577076,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/IKakpE46wl8GnvyK-WalKi-jdepBo90jy2zVFST4o8EpXf7uVr56PS7invwH3WQxZ7uf8U-2iRHUdFXC3IBG0oECjddSAL8XWEB1JnPJ5YV7c7pO3xc5sutiDeUwSjbR0mphpMe1lj3ygZaZD4yKF3qk61RhloMBq-HbHZLXqYeuq5veVgk_iNWcn1QU7i42_8-EOg4ZP0jqNieYz90_6ZaZF4hTYeVy6Ins7TImZ1p3hbddhDH37FpJr2rNXAshcJLzXSHenjGTIfeGMXt78yK9vtiF5a9Q3KsF6xzy6SBnwA8eQ5euc17SAWymiH38DKIeqQKKdn8L2v2q_-fSkA"
+      ],
+      "local_media_path": "media/2026-12-30/abe335e11afe6c12.jpg"
+    },
+    {
+      "hash": "2bee95b436e75196",
+      "title": "گوترش: حملات آمریکا به کوبا نقض حقوق بین‌الملل است",
+      "link": "https://parsi.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
+      "summary": "حمله به هاوانا با محکومیت گسترده جامعه بین‌المللی روبه‌رو شده و به برگزاری تجمع‌های اعتراضی در شماری از شهرهای بزرگ اروپا، از جمله پاریس، برلین و مادرید منجر شده است.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T20:23:08+00:00",
+      "published_epoch": 1798575788,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "122cd3d8082a899c",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 \n Comments URL: https://news.ycombinator.com/item?id=51109304 \n Points: 129 \n # Comments: 22",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T20:17:47+00:00",
+      "published_epoch": 1798575467,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "978a494ec2984803",
+      "title": "How Postgres Gets Developed",
+      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "summary": "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ \n Comments URL: https://news.ycombinator.com/item?id=51109285 \n Points: 21 \n # Comments: 1",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T20:16:18+00:00",
+      "published_epoch": 1798575378,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "1907e9ce91657a80",
+      "title": "5.4M Solar Panels",
+      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html \n Comments URL: https://news.ycombinator.com/item?id=51109261 \n Points: 64 \n # Comments: 23",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T20:13:52+00:00",
+      "published_epoch": 1798575232,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "940fdd923c329721",
+      "title": "شبیه‌ساز اندروید فقط با ۵۰ مگابایت رم؛ پروژه Tinydroid گوشی مجازی رو حذف کرده",
+      "link": "https://t.me/M4tinBeigi/1005",
+      "summary": "شبیه‌ساز اندروید فقط با ۵۰ مگابایت رم؛ پروژه Tinydroid گوشی مجازی رو حذف کرده\n\nپروژه Tinydroid تازه منتشر شده و نزدیک ۲۰۰۰ ستاره توی گیت‌هاب گرفته. اپ‌های اندروید ۱۱ رو بدون ماشین مجازی روی ویندوز، لینوکس و مرورگر اجرا می‌کنه؛ کافیه فایل APK رو بندازی توی پنجره‌ش و اپ رو باز کنی.\n\nترفندش اینه که یه گوشی کامل رو شبیه‌سازی نمی‌کنه و بیشتر شبیه Wine برای اندرویده. طبق تست خودشون، یه اپ یکسان توی شبیه‌ساز Android Studio حدود ۲۹۶۲ مگابایت رم گرفته، ولی توی Tinydroid فقط ۶ مگابایت. میانگین ۸۴ اپ متن‌باز هم حدود ۲۵ مگابایت بوده.\n\nبرای توسعه‌دهنده‌ها هم adb داره و Android Studio و Flutter و React Native مثل یه دستگاه معمولی پیداش می‌کنن.\n\nولی هنوز آزمایشیه؛ دوربین، بلوتوث، Google Play و کتابخانه‌های ۳۲بیتی رو نداره و اپ‌هایی که گوشی تأییدشده می‌خوان اجرا نمی‌شن. استفاده شخصی رایگانه، ولی استفاده تجاری مجوز پولی می‌خواد.\n\nمنبع: گیت‌هاب Tinydroid\n https://github.com/zhinea/tinydroid",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-29T20:11:45+00:00",
+      "published_epoch": 1798575105,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/PaHip2b313Dr6ZKWJU_h5AlaRde3r1JSSr7mnTVlc5SZ_3YMqZUoDXsSrnqKGNeCHHBFYKgfv1jjxcS1282QPqeKx-8ECr4hOf5fGCZztAhR4CcmvSRGITAnqqtdKenxj7W-nvVXc1Dc59UKR8wnH9u8l0BUurcEj2xla8JDQy4xiHiMw3HHyM6eL5uTyTA6JROo_qzbw0ZVNjuxb3dnoi5_vMr_RgvhB43rw23-Rwutb_DBZZnGrOQDDTokl5ad5Uagpgu-Lrej2sHWrJK5qTxJwHGwKHpwrSoehfw0oyIggJU7Lz5Mbrnt8hN0H9uFlXzPKEUMp2E9frWIIv4m9Q.jpg"
+      ],
+      "local_media_path": "media/2026-12-30/1eb2423dff8aa41f.jpg"
+    },
+    {
+      "hash": "eb6d946f5606b282",
+      "title": "دل‌پیرو پیشنهاد کرد فوتبال ۱۰ نفره شود، اشمایکل خواستار کنار گذاشتن کمک‌داور ویدیویی شد",
+      "link": "https://www.iranintl.com/202612293876",
+      "summary": "الساندرو دل‌پیرو، ستاره پیشین فوتبال ایتالیا در اجلاس جهانی ورزش در دبی پیشنهاد کرد تعداد بازیکنان فوتبال به ۱۰ نفر در هر تیم کاهش یابد: بعضی مسابقات بیش از حد تاکتیکی و واقعا خسته‌کننده شده‌اند. دوست دارم بازی آزادانه‌تر و شادتر باشد. فقط ایده مطرح می‌کنم؛ دیوانه نیستم.»",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T20:04:18+00:00",
+      "published_epoch": 1798574658,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/3187b93228820fb055e37bf7dee225090bc0eaaa-2960x4432.jpg?rect=0,307,2960,1549&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/7c61200349fc4949.jpg"
+    },
+    {
+      "hash": "6a51e41dd5e2acb8",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation \n Comments URL: https://news.ycombinator.com/item?id=51109070 \n Points: 585 \n # Comments: 216",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T20:01:30+00:00",
+      "published_epoch": 1798574490,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "a9c5d16d59399e51",
+      "title": "نایب رئیس مجلس: ایران در آستانه تبدیل شدن به قدرت برتر جهان است",
+      "link": "https://www.iranintl.com/202612290805",
+      "summary": "حمیدرضا حاجی‌بابایی، نایب‌رییس مجلس، شامگاه سه‌شنبه هشتم دی در مراسم «۹ دی» در اراک گفت: به ارزیابی دشمنان، اگر جلوی پیشرفت ایران را نگیرند، این کشور به‌سرعت به یکی از قدرت‌های برتر جهان تبدیل می‌شود.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T19:59:19+00:00",
+      "published_epoch": 1798574359,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/33b61f3afb629b85639e87072b883147d8411887-640x427.jpg?rect=0,47,640,335&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": "media/2026-12-30/312d7e0ced7e8f37.jpg"
+    },
+    {
+      "hash": "929d80c341355619",
+      "title": "Mexico would consider refuge for Cuban officials, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdhZzdDcVlpQVltUF92cDBkNzYteF9rWkZrc1VIZUlWMVl6MkE2OGxBRzN6RmZYWjE4MFczb1hMN1hJcEZYZ3duaTRTQlh1NU5WejNfZkF6WXFGeVhWa3pWaGRRWWs4bHNVYVpuU011RGdpLUJBa2Uwell6dnRxcmw4cWtjVVlvQVVmU0t1QWk5TEhkREZoZ2RFSUcwOXRMdU95Z3ZxNHlaQVE?oc=5",
+      "summary": "Mexico would consider refuge for Cuban officials, sources say    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T19:51:43+00:00",
+      "published_epoch": 1798573903,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "9a886916b820c5f2",
+      "title": "کارخانه تاریخی کاغذسازی فرانسه؛ هنر چندصدساله را زنده نگه می‌دارد",
+      "link": "https://parsi.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
+      "summary": "آسیاب کاغذسازی ریچارد-دو-با در مرکز فرانسه، روش ساخت کاغذ سده پانزدهم را حفظ کرده و با خمیر گیاهی و گلبرگ، ورق‌هایی مشهور نزد هنرمندان و برای اسناد تاریخی تولید می‌کند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T19:49:14+00:00",
+      "published_epoch": 1798573754,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "6f787a6a38e1578b",
+      "title": "دوستان چند روز پیش من تبلیغ یه جایی رو گذاشتم برای فروش اکانت هوش مصنوعی که کلاه برداری در اومد: heydari_ai",
+      "link": "https://t.me/Linuxor/7080",
+      "summary": "دوستان چند روز پیش من تبلیغ یه جایی رو گذاشتم برای فروش اکانت هوش مصنوعی که کلاه برداری در اومد: heydari_ai\n\nاول اینکه من عذرخواهی میکنم بابت این اتفاق و وقتی فهمیدم فورا تبلیغش رو پاک کردم و اینکه واقعا راهکاری نیست برای اینکه فهمید کی کلاه برداره کی نیست؛ همیشه از کسی توی کانال خرید کنید که بیش از چند هفته تبلیغش تکرار میشه توی کانال چون اگر کلاه برداری باشه همکاری باهاش قطع میشه و تبلیغ تکرار نمیشه.\n\nدر طی این سال ها من ده ها مورد کلاه برداری رو کامل برطرف کردم این مورد هنوز ناتمام مونده نصف افراد با کمک من یا خودشون به پولشون رسیدن الان داریم پول بقیه رو زنده میکنیم اگر پولی براش واریز کردید حتما به من پیام بدید :\n\n @RescueMode \n\nهمچنین همه اطلاعات کلاه بردار در اختیار من هست و یک روز هماهنگ کردیم به درب منزلشون بریم و پول رو به صورت مسالمت آمیز پس بگیریم. حتما پیام بدید نهایتا دور هم یه چایی چیزی میخوریم.",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T19:48:09+00:00",
+      "published_epoch": 1798573689,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "de15cbf9cdaad07c",
+      "title": "اعتبارهای Cline به‌زودی قطع می‌شن",
+      "link": "https://t.me/M4tinBeigi/1004",
+      "summary": "اعتبارهای Cline به‌زودی قطع می‌شن\n\nاگه با Cline کد می‌زنی و از اعتبارهای خودش استفاده می‌کنی، تا ۲۵ دی بیشتر وقت نداری.\n\nبعد از پیوستن Cline به Replit، ثبت‌نام حساب جدید بسته شده. اعتبارهای Cline و اشتراک ClinePass هم ۲۵ دی تموم می‌شن و تمدید خودکار ندارن.\n\nخود Cline متن‌باز می‌مونه و قرار نیست یهو از کار بیفته؛ فقط باید ارائه‌دهنده مدل رو عوض کنی و با کلید خودت یا یه سرویس دیگه ادامه بدی.\n\nاگه هنوز روی اعتبارهای Cline هستی، از همین حالا مسیر جایگزینت رو آماده کن تا وسط پروژه غافلگیر نشی.\n\nمنبع: Cline\n https://docs.cline.bot/joining-replit",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-29T19:45:04+00:00",
+      "published_epoch": 1798573504,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/j4JH5-kEYpO55-4dEHHw9I3Wyv-xw5O5AgP7_WoXzxAcEKIb85zAOMul24QkkPq8SHu8JRvvzzNQcwId0y7ddVEWOi9Rch3JcYlPaUMITe9_8WTeyp7FSjQzt7rZ32E9YJ5d3Rp7xlSd57ozX8mxioJvU57ooZt9GfqCGRUqQdzGeDjXOl5z-2Z-RQquZp33q_t6aici2cw8F4NbL8In9LKksliCwoCxgO2I38uoG_nKAKzED1abj22lkVjyVJygItzMB-yVixxfZiu3odtR9cY62eJ5Sh8-0gOhNvXBAqvNWTu1Rw7aLDsZBVgStZaJ2k-yDbAOXaZ0EpI20ucP5A.jpg"
       ],
       "local_media_path": null
     },
     {
-      "hash": "cfb0ef1e0b24b29b",
-      "title": "🔻 آنتونی جاشوا، قهرمان بوکس سنگین‌وزن جهان، در مراسم نخستین سالگرد درگذشت سینا قائمی، در گفت‌وگوی اختصاصی با علی رشید از...",
-      "link": "https://t.me/IranintlTV/373643",
-      "summary": "🔻 آنتونی جاشوا، قهرمان بوکس سنگین‌وزن جهان، در مراسم نخستین سالگرد درگذشت سینا قائمی، در گفت‌وگوی اختصاصی با علی رشید از ایران‌اینترنشنال، از علاقه‌اش به مردم ایران و آرزوی محقق‌نشده‌اش برای سفر به ایران همراه با دوست و مربی ایرانی‌اش گفت.\n\n 🔹 جاشوا گفت: «دوست دارم سینا را به‌عنوان کسی به یاد بیاورند که باعث سربلندی مردم ایران شد؛ چون او بود که باعث شد عاشق مردم ایران شوم.»\n\n 🔹 این بوکسور بریتانیایی با مرور خاطرات گفت‌وگوهایش با سینا درباره سفر به ایران، گفت که بارها از او خواسته بود کشورش را به او نشان دهد.\n\n 🔹 تیم مدیریتی آنتونی جاشوا در توضیحی تکمیلی درباره این اظهارات به ایران‌اینترنشنال اعلام کرد: «آنتونی به‌صراحت اعلام کرده است که اظهاراتش به‌هیچ‌وجه با هدف موضع‌گیری سیاسی یا حمایت از هیچ حکومتی بیان نشده است. او در کنار همه مردم ایستاده و می‌خواهد به یاد سینا، فرهنگی را که برای او اهمیت بسیار زیادی داشت، ارج نهد و اعتلا بخشد.»\n\n 🔹 این مراسم روز یکشنبه، ۶ دی‌ماه، برابر با ۲۷ دسامبر، با حضور خانواده و دوستان سینا قائمی در لندن برگزار شد.\n\n نسخه کامل گفتگو \n\n @iranintltvsport",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:38:35+00:00",
-      "published_epoch": 1798569515,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/O4vUZVQl2tkNvHwY0vD5haoxDaE7GXPq2RELbwNj9-5lS_LBwCwtzPz0S5ndYO-G4U2Ra1yjNeH3kiAeRjsyZbiOSUOQH76crFmZvYPUGKdaS0uHFclNpZ-wIiBxM_ZLhXG6RMVwB0kyqYEOaMF7Y0xPUlFikKHlffnBEJcZGLZmCVQOQCaiumphCYN1tdi4yRrXWWOZErEsm77aHcCTEpjHrWgM5g_-QvPKMu1rKjNYBk5nwNXeCKgVrUhlp2Xg_Pdyb6Qqm4vYAHY_obOe2vRIWpCHxxrRutPl-SXnTWM9jSNCkC4yV-YOr7saX1ux2d0ftry8NiesQkWLRpSTwg"
-      ],
-      "local_media_path": "media/2026-12-29/58179e0879cb0ec0.jpg"
+      "hash": "f3b9c3b25e0203f6",
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T19:41:19+00:00",
+      "published_epoch": 1798573279,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
     },
     {
-      "hash": "2c8758ff10ce1021",
-      "title": "ویدیوی رسیده به ایران‌اینترنشنال، حجم آلودگی شدید هوای تهران را از ارتفاعات لواسان نشان می‌دهد.",
-      "link": "https://t.me/IranintlTV/373642",
-      "summary": "ویدیوی رسیده به ایران‌اینترنشنال، حجم آلودگی شدید هوای تهران را از ارتفاعات لواسان نشان می‌دهد.",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:34:08+00:00",
-      "published_epoch": 1798569248,
+      "hash": "89c91c86d6ee79e6",
+      "title": "زیر سایه جنگ، تامین نیازهای روزمره همچنان دغدغه اصلی مردم کوبا است",
+      "link": "https://www.iranintl.com/202612298399",
+      "summary": "حمله آمریکا به کوبا با استقبال شماری از شهروندان این کشور و نگرانی برخی دیگر از گسترش جنگ روبه‌رو شده است. با این حال، در میانه وخیم‌ترین بحران اقتصادی چند دهه اخیر، تامین نیازهای اولیه زندگی همچنان دغدغه اصلی بسیاری از مردم کوبا به شمار می‌رود.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T19:41:10+00:00",
+      "published_epoch": 1798573270,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/u10dZv-X2ZnhS_VwXgVqkbpSCXoetOP8X5udaX360g7lRWFhNe3BFF6fb1AoTP-U20NepsnVuhNKqtqmlUeFmsctAUkTn8RjB9D-CMt_QPsOqooKQLAUN-wgZH7xZ7DxqCqoKW4Hy3X8cDRY-YnjQRygdDlcTlb2LiuYNhbH2Eg4kkyUvb612l3lup5_wKf_w9955rQHJ5fqZGX8er-YNTq46shYRfwqic5n5cXaVy85sQeO-xB_uVS3vuSFBDQh4F4m3hMuDDx5fboM3piww-KiOXi5uVtCFnxgHZHlIOM5RmMmY2Mnjt49VODqALH6-KVkvpWgdxoFS67CNB6ixA"
+        "https://i.iranintl.com/images/rdk9umy0/production/e9e3b6df496104af6b7e13858cf9d01d7da404d7-6000x4000.jpg?rect=0,430,6000,3140&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
       ],
-      "local_media_path": "media/2026-12-29/56bbd41dc75b46f0.jpg"
+      "local_media_path": null
+    },
+    {
+      "hash": "8f75e3798add2f31",
+      "title": "یه شاهکار دیگه از زبان برنامه نویسی Blood پستمن (Postman) حجمش 479 مگابایته اما Transfuse که با Blood نوشته شده فقط 1.7 ...",
+      "link": "https://t.me/Linuxor/7079",
+      "summary": "یه شاهکار دیگه از زبان برنامه نویسی Blood پستمن (Postman) حجمش 479 مگابایته اما Transfuse که با Blood نوشته شده فقط 1.7 مگابایته کلا 59 مگ رم مصرف میکنه و حتی می‌تونه کالکشن‌های Postman شما رو باز کنه:\n\n github.com/s-kris/transfuse \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T19:31:02+00:00",
+      "published_epoch": 1798572662,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/jleNW8rTL2dl7M3b5foB6ah_lRBt19FJ0aZvctRmA1BJDzt_2PBfug_sUwNUezgymLwz3RqfBzz5JjI2IWBtFofIuFhbhq3p0XwAuo2KYrYW3Z_JCOqma_OVRu0pJeEqsWdBt2IGmjgKhOewkqqP89hvvbvd9fxMa93UbvZtlnsomxjHjGXvyurPB3ryr9vJD5DzvXjKF2ZJlgKOSndsSh7Lx7y2A47CgbuUjRXaQTe9mj2PVQUw1bsyQs2XFcC-qVqe4_upDpZq49UJAr_HeLN246bKSNWyWDNTFcMwGIA_M-tRURavVE1ZIVBhSCHzHVAFPhhBd-Kf7Yz2e9A_Aw"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "c930b2041d89aa05",
+      "title": "So when are they gonna start blaming Israel for the U.S. attacks on Cuba? It’s getting late… 🫶🏻 - X",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qY0ExS2dmandvYVlzVUkyaW10eFVsNmt2Y2o1YTV4eWVQaG9KRUs3aTczQXlrYm1HZ0E2UHZWSllxa3NXSVlaZURxcG01dVB6YlY4NlVfSXRhc0pkYmFiQ3ZGUXpLY3M?oc=5",
+      "summary": "So when are they gonna start blaming Israel for the U.S. attacks on Cuba? It’s getting late… 🫶🏻    X",
+      "source_id": "tw_MitraHejazipour",
+      "source_name": "@MitraHejazipour",
+      "source_name_fa": "@MitraHejazipour (میترا حجازی‌پور)",
+      "category": "twitter",
+      "published_at": "2026-12-29T19:23:08+00:00",
+      "published_epoch": 1798572188,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "dafc3b68740c01ed",
+      "title": "تلاش شهرداری لیسبون برای جلوگیری از اخراج زن ۹۰ ساله مبتلا به سرطان از خانه‌اش پس از ۶۴ سال",
+      "link": "https://parsi.euronews.com/2026/12/29/lisbon-proposes-three-year-lease-to-prevent-eviction-of-90-year-old-cancer-patient",
+      "summary": "شهرداری لیسبون برای جلوگیری از اجرای حکم تخلیه خانه ایلارینا کروب، زن ۹۰ ساله مبتلا به سرطان پیشرفته، پیشنهاد تمدید سه‌ساله قرارداد اجاره و پرداخت مابه‌التفاوت اجاره‌بها را مطرح کرده است. خانواده این زن هنوز پاسخ نهایی خود را اعلام نکرده‌اند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T19:18:43+00:00",
+      "published_epoch": 1798571923,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "b98893137dfd004c",
+      "title": "پشتیبانی PHP 8.2 دو روز دیگه تموم می‌شه",
+      "link": "https://t.me/M4tinBeigi/1003",
+      "summary": "پشتیبانی PHP 8.2 دو روز دیگه تموم می‌شه\n\nاگه سایت وردپرسی یا فروشگاهت هنوز روی PHP 8.2ه، از ۱۰ دی دیگه برای این نسخه اصلاحیه امنیتی منتشر نمی‌شه.\n\nسایتت یهو خاموش نمی‌شه؛ دقیقاً برای همینه که خیلی‌ها این مهلت رو جدی نمی‌گیرن. مشکل از روزی شروع می‌شه که یه آسیب‌پذیری تازه پیدا بشه و برای نسخه تو وصله‌ای وجود نداشته باشه.\n\nالان نسخه PHP سایت رو چک کن. اول روی محیط آزمایشی به نسخه پشتیبانی‌شده برو، قالب و افزونه‌ها رو تست کن و بعد روی سایت اصلی اعمالش کن.\n\nمنبع: PHP\n https://www.php.net/archive/2026.php",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-29T19:18:18+00:00",
+      "published_epoch": 1798571898,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/AeJV-hdZTrT411_qv5ez8jvtHTEZaPrER1lTxOhOIrDwOxAz5GQ44LPOM4eZHftnf9VWc6SEgspwf7EV99pA4hUw8cbfKXBgjmTiVEmu1x67jvbWRAaoLPYO8ndKowI9tSXa3QCgVSMRvblUmosNBLEaSxBlppwCMXKeOJ4ZoSLElRoIkabznftoo69JaKSbi75tnPZ-p5PdkRd35SoBD9FAWIT1PGmjMlZfXb-fJECMEjEB-8g2piUKIYrLBJqa1a995So1nNObRmJOhtKtvza8UZqI2GIOo6pFyfuFBKI905J7BnAPrVRWID2qm-PeXlpTpvtFKzcaWASN8iBweQ.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "67ee9e3c5de83314",
+      "title": "تحقیق درباره چهار داور بسکتبال در یونان؛ از اتهام تبانی تا پنهان کردن دارایی‌ها",
+      "link": "https://parsi.euronews.com/2026/12/29/greece-investigates-four-basketball-referees-over-undeclared-assets",
+      "summary": "مقام‌های یونان تحقیقات درباره چهار داور بسکتبال متهم به مشارکت در تبانی برای تعیین نتایج مسابقات را آغاز کرده‌اند. این افراد متهم‌اند مبالغی بین ۲۵۰ هزار تا ۹۵۰ هزار یورو را در اظهارنامه‌های مالی خود اعلام نکرده یا به‌درستی ثبت نکرده‌اند.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T19:15:20+00:00",
+      "published_epoch": 1798571720,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "0a34c0885d50be70",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal \n Comments URL: https://news.ycombinator.com/item?id=51108394 \n Points: 123 \n # Comments: 56",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T19:14:09+00:00",
+      "published_epoch": 1798571649,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "0a59021613739e4c",
+      "title": "وردپرس تقریبا یکی از بی‌دردسرترین راه‌های ساخت سایته، اما برای اینکه سایتت سریع، پایدار و همیشه در دسترس باشه، انتخاب یه...",
+      "link": "https://t.me/Linuxor/7078",
+      "summary": "وردپرس تقریبا یکی از بی‌دردسرترین راه‌های ساخت سایته، اما برای اینکه سایتت سریع، پایدار و همیشه در دسترس باشه، انتخاب یه هاست خوب خیلی تاثیرگذاره. هاست وردپرس پارس‌پک با منابع سخت‌افزاری قوی و وب‌سرور LiteSpeed، زیرساخت مناسبی برای میزبانی سایت‌های وردپرسی فراهم می‌کنه.\n\nیکی از مزیت‌های هاست‌های حرفه‌ای وردپرس، پشتیبانی از سیستم‌های کش پیشرفته مثل LiteSpeed Cache و CDN اختصاصی یا جهانیه. این تکنولوژی‌ها با افزایش سرعت بارگذاری صفحات، تجربه کاربری بهتری ایجاد می‌کنن و می‌تونن روی بهبود سئوی سایت هم تأثیر مثبتی داشته باشن. در کنار این موارد، امکاناتی مثل بکاپ‌گیری خودکار، نصب آسان وردپرس و پشتیبانی 24 ساعته هم مدیریت سایت رو راحت‌تر می‌کنن.\n\nاگه می‌خوای بدون دردسر روی تولید محتوا و توسعه کسب‌وکارت تمرکز کنی، یه هاست مناسب انتخاب کن تا زیرساخت سایتت هم خیالت رو راحت کنه. برای آشنایی با پلن‌های هاست وردپرس پارس‌پک، این لینک رو ببین:\n abrh.ir/hostwp",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T19:14:02+00:00",
+      "published_epoch": 1798571642,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/i1gToLhqaJEXKYeg_B_f6P6-BXvlIwO4vZ1gnWxt9wLP0NQKT2-H5Nm3HAujZBFTKKNyhz7iKKXIyFbwuezYc9lzYwsrvFQRmb15-jssIB-yWzRa990QtzbAUNNnQ9TVfjGsZ327HcPf8yDN3Q2clWa9rpSb2d7rUPQstaLcI1hw14xKs8h8Kv8Grgw73qy8mbRzWE5wolmNzGRE3oSOyH68fxFqJNFXOnOxyaWQU8tIH3s1NADcdSaJLZZohcDX7e72m-sUT4w1L100ZQ2OVNNwVGOSVBf9GWr2PKyLhh_UBVzy4Zg7xSoWxI3G8t8nCE4WOZm_X9awb3OhfZvcBQ.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "171874ea109dfbde",
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "link": "https://pentester.ca/blog/troomi",
+      "summary": "Article URL: https://pentester.ca/blog/troomi \n Comments URL: https://news.ycombinator.com/item?id=51108351 \n Points: 71 \n # Comments: 19",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
+      "category": "tech",
+      "published_at": "2026-12-29T19:11:52+00:00",
+      "published_epoch": 1798571512,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "5b49ef09283b19ce",
+      "title": "هشدار زلنسکی درباره تدارک حمله گسترده روسیه پیش از آتش‌بس سال نو",
+      "link": "https://parsi.euronews.com/2026/12/29/zelenskyy-warns-of-massive-russian-attack-before-new-year-truce",
+      "summary": "ولودیمیر زلنسکی، رئیس‌جمهوری اوکراین، روز سه‌شنبه هشدار داد که روسیه در حال تدارک حمله موشکی گسترده دیگری به شهرهای اوکراین پیش از آغاز آتش‌بس سال نو میلادی است.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T19:07:14+00:00",
+      "published_epoch": 1798571234,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "734b4b381d92d71d",
+      "title": "اعلام همبستگی قاطع پوتین با کوبا پس از حملات آمریکا به هاوانا",
+      "link": "https://parsi.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+      "summary": "ولادیمیر پوتین، رئیس‌جمهوری روسیه، روز سه‌شنبه در گفت‌وگوی تلفنی با میگل دیاز کانل، رئیس‌جمهوری کوبا، ضمن محکوم کردن حملات نظامی آمریکا به هاوانا، بر همبستگی قاطع مسکو با دولت و مردم کوبا تأکید کرد.",
+      "source_id": "euronews_persian",
+      "source_name": "Euronews Persian",
+      "source_name_fa": "یورونیوز فارسی",
+      "category": "persian",
+      "published_at": "2026-12-29T19:03:25+00:00",
+      "published_epoch": 1798571005,
+      "rtl": true,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "d860d1b834bcc9b4",
+      "title": "مدل های Alpie Seed حجمشون خیلی زیاد بود (18.8 گیگابایت) و روی هیچ گوشی ای اجرا نمیشد اما توی ورژن جدید خیلی کم حجم تر شد...",
+      "link": "https://t.me/Linuxor/7077",
+      "summary": "مدل های Alpie Seed حجمشون خیلی زیاد بود (18.8 گیگابایت) و روی هیچ گوشی ای اجرا نمیشد اما توی ورژن جدید خیلی کم حجم تر شدن و چندین نسخه دارن که روی گوشی اجرا میشه:\n\n5.6 گیگابایت برای برنامه‌نویسی، ریاضیات و مسائل پیچیده.\n4.6 گیگابایت برای کارهای روزمره.\n3.7 گیگابایت برای سوالات کوتاه.\n3 گیگابایت برای دستگاه‌های کم‌قدرت و آزمایش و توسعه.\n\nنسخه 5.6 گیگابایتی روی آیفون 17 پرو و کاملاً آفلاین اجرا میشه! جالب‌تر اینکه در 94 درصد مواقع، کلمه بعدی رو دقیقاً مثل مدل اصلی پیش‌بینی می‌کنه. البته طبیعتاً با کاهش حجم، مقداری از دقت مدل هم کم میشه؛ پس باید متناسب با قدرت دستگاهتون نسخه مناسب رو انتخاب کنین.\nاین مدل بر پایه Qwen3.5-9B ساخته شده و توسط تیم 169Pi آموزش تکمیلی دیده:\n\n huggingface.co/169Pi/Alpie_Seed_GGUF \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T18:59:02+00:00",
+      "published_epoch": 1798570742,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/J-6XWmKYVwh5kE4j0hfq4xKrmuDW0wz81lpeeJsfbL2BCUMKrBwrsfPl8slzdWZvrck0wOjUR1eMfoawDun8unxm4Vix73PFPslNC7h_17iHN833lluM2SKt5tZVa--oC5-XwhFopfwynfC6xoa1BwciSuLfRk2b7W3AxL3T4p8QlKXEndgb4rPY9mdC8cO8aHPu_STQtA9w3mA3o4qh07F61mJd7y9qg7Tb6fHRtM3tQUsyokjx794cU64lHWDEK-CcI-Clq4bOeBIFAcM68Yc5iZpLva7nimRzm1wshrquMp2gyhoWTe2aBeK21v2bNy1kn33k0aX0_T8-gBjq5A"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "d3bf9e080b068735",
+      "title": "مهدی تارتار پس از صدرنشینی پرسپولیس در نیم‌فصل: این مسیر ادامه خواهد داشت",
+      "link": "https://www.iranintl.com/202612295649",
+      "summary": "مهدی تارتار، سرمربی پرسپولیس پس از صدرنشینی سرخ‌پوشان در پایان نیم‌فصل اول لیگ برتر خطاب به هواداران این تیم نوشت: «این پایان کار نیست. تازه آغاز راهی است که دشواری و ناملایمات بیشتری خواهد داشت. باید قوی‌تر از قبل باشیم، بیشتر تلاش کنیم و قدم به قدم پیش برویم.»",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T18:58:34+00:00",
+      "published_epoch": 1798570714,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/7b57ff16c38b887f3d54ace80fab9669b1270b7d-2560x1675.jpg?rect=136,140,2319,1214&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "c277bb6566c3e76f",
+      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
+      "summary": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T18:57:46+00:00",
+      "published_epoch": 1798570666,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
+    },
+    {
+      "hash": "9abd27b5ac318b8e",
+      "title": "چند ایجنت برنامه‌نویسی رو هم‌زمان، با اشتراک خودت اجرا کن",
+      "link": "https://t.me/M4tinBeigi/1002",
+      "summary": "چند ایجنت برنامه‌نویسی رو هم‌زمان، با اشتراک خودت اجرا کن\n\nابزار Orca یه محیط رایگان و متن‌بازه که ایجنت‌هایی مثل Claude Code و Codex رو کنار هم اجرا می‌کنه.\n\nهر ایجنت فضای کاری جدا و worktree خودش رو داره؛ یعنی چند ایجنت می‌تونن هم‌زمان روی یه پروژه کار کنن، بدون اینکه فایل‌های همدیگه رو خراب کنن. نتیجه و diff هرکدوم رو هم از یه جا می‌بینی.\n\nنکته مهمش اینه که خودش مدل نداره و توکن نمی‌فروشه. از اشتراک و حساب خودت استفاده می‌کنه؛ پس اجرای هم‌زمان چند ایجنت، سهمیه‌ت رو هم چند برابر سریع‌تر مصرف می‌کنه.\n\nمنبع: گیت‌هاب Orca\n https://github.com/stablyai/orca",
+      "source_id": "tg_M4tinBeigi",
+      "source_name": "@M4tinBeigi",
+      "source_name_fa": "@M4tinBeigi (متین بیگی)",
+      "category": "telegram",
+      "published_at": "2026-12-29T18:52:12+00:00",
+      "published_epoch": 1798570332,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/v9BTDfJmfrmuwAd9UiNKOjbfGoqEiNxWA9F0PsrIvQyf2qUfGxYq9uYcG4flMBWE27zB1lVg9Tsq2exu0aqaM9pbcepVQw9ATDgVQUTzxUgXmg0wbl3sg_jtVlimmgoboF-nqmiTu8grA6JsIN5bBn0zDIms6Sw2QxnucwXiGCkQWXRgxXNDhbV27i_BXmEqGuf9UgSDaM5vgQnmr2Tst0Wu_mmQTJ0rb_78kMa6lH15tTOzoF-gpnBtRvZSLnZGGN9AVKHWHJ785qGL9mRODjrIN0B2HylLjiDl6T37godKlfSM6m7sR8_zN-4aTJlCP6WcceW18yfSZI56Ii-Yzw.jpg"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "5464b0556ba3da1b",
+      "title": "این ویدیو رو ببینید چه سرعتی داره، یه نفر تونسته از یه مدل 1 میلیارد پارامتری 1,459 توکن در ثانیه بگیره؛ اونم فقط با یه ...",
+      "link": "https://t.me/Linuxor/7076",
+      "summary": "این ویدیو رو ببینید چه سرعتی داره، یه نفر تونسته از یه مدل 1 میلیارد پارامتری 1,459 توکن در ثانیه بگیره؛ اونم فقط با یه کارت گرافیک NVIDIA H200!\n\nاسم این پروژه Basil هست؛ یه مدل زبانی مبتنی بر معماری Diffusion که از صفر و با 89 میلیارد توکن آموزش دیده. تفاوت اصلیش با مدل‌های معمولی اینه که به‌جای تولید متن توکن‌به‌توکن، بلوک‌های کامل متن رو به‌صورت موازی تولید و اصلاح می‌کنه. همین روش باعث شده به سرعت‌های فوق‌العاده‌ای برسه.\n\nبه صورت متن باز منتشر شده و کد آموزش، اجرای مدل و وزن‌هاش در دسترس عموم قرار دارن. البته این سرعت بالا با کمی افت دقت همراهه و نباید اون رو با سرعت مدل‌های بزرگ و همه‌منظوره مقایسه کرد:\n\n huggingface.co/Rhine-AI/basil-1b \n\n @Linuxor",
+      "source_id": "tg_Linuxor",
+      "source_name": "@Linuxor",
+      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
+      "category": "telegram",
+      "published_at": "2026-12-29T18:44:02+00:00",
+      "published_epoch": 1798569842,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://cdn4.telesco.pe/file/fwexIbxsLNXDFrCr6x4OecnYZIpxUE22STOgHIben-soY0OIlpKxE4Dn-0tL-pAjsroZZ30D_-kXvdQmCk1TQ4A-vvrYw4suGOqyLB2H7s8scZq60SXpYvvFZM6Xplwqg9omz871XekN5_ihJ_JaV9B3tvlPSolSsbTn_9jFRzqqVc3I_JMcbsNzArUOOGWB75FvY6AvwVMfo3mN1tIHjzWYH8yQ5Xls_jM9taG3lfV1C-TQiDWPk4j_4XrgKbJDutYZnLwRJD4UCzQXwVNEkSRXeVorZrKG4S92P5WCP-WDypK3K-opXFDuTYRWKulRzFgld0AcVKRopQmMC99lDw"
+      ],
+      "local_media_path": null
+    },
+    {
+      "hash": "0508b07addfcba07",
+      "title": "اکسیوس: ترامپ همچنان در حال بررسی ازسرگیری عملیات نظامی گسترده علیه جمهوری اسلامی است",
+      "link": "https://www.iranintl.com/202612291887",
+      "summary": "اکسیوس به‌نقل از دو منبع آمریکایی گزارش داد دونالد ترامپ، رییس‌جمهوری آمریکا، همچنان در حال بررسی ازسرگیری عملیات نظامی گسترده علیه جمهوری اسلامی در هفته‌های آینده است و قرار است جی‌دی ونس، معاون او، سه‌شنبه هشت دی درباره ادامه جنگ ایران با مشاور امنیت ملی اسرائیل گفت‌وگو کند.",
+      "source_id": "iran_intl",
+      "source_name": "Iran International",
+      "source_name_fa": "ایران اینترنشنال",
+      "category": "persian",
+      "published_at": "2026-12-29T18:43:53+00:00",
+      "published_epoch": 1798569833,
+      "rtl": true,
+      "raw_media_urls": [
+        "https://i.iranintl.com/images/rdk9umy0/production/a2f81d1d027db14bd23cf9efff3f618bfd7e246b-1920x1277.jpg?rect=0,137,1920,1005&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
+      ],
+      "local_media_path": null
     },
     {
       "hash": "2566031922ec0be5",
@@ -86,7 +1008,7 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/U79SN47_IX2C48Z4Q4f7BPpj6FMZVgb78rcACDOEiWYzDqZePiVcqaibehBwFkiboAV5k1feUfPw67vS5SEjddzyAKjZzYZviNZVVq4GGNKL4d6PiJMVeVIsnD8SMyhG-AoKhpH-w61IynOtnJh8BBharV-B-vrSOVKQll6XyD5nC8ZCvPgobwDlxVRzGK20HcMMECaRU2bGPi3L4PHtv2rufoQFw2lKMpo7qXzQrdHfH3IM3aEbyVOzfxmUBUY0mPacTpflbX7-2mE6e2Yr4DPeLchpzIwtX_W4MKQN4D6dvrLUVy9_xEtsZMAZoo1Xlw4HuUw1EN_USDdxBsKSsQ.jpg"
       ],
-      "local_media_path": "media/2026-12-29/3134715da60db2af.jpg"
+      "local_media_path": null
     },
     {
       "hash": "972250130f98c278",
@@ -103,24 +1025,7 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/lU1hvht9LUdU6dzAO3fmA6nakBzLAXP4cZlkH9C5Y1QKeZU9ZYd38BoNZetU3t08wtP0Ix5xQj8TE5XNaI7MFsBYTZOIxYbxY2SZeTkRAaG4-ea3ok6xxn_Edcx3u4Q8BMKSSYa-XPssDMsPgo4thX_Gmroe5AOP4gyLdmRNchCqlS0XrXhjbJWUB4gXEDntVEPR5KRlcQk4hu2ARmmpzmyVQtns4NzGfftdhTZ9V_NKHfmxEbbC8g8rNY12f11bq7EjMb_QJAZNGei6E4s9x8tRiO72INB9bxzMApzMBih37eL2slLs6wy28-5iQy7102Nbuq04TE1xa3YzF3SQgg.jpg"
       ],
-      "local_media_path": "media/2026-12-29/e0163a8ec161efb0.jpg"
-    },
-    {
-      "hash": "50c24a3415abd630",
-      "title": "خبرنامه‌ها، کانال تلگرامی مهدی محمودیان، فعال حقوق بشر زندانی، سه‌شنبه هشتم دی گزارش داد محمودیان از بند عمومی زندان تهر...",
-      "link": "https://t.me/IranintlTV/373641",
-      "summary": "خبرنامه‌ها، کانال تلگرامی مهدی محمودیان، فعال حقوق بشر زندانی، سه‌شنبه هشتم دی گزارش داد محمودیان از بند عمومی زندان تهران بزرگ، به مکانی نامعلوم منتقل شده است.\n\nبر اساس این گزارش، علت انتقال، محل نگهداری و وضعیت کنونی این روزنامه‌نگار، فعال حقوق بشر و زندانی سیاسی مشخص نیست.\n\nخبرنامه‌ها نوشت محمودیان پس از بازداشت در چهارم آذر به‌شدت مورد ضرب‌وشتم قرار گرفت و پس از بیهوشی به بیمارستان منتقل شد. این کانال افزود انتقال او به مکانی نامعلوم، نگرانی‌ها درباره سلامت جسمانی و امنیت جانی‌اش را افزایش داده است.\n\nمحمودیان ماه گذشته پس از انتشار سندی درباره اجرای قریب‌الوقوع حکم اعدام میلاد آرمون و نوید نجاران، دو زندانی پرونده شهرک اکباتان، بازداشت شد.\n https://iranintl.com/202612291374",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:24:42+00:00",
-      "published_epoch": 1798568682,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/Lgbwr0gfamseUByur_rZ2iUwRZ5a2KWvBUf0kjatkNAt1iXqqAlnQM9J32WZDNFQg9IMnrjYXcCdDX5o8NrkMjckA0jJD6BV216aoTyhyizWvzgl-q9pqhp0e1FQmA1-jNu6dUwCCJ4u7Ba9f6QkivfGENOztBk9yf5VLtomeSEYPxzRDAAN2EWiOW6LoZQ54pCU_7LzSGJohdHO3EdrwQOb531l4xFRoWK1y9xOuJkAUZgbHy6tHUYhtXrp8SohDFOFYb51WLNym4W3X8ykcaC3F7z1G8KUNkSPW64kk34qfCAbBJBUO4NI6JyXE9XgxWPwwT7y4R2tcSRsP4bKTg.jpg"
-      ],
-      "local_media_path": "media/2026-12-29/909e297832ce24b7.jpg"
+      "local_media_path": null
     },
     {
       "hash": "130983299fccdf17",
@@ -138,40 +1043,6 @@
       "local_media_path": null
     },
     {
-      "hash": "11b7d171212d3b80",
-      "title": "دو سال پس از سقوط بشار اسد، نیویورک‌تایمز فاش کرد حزب‌الله چگونه از هرج و مرج بعد از فروپاشی حکومت پیشین سوریه برای انبا...",
-      "link": "https://t.me/IranintlTV/373640",
-      "summary": "دو سال پس از سقوط بشار اسد، نیویورک‌تایمز فاش کرد حزب‌الله چگونه از هرج و مرج بعد از فروپاشی حکومت پیشین سوریه برای انباشت سلاح و راه‌اندازی مسیرهای جدید قاچاق استفاده کرده و هم‌زمان با جذب نیروهای باقی‌مانده حکومت اسد و تشکیل هسته‌های شورشی در سوریه تلاش کرده تا هم توانش را ترمیم کند و هم اهرم فشاری علیه دولت جدید دمشق به دست بیاورد. این گروه به‌طور ویژه به دنبال استخدام متخصصان توسعه سلاح‌های شیمیایی و کارشناسان تغییر شماره سریال موبایل بوده تا ردیابی دستگاه‌ها را مشکل‌تر کند. \n\nگفت‌وگو با فرزین ندیمی، پژوهشگر ارشد امور دفاعی و امنیتی در موسسه واشینگتن",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:17:44+00:00",
-      "published_epoch": 1798568264,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/AI_W0h6f3aNlvIyhWhg__q-85A1sbauU86mhyIlbi_iHHXYKT9DOTvfj60IvBJR1AJFCBLYEVtXL33Yhn1pxBHKCRBT_yek7hAM0w2lcPXf0DH0AM_wfzMeuhKoQ6JkoMQC6aGi41_vT4JuGB4NOKqcglkH2RKwKxPrhIBp_j2gjLoEM-7HNa1SvOJxdGQ4H9wzERwMef6jprlg3rTKAq2pzmMUZc0C-Gi0HkKpPkTVJiwMb2SYLLjhWmUvvOidH3xYADvPBa2vwy5PJXo-YG3yQBBQqZAkdKU1sw6Nb_gilGE4E1HVCjIBnfpakbHFjsg0uEPSB_KJTU_HcAGb8tw"
-      ],
-      "local_media_path": "media/2026-12-29/f9db9ef04a97e048.jpg"
-    },
-    {
-      "hash": "0ac75b091f68db7f",
-      "title": "فرزین ندیمی، پژوهشگر ارشد امور دفاعی و امنیتی، گفت اگرچه مسیرهای انتقال تسلیحات جمهوری اسلامی به حزب‌الله در سوریه از نظ...",
-      "link": "https://t.me/IranintlTV/373639",
-      "summary": "فرزین ندیمی، پژوهشگر ارشد امور دفاعی و امنیتی، گفت اگرچه مسیرهای انتقال تسلیحات جمهوری اسلامی به حزب‌الله در سوریه از نظر حجم و گستردگی قابل مقایسه با دوران حکومت بشار اسد نیست، اما این مسیرها همچنان می‌توانند از نظر کیفی کارآمد باشند.\n\nبه گفته او، بخشی از تسلیحات باقی‌مانده از دوران اسد، از طریق شبکه‌های قاچاق به لبنان و عراق منتقل می‌شود.\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:15:30+00:00",
-      "published_epoch": 1798568130,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/sZ8tG2X2UOd9HT3rMo8YalFcWH3VVeQsu2d11YufceB4rfSLWthge9uy06ypTskQOsvtcjJeB2fTrcAvs01ZrpXIUdHV95IFepShhgiNr6obfH-ZhH4D01qbMA2EVL3DiLkis6C5EHn8YPFLsIWYSu6e9MEk-3LMlILxUt-DDD2IH6DGTSRIFvkmqxxp4L5d2WsO6wdkqswTH9pi-mS1KsAqYxjo0O3HwpiazpNt_QicZ4ocoW7FKysQDcZnqjuEx0-HW9Bjxeo7LJhm-vYVSQ6WJLOxpP09aJiFNUPPJ8a16VyI68jZPsLUh5xxYj6KhxTy8hE13SpZhKvZTuww6w"
-      ],
-      "local_media_path": "media/2026-12-29/5fb79a61692a1cf1.jpg"
-    },
-    {
       "hash": "39fbe47b93e5ff89",
       "title": "فضانوردان در سومین راهپیمایی فضایی، سامانه خنک‌کننده ایستگاه فضایی بین‌المللی را تعمیر کردند",
       "link": "https://parsi.euronews.com/2026/12/29/astronauts-repaired-international-space-cooling-system-during-the-third-spacewalk",
@@ -187,38 +1058,19 @@
       "local_media_path": null
     },
     {
-      "hash": "e6d1973923f1cb42",
-      "title": "با تشدید حملات جمهوری اسلامی، مرگبارترین ماه برای دریانوردان در ۹ ماه گذشته رقم خورد",
-      "link": "https://www.iranintl.com/202612294325",
-      "summary": "روزنامه وال‌استریت ژورنال گزارش داد در پی تشدید حملات جمهوری اسلامی به کشتی‌های تجاری با هدف مختل کردن روند احیای صادرات نفت منطقه، دریانوردان در خلیج فارس و آب‌های اطراف آن مرگبارترین ماه خود در ۹ ماه گذشته را پشت سر می‌گذارند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T18:13:23+00:00",
-      "published_epoch": 1798568003,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/d0fbba8367d8761570c66361e099242ae4c536b8-1280x854.jpg?rect=0,92,1280,670&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-29/38e221ff50cce26d.jpg"
-    },
-    {
-      "hash": "3ec288fef8f75c33",
-      "title": "🔻️ جواد نکونام،‌ سرمربی تراکتور در نشست خبری پس از بازی مس شهربابک گفت: «وقتی به امتیازاتی که از دست داده‌ایم نگاه می‌کن...",
-      "link": "https://t.me/IranintlTV/373638",
-      "summary": "🔻️ جواد نکونام،‌ سرمربی تراکتور در نشست خبری پس از بازی مس شهربابک گفت: «وقتی به امتیازاتی که از دست داده‌ایم نگاه می‌کنیم، می‌بینیم اگر دیدار مقابل ملوان امتیازات برگردد، می‌توانیم صدرنشین جدول باشیم.»\n\n 🔹 او گفت: «امیدوارم رأی این دیدار در کمیته استیناف عادلانه باشد و در رده‌بندی جدول تأثیر منفی نگذارد. حیف است؛ برای رسیدن به این جایگاه سختی‌های زیادی کشیده‌ایم و زحمات بسیاری متحمل شده‌ایم.»\n\n 🔹 نکونام درباره برنامه نقل‌وانتقالاتی تراکتور گفت: «درباره برخی بازیکنان اتفاقاتی رخ داده که باید منتظر بمانیم و سپس تصمیم بگیریم. برای تقویت تیم به جذب چند بازیکن نیاز داریم و باید با مدیریت باشگاه جلسه بگذاریم تا بتوانیم تیمی خوب و قابل احترام برای نیم‌فصل دوم داشته باشیم.»\n\n 🔹 او گفت: «در این چند روز اتفاقاتی رخ داده که همه در جریان آن هستید، اما نمی‌خواهم وارد این موضوعات شوم و درباره مسائل مربوط به باشگاه صحبت کنم. ما تیم بزرگی هستیم و طبیعتاً اتفاقاتی که برای تیم‌های بزرگ رخ می‌دهد، بیشتر به چشم می‌آید.»\n\n @iranintltvsport",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T18:03:40+00:00",
-      "published_epoch": 1798567420,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/qXvAl0r1hqYIcaUoWLGaz_lH7bIzAB1Racqm8JACDnZxTmz8buC9xIwh5EOfaQU7i6DwKcI5jLnBq5oYBB-93VBcM_QqR7QnFNjUFY0RLuW7DhNG1G4WiVsTnlGVPb7_bScrlxKrAaYw3-X3xI74TM4DhgVKirnjVpmg9b3dlkE1NEumMKv03bXHXZvySIxlUkhVOlVXOm9Py5hiYrFneJBd7yh63OeHRCBxaFg5NZJFFtuvpgUlTWUO4PFoaMtd9w1IMoutws0P2FJQVQtBoLLVkHu1x96xyK9PQ7htPZoqZn2v5Lv_cgzvHTBi5AFlmmXBk8UerWC3wbbRSsGcAg.jpg"
-      ],
-      "local_media_path": "media/2026-12-29/4dc93c140edf8bad.jpg"
+      "hash": "95cc355e498c6f08",
+      "title": "Ukrainian foreign minister says agreement reached to secure new air defence interceptors - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVVQQmpsUDRUSnRWZUppZXp1WmZ4NWFXYkNILUNGWEo2NVQ5TjZQLVYwTWoxN19yNVFHVGljbjFwNlYwb3F0X3BBOXNvLXBhS2hnTS1qQjl6bUtCcnExRDdzZGNuQzdudnZjZGJZejd3aVVzcGR5Nl9GaTJQVVVlLXBiYlhNN0VtT1FHTzBRMjNWYTNlekpNNnd6d3FjTGJpQmM2eW9FczhlSF9DNjg0bGNnVjNnbnBRRzRiYzJqb1VRaTNJZXlLRnVhT1poVXVY?oc=5",
+      "summary": "Ukrainian foreign minister says agreement reached to secure new air defence interceptors    Reuters",
+      "source_id": "reuters_wire",
+      "source_name": "Reuters Wire",
+      "source_name_fa": "خبرگزاری رویترز",
+      "category": "wire",
+      "published_at": "2026-12-29T18:13:01+00:00",
+      "published_epoch": 1798567981,
+      "rtl": false,
+      "raw_media_urls": [],
+      "local_media_path": null
     },
     {
       "hash": "6c8dd86738548ff0",
@@ -235,86 +1087,7 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/QI2Bmi7PuJBgXfxZxa0ijj_U7AJeeWzyrgQjxRJf2WoGBFLvg8ZgiCZaFzzoUSNkgu7ctzkP27ixYCyf9L1pHRnOrMckpkygoijEf1og-urxJhAl26xggCLUcjcEVa3ChpzzbKHx54_hqMQQ6LnmjcNZCcfnqHns618w6DD8dDYc2qlTFhxx1IfOzZrJy7OpWtHBVHQpfKGK_3b1fL9PJr0EfFzfDLn6hz9qY2GM6bqsZ3jY8J4pQQfCR93U973CguCk_agniuJxIaVV7CrVTt75yDvWLA5n7MYBsAyu8RAHQM1n6m-XUin6aBwawAjPnWue29wqAUUY8dpb1pmtEw.jpg"
       ],
-      "local_media_path": "media/2026-12-29/5b469f15163382e6.jpg"
-    },
-    {
-      "hash": "eac583415fa357da",
-      "title": "دونالد ترامپ گفت جمهوری اسلامی به‌شدت خواهان توافقی تاریخی است و توان نظامی، اقتصادی و نفتی آن از بین رفته است. اکسیوس ن...",
-      "link": "https://t.me/IranintlTV/373637",
-      "summary": "دونالد ترامپ گفت جمهوری اسلامی به‌شدت خواهان توافقی تاریخی است و توان نظامی، اقتصادی و نفتی آن از بین رفته است. اکسیوس نوشت ترامپ همچنان ازسرگیری عملیات نظامی گسترده علیه ایران در هفته‌های آینده را بررسی می‌کند.\n\nگفت‌وگو با بابک اسحاقی و مریم رحمتی، خبرنگاران ایران‌اینترنشنال\n @iranintltv",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T17:56:32+00:00",
-      "published_epoch": 1798566992,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/Z2QdQ2srRSLfon91tPmLLyrs-4kohCUA2-HR6KSFz3zB_iVWXOoPmZTIBlfmhowIZ4y7obTae7i1ZvadwsaMd8e8fjBUmbvw5SLmsJ7st-j0JHLjCYyT5D96HdK3gLTpbINeIKzPM5OIqVyNyI_UYwrCDDaMY1B5BC2ZMORgD5kv9-eFq13IfDnK9lIIUH41l2-Lqu0w2Tdv04qTfVdvZavBrP2ggQ_V7-lHaLkkdsvlMjxkp7HwQiYaBvqnl3fH1wnDlZmAqmPK5ksAYIygGsHfxCgnCtlb1YapLzDzpQlcgs43hZ1sSHNxuQ3xcaEgc51zqdreVELRbrIhP9UDpA"
-      ],
-      "local_media_path": "media/2026-12-29/a6f3f59745b3becd.jpg"
-    },
-    {
-      "hash": "1e3de9b1f7fe22cf",
-      "title": "🎧 نسخه صوتی تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ",
-      "link": "https://t.me/IranintlTV/373636",
-      "summary": "🎧 نسخه صوتی تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ\n @iranintlTV",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T17:48:39+00:00",
-      "published_epoch": 1798566519,
-      "rtl": true,
-      "raw_media_urls": [],
       "local_media_path": null
-    },
-    {
-      "hash": "9f5ba593aeb82337",
-      "title": "SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
-      "summary": "SpaceX seeks US approval for Lunarlink satellite network around moon    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T17:48:07+00:00",
-      "published_epoch": 1798566487,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "c14943075a2983d2",
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "link": "https://github.com/kpdyer/dualcoll",
-      "summary": "Article URL: https://github.com/kpdyer/dualcoll \n Comments URL: https://news.ycombinator.com/item?id=51107070 \n Points: 21 \n # Comments: 6",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T17:38:47+00:00",
-      "published_epoch": 1798565927,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "a65b2383728a9b5e",
-      "title": "وال‌استریت ژورنال سه‌شنبه هشتم دی با استناد به داده‌های سازمان بین‌المللی دریانوردی گزارش داد در دسامبر دست‌کم هفت دریان...",
-      "link": "https://t.me/IranintlTV/373635",
-      "summary": "وال‌استریت ژورنال سه‌شنبه هشتم دی با استناد به داده‌های سازمان بین‌المللی دریانوردی گزارش داد در دسامبر دست‌کم هفت دریانورد در حملات جمهوری اسلامی در خلیج فارس و آب‌های اطراف آن کشته شدند. این بالاترین آمار ماهانه از مارس است.\n\nبه نوشته این روزنامه، جمهوری اسلامی حملاتش به نفتکش‌ها، کشتی‌های لنگرانداخته و شناورهای خدماتی را گسترش داد. شمار کشتی‌هایی که در دسامبر هدف حمله قرار گرفتند از هر ماه دیگری بیشتر بود.\n\nبا وجود افزایش حملات، داده‌های اولیه شرکت کپلر نشان می‌دهد صادرات نفت منطقه در هفت روز منتهی به یک‌شنبه ششم دی به‌طور میانگین روزانه ۲۱ میلیون و ۸۰۰ هزار بشکه بود که معادل ۹۳ درصد سطح پیش از جنگ است.\n https://iranintl.com/202612291962",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T17:33:37+00:00",
-      "published_epoch": 1798565617,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/gLkv9nRuQaJw7BbObBbKGgQlT4fnslCIMRaDMHuSEb9fvGzhnVLhY6RtggvVNffpmfmHpVUyQ1sgz7XBAs5oOVg5xZuZRy0J91lbFWjVekXyCPNBzT5ca7VQ439_jwr173OP0G4xaTz7vagaBotmopQoOJ9WRRxZ9Nln-uJp0BNkww4sEQb6S0wBc_qR-qUBbp8xaq3dMBbCYKoewYGIH3_hyHcSh48Ykgmq7N8C-46uyL82g0ERneS5_awd3ozQvDUgkYwvl5EMu1i4BMPiHFfMGP0ntokbXZf2ffapaosA7qepGaUlco4itm88kEY1h_ZGN6vLvBxSrdZ-zhtVSg.jpg"
-      ],
-      "local_media_path": "media/2026-12-29/2110a0acd83a9c01.jpg"
     },
     {
       "hash": "954e5bfec7c6e8da",
@@ -346,41 +1119,7 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/OfmP_Y2XPXjYhVckF0pid_p9fhIfX3jTRuhc08qErP1Y-DDlaMLEZ1rDNCzrVtCRk4sSy2AKDWBWopG6q1epZfUHP4lfA2uUPmuOv1nPc5HhYgmo324RV2--sU6MTkhePnltxdd7lDTnKmN2XQths-Y0TgG_l2lFv4P2mQMf3Fa8_iA_-31veM8j3pK7A3whDrDMVUkLDIli0RlAF3S0BOXlNnqT_BzDy9kqripEBkdbJFZXOp7SM-635Bzkofgy3Z0sDfewjm1zrk--3tM8IKBF2vzXG6FCRNe-1T8ZG2ex94syiy3UGWgHObSnY91qtHZ7RNRf_v1KMKTo2hxzvA.jpg"
       ],
-      "local_media_path": "media/2026-12-29/137f8609bffd05f6.jpg"
-    },
-    {
-      "hash": "37aedc1c7578bf9c",
-      "title": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، در خصوص گرانی‌های روزافزون می‌گوید چند عدد خیار و گوجه‌فرنگی را به قیمت ...",
-      "link": "https://t.me/IranintlTV/373634",
-      "summary": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، در خصوص گرانی‌های روزافزون می‌گوید چند عدد خیار و گوجه‌فرنگی را به قیمت نیم میلیون تومان خریده است.",
-      "source_id": "tg_IranintlTV",
-      "source_name": "@IranintlTV",
-      "source_name_fa": "@IranintlTV (ایران اینترنشنال (تلگرام))",
-      "category": "telegram",
-      "published_at": "2026-12-29T17:30:30+00:00",
-      "published_epoch": 1798565430,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/eOsvzqBhvDNpBQeCETWZnD-atFrle_BTOarG04tx2-JEJBiqyezfu463H0TBGJojGtEUcRIpr5itF9ALvUSKiu9-Q_Hd6IMST1CijMigDbsDm2TAd0Co5G15ZC74oNBdMD7wXKQQ61H-VAxARK0IlOFAMaKPLam8dkB3CUAfRWQVX6OBwHwQYdEhQKl1UCS5RStGozxX-Ff126m_YMpBWvGh00pBROlfIDrZE7TGWXm6LgaCS6R9DhmpZLBUtQFOADBNFCkgjJ8FyDOjCub-HEk9nkXxhcr6NkNVpjPV_nrvtK0z8bq8fvFk7wfCDL5h_sre0Uli1oJCklpdZ3aR6A"
-      ],
-      "local_media_path": "media/2026-12-29/1f9630e9aabeb574.jpg"
-    },
-    {
-      "hash": "18dd268b66935963",
-      "title": "رویترز: جمهوری اسلامی حمایت مالی و تسلیحاتی از کتائب حزب‌الله عراق را افزایش داده است",
-      "link": "https://www.iranintl.com/202612294448",
-      "summary": "خبرگزاری رویترز به‌نقل از منابع آگاه گزارش داد جمهوری اسلامی در واکنش به تلاش‌های علی الزیدی، نخست‌وزیر عراق، برای خلع سلاح و انحلال کتائب حزب‌الله، ارسال تسلیحات و پول نقد به این گروه نیابتی خود را افزایش داده است.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T17:29:49+00:00",
-      "published_epoch": 1798565389,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/cbfb4fa9c1af9640d46c5634f0d56771c4137b9a-5500x3667.jpg?rect=0,395,5500,2878&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-29/07a552556fdec991.jpg"
+      "local_media_path": null
     },
     {
       "hash": "223d046e8bf9c892",
@@ -394,21 +1133,6 @@
       "published_at": "2026-12-29T17:24:51+00:00",
       "published_epoch": 1798565091,
       "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "fdd9087cd15dc96e",
-      "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-      "summary": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T17:22:41+00:00",
-      "published_epoch": 1798564961,
-      "rtl": false,
       "raw_media_urls": [],
       "local_media_path": null
     },
@@ -427,36 +1151,6 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/e9BHdhbl1lep0x8QGcirqmpIFHXS5e5_RNnXSmaH1LLRc2RXc8itMI-utN4-mG_0Q0QQKqWx24bEbqkqxBU5WFgr7GnKSkCWYMylHJHU6vmad5Obmb8cYwwNg-wyTZUTdzhNSyJ8TRRh_r51kjlBSVHPHWTtthwju2HWVY7kMnXrP3TuBd0zHEnWP6pbB16S1tIRHWGVxCBO879GWmYhYN5rcr_rBVfp7m17f35ksUz5-ipBaJdfo_t__1kFmUNmrZgSYuUxeG1eCFwQYrR-f3TSxv5_W6bQHJsV_7eWy9008BZ3o4Z2oOwXBZ1rEHpa3JkLIZG6ebpibSrIAxERzQ.jpg"
       ],
-      "local_media_path": "media/2026-12-29/881fb075eb3384ae.jpg"
-    },
-    {
-      "hash": "3755c773de1d75bd",
-      "title": "آیا ترامپ می‌تواند نسخه ونزوئلا را در کوبا تکرار کند؟ تفاوت‌هایی که کاخ سفید نادیده می‌گیرد",
-      "link": "https://parsi.euronews.com/2026/12/29/why-trump-venezuela-strategy-may-not-work-in-cuba",
-      "summary": "پس از حمله نظامی آمریکا به هاوانا، بسیاری بر این باورند که دونالد ترامپ در پی تحمیل الگویی مشابه آنچه در ونزوئلا به اجرا گذاشته، بر کوبا است. با این حال، تفاوت‌های ساختار قدرت، منابع اقتصادی و شرایط اجتماعی این دو کشور می‌تواند تحقق چنین هدفی را برای کاخ سفید بسیار دشوار کند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T17:17:51+00:00",
-      "published_epoch": 1798564671,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "f3b9c3b25e0203f6",
-      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-      "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T17:14:07+00:00",
-      "published_epoch": 1798564447,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -474,83 +1168,6 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/R0kl0hSTlnOXRf6bWh9xYx2DUGeRzz-4VYj7iLTwx97vfPN2IbpYvfzrH1_5ZO17sgldJwES7SSXBEtN5tpexh0QiHNOxD5YTOg7WEHJthuDSTeHaxzcQFH4YS1ZPtDAj8ukmvzJVAMuBS42UOl41XcOID8-Cm8xqKpDEptdWWkH1INe6Wcz0855LdoiJiyqcffVWAB_wRUawcuswDzUOqTQmaipSgNQaswSNLSWXxUkLmDL6NO7NcXjwRlH3BAmc-heukf8jROXqRfZBOmmhCiHr2tShlXYceATp3Pze2Ybv9_Wt2-a1BciYMBcCaDUXrziDHlRmCr2X7guPk0dfw"
       ],
-      "local_media_path": "media/2026-12-29/df5135b8159aa017.jpg"
-    },
-    {
-      "hash": "61515443ab801530",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T17:09:15+00:00",
-      "published_epoch": 1798564155,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "e006978a1646e8f8",
-      "title": "رقص خرس‌ها در خیابان‌های رومانی؛ آیینی هزاران‌ساله برای راندن ارواح خبیث در سال نو",
-      "link": "https://parsi.euronews.com/2026/12/29/romania-dancing-bears-ancient-new-year-tradition",
-      "summary": "در سرمای استخوان‌سوز روزهای پایانی دسامبر، کودکان و بزرگسالان در شهر موینشتی رومانی پوست خرس به تن می‌کنند و با نوای طبل، سوت و فلوت در خیابان‌ها می‌رقصند؛ آیینی باستانی که هدف آن راندن ارواح خبیث و استقبال از سال نو با خوش‌یمنی است.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T17:07:26+00:00",
-      "published_epoch": 1798564046,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "c5c361c38a06aea7",
-      "title": "I put a 2048 game in front of fake admin routes; bots play it",
-      "link": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
-      "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap \n Comments URL: https://news.ycombinator.com/item?id=51106526 \n Points: 29 \n # Comments: 25",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T17:03:22+00:00",
-      "published_epoch": 1798563802,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "53d53904493e0089",
-      "title": "جواد نکونام: امتیاز بازی ملوان را برگردانند، تراکتور صدرنشین نیم‌فصل می‌شود",
-      "link": "https://www.iranintl.com/202612294916",
-      "summary": "جواد نکونام،‌ سرمربی تراکتور در نشست خبری پس از بازی مس شهربابک گفت: «وقتی به امتیازاتی که از دست داده‌ایم نگاه می‌کنیم، می‌بینیم اگر دیدار مقابل ملوان امتیازات برگردد، می‌توانیم صدرنشین جدول باشیم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T17:01:16+00:00",
-      "published_epoch": 1798563676,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/238fe0b84a30b4be6d9be04e00461b90f9a47c19-2559x1939.jpg?rect=0,301,2559,1339&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": "media/2026-12-29/6c0ffaba1caab3b8.jpg"
-    },
-    {
-      "hash": "c8d0a6179328844f",
-      "title": "مجله خبری| ۸ دی ۱۴۰۵ (۲۹ دسامبر ۲۰۲۶) - شامگاهی",
-      "link": "https://parsi.euronews.com/video/2026/12/29/mglh-khbri-di-dsambr-shamgahi",
-      "summary": "آخرین تحولات اروپا و جهان را دنبال کنید ۸ دی ۱۴۰۵ (۲۹ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T17:00:30+00:00",
-      "published_epoch": 1798563630,
-      "rtl": true,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -568,36 +1185,6 @@
       "raw_media_urls": [
         "https://cdn4.telesco.pe/file/uQ2TFLvb-_P1i6A9gHhvstARA45X3Y7MXnTdKROfnkYMaE9HCdWdGbYb0JGjZJZ018ALuWJ7CCfPOZx3oCcNBj5NdpTda6HFoZ31-deuoZDddqKdylkiRRIuCP5DPA0ZrYFjUP9cH38aaFv2fMtOW3KNu7X1eOtnEM-YKNfJCtf67jACWtBTHVJK_diOrtyBMdZrYUUIEbM26n_o3aGCRW-eUzFbJL20geL4TtBXbKms6pTwqFoijfoV44KZ4suM6HtSad3AP3gf6ghrsrUVbeZH4adX6A8KaWxz7T9LVkpikZ9tn377oonb_aNwLGxG7n_w95A99al_cnfprSlF0Q"
       ],
-      "local_media_path": "media/2026-12-29/864aec1674d38a7b.jpg"
-    },
-    {
-      "hash": "a568a4bcd80b2e9a",
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/",
-      "summary": "Article URL: https://380kv.eu/ \n Comments URL: https://news.ycombinator.com/item?id=51106419 \n Points: 148 \n # Comments: 38",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T16:56:17+00:00",
-      "published_epoch": 1798563377,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "8cb6dd294c592338",
-      "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5",
-      "summary": "Argentina raises 'golden passport' price to $500,000, adds residency rule    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T16:54:59+00:00",
-      "published_epoch": 1798563299,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -615,21 +1202,6 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c78/live/1a58fd40-0385-11f2-9b86-01c10af872fa.jpg"
       ],
-      "local_media_path": "media/2026-12-29/4136e034880e2dfa.jpg"
-    },
-    {
-      "hash": "740c25bf44d3789a",
-      "title": "TSMC is looking to raise prices by 5% to 10% next year",
-      "link": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-      "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ \n Comments URL: https://news.ycombinator.com/item?id=51106320 \n Points: 34 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T16:49:53+00:00",
-      "published_epoch": 1798562993,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -650,100 +1222,6 @@
       "local_media_path": null
     },
     {
-      "hash": "5412390deeb3c2fd",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ \n Comments URL: https://news.ycombinator.com/item?id=51106096 \n Points: 13 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T16:35:56+00:00",
-      "published_epoch": 1798562156,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "fad7e68ddd1d8447",
-      "title": "بغداد فرمان انحلال تیپ النجباء را صادر کرد؛ رویترز: ایران ارسال پول و سلاح به کتائب حزب‌الله را افزایش داد",
-      "link": "https://parsi.euronews.com/2026/12/29/iran-boosts-arms-and-cash-to-iraqi-militias-as-baghdad-orders-disarmament",
-      "summary": "همزمان با تشدید فشار دولت عراق برای خلع سلاح گروه‌های مسلح وابسته به جمهوری اسلامی ایران، رویترز در گزارشی اختصاصی از افزایش کمک‌های مالی و تسلیحاتی تهران به کتائب حزب‌الله خبر داد؛ اقدامی که به گفته منابع آگاه، با هدف جلوگیری از فروپاشی یکی دیگر از حلقه‌های شبکه متحدان منطقه‌ای ایران صورت می‌گیرد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T16:30:30+00:00",
-      "published_epoch": 1798561830,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "c4b62281ba4af640",
-      "title": "Building language models from scratch [video]",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch \n Comments URL: https://news.ycombinator.com/item?id=51106023 \n Points: 97 \n # Comments: 12",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T16:30:26+00:00",
-      "published_epoch": 1798561826,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "a5f9c7673a0a8a58",
-      "title": "🧞‍♂️ دسترسی به قدرت هوش مصنوعی با اکانت آباد!",
-      "link": "https://t.me/Linuxor/7071",
-      "summary": "🧞‍♂️ دسترسی به قدرت هوش مصنوعی با اکانت آباد! \n\n 🤖 چت‌جی‌پی‌تی پلاس یکماهه اکانت آماده — ۳ , ۵۰۰ , ۰۰۰ تومان \n 🤖 فعالسازی چت‌جی‌پی‌تی پلاس یکماهه روی اکانت شخصی — ۶,۱۰۰,۰۰۰ تومان \n 🤖 فعالسازی چت‌جی‌پی‌تی گو یکماهه روی اکانت شخصی — ۲,۱۸۰,۰۰۰ تومان \n\n 🛒 جهت ثبت سفارش:\n @AccAbadShop_bot \n 📢 آدرس کانال:\n @AccAbad \n 👩‍💻 دریافت مشاوره:\n @AccAbad_Admin",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T16:29:00+00:00",
-      "published_epoch": 1798561740,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/V1Z6cjEwPJKA-y7kJzg6gddgsSI14w4YPbRf44j5d9hBlCfAmSg2J8NoGSlwJYgf35HmSjs9Ty9NgkRMecQs6B3qwOErX_BqHu3brzGwcMbsB1U2Fr6MDrKsVDoQROGattw-UYCCpBe9aVRnMMPF3R72naTUvgREIR-doZUEQSpe49EXBpAw9IHTAxTGTPgY77jX1mI4Bbjo-dDocB8bDccU70TiSh37h-hUF30jbzQSc2JGw8WLRRBV5L0pLTy_DaB1vb6bUXoCxqU_liQ9Ifsrgav1f4L85bYwyS2UnllRB982Xs_RlxKmdq3VFJrgnXkizLRN-TRCIk8N2zlO5Q.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "ca17f575f73dc6ad",
-      "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5",
-      "summary": "Putin phones Cuban president to express solidarity over 'illegal' US strike    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T16:28:47+00:00",
-      "published_epoch": 1798561727,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "63537c1044f82c76",
-      "title": "شمار کشته‌شدگان ناآرامی‌های بنگلادش در پی تلاش حسینه برای بازگشت به ۱۷ نفر رسید",
-      "link": "https://www.iranintl.com/202612291114",
-      "summary": "مقام‌های بنگلادش سه‌شنبه اعلام کردند شمار کشته‌شدگان خشونت‌های مرتبط با تلاش نافرجام شیخ حسینه، نخست‌وزیر برکنارشده این کشور، برای بازگشت از هند به دست‌کم ۱۷ نفر افزایش یافته است. یکی از پرافتخارترین بازیکنان کریکت بنگلادش نیز در میان ده‌ها نفر از بازداشت‌شدگان است.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T16:24:45+00:00",
-      "published_epoch": 1798561485,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/cd72af501df7b40714a3b0f35957391fb3bda545-800x533.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "6a391be67adb4501",
       "title": "آیا حمله به کوبا محاسبات واشنگتن در قبال تهران را تغییر می‌دهد؟",
       "link": "https://www.dw.com/fa-ir/آیا-حمله-به-کوبا-محاسبات-واشنگتن-در-قبال-تهران-را-تغییر-می‌دهد؟/a-80316367?maca=per-rss-per-all-1491-xml-mrss",
@@ -754,100 +1232,6 @@
       "category": "persian",
       "published_at": "2026-12-29T16:22:00+00:00",
       "published_epoch": 1798561320,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "38b1bc5b3b34d820",
-      "title": "F/OSS Comics #18: The Birth of 386BSD",
-      "link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
-      "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ \n Comments URL: https://news.ycombinator.com/item?id=51105800 \n Points: 28 \n # Comments: 0",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T16:15:51+00:00",
-      "published_epoch": 1798560951,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "08c31e0e0df76dff",
-      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
-      "summary": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household    AP News",
-      "source_id": "ap_news_wire",
-      "source_name": "AP News Wire",
-      "source_name_fa": "اسوشیتد پرس",
-      "category": "wire",
-      "published_at": "2026-12-29T16:13:00+00:00",
-      "published_epoch": 1798560780,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "516db784dee8cd0c",
-      "title": "چه عواملی سرنوشت بازار جهانی انرژی را در سال ۲۰۲۷ رقم می‌زنند؟",
-      "link": "https://www.iranintl.com/202612296534",
-      "summary": "در پی بحران جهانی انرژی ناشی از تحولات تنگه هرمز و در نبود چشم‌اندازی روشن برای حل‌وفصل پایدار مناقشه خاورمیانه، تحلیلگران خبرگزاری رویترز پیش‌بینی کردند بازارهای انرژی در سال ۲۰۲۷ نیز دوران پرتلاطمی را پشت سر بگذارند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T16:12:42+00:00",
-      "published_epoch": 1798560762,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/d626a3b5c86181e1e58427c51a5ba93ab983fab9-3240x2160.jpg?rect=0,232,3240,1696&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d6fca10f864fcebe",
-      "title": "ترامپ: اقدامات و تهدیدهای دموکرات‌ها، تهران را امیدوار کرده و مانع پایان فوری جنگ شده است",
-      "link": "https://www.iranintl.com/202612292276",
-      "summary": "دونالد ترامپ، رییس‌جمهوری آمریکا، بار دیگر با تاکید بر این‌که جمهوری اسلامی برای دستیابی به توافق با واشینگتن «مستاصل» است، دموکرات‌ها را متهم کرد با دامن زدن به اختلافات داخلی در آمریکا، مقام‌های تهران را برای مقاومت در برابر واشینگتن امیدوار کرده و مانع پایان فوری جنگ شده‌اند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T16:08:28+00:00",
-      "published_epoch": 1798560508,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/585f4822e9fa06110fddf5e685a2130dbc4d6c11-800x534.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "5608f9cb0a08ed29",
-      "title": "دولت فرانسه از سریال «امیلی در پاریس» برای ۳۶ میلیون یورو هزینه تولید تشکر کرد",
-      "link": "https://parsi.euronews.com/2026/12/29/emily-in-paris-the-french-government-thanks-the-production-for-the-benefits-of-the-filming",
-      "summary": "سریال «امیلی در پاریس» فقط موجب درخشش پایتخت فرانسه در عرصه بین‌المللی نیست؛ فصل‌های دوم و سوم آن به‌گفته وزارت خارجه فرانسه حدود ۳۶ میلیون یورو هزینه تولید در این کشور ایجاد کرده‌اند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T16:06:39+00:00",
-      "published_epoch": 1798560399,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "1c9a61699dd2e725",
-      "title": "اجرای قانون مقابله با جنگل‌زدایی در اتحادیه اروپا؛ آزمون بروکسل میان محیط زیست و تجارت",
-      "link": "https://parsi.euronews.com/2026/12/29/eu-anti-deforestation-law-takes-effect-brussels-test-between-environment-and-trade",
-      "summary": "قانون اتحادیه اروپا برای مقابله با جنگل‌زدایی پس از چند سال کشمکش سیاسی و دو بار تاخیر در اجرا، سرانجام از امروز اجرایی می‌شود. بر اساس این قانون شرکت‌ها باید ثابت کنند کالاهایی که وارد بازار اروپا می‌کنند، به تخریب جنگل‌ها منجر نشده‌اند.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T16:01:07+00:00",
-      "published_epoch": 1798560067,
       "rtl": true,
       "raw_media_urls": [],
       "local_media_path": null
@@ -871,7 +1255,7 @@
       "hash": "a5e56337025facfc",
       "title": "آکسیوس:",
       "link": "https://t.me/VahidOnline/79617",
-      "summary": "آکسیوس:\nاختصاصی: انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.\n\nترجمه ماشین:\n به گفته دو منبع آمریکایی که مستقیماً در جریان موضوع هستند، انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.\n\n چرا مهم است؟ \nبه گفته این منابع، رئیس‌جمهور ترامپ همچنان در حال بررسی ازسرگیری عملیات رزمی گسترده در ایران طی چند هفته آینده است. در عین حال، او هفته گذشته به اکسیوس گفت که ایران در وضعیت بدی به سر می‌برد و خودش برای برداشتن گام بعدی عجله‌ای ندارد.\n\n ▪️ ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در دیدار هفته گذشته خود در مارالاگو توافق کردند که گفت‌وگوهایی راهبردی برگزار کنند تا بر سر یک هدف و برنامه عملیاتی مشترک در قبال ایران به توافق برسند.\n\n پشت پرده \nانتظار می‌رود دیدار ونس با آلون در شهر سینسیناتی برگزار شود، جایی که معاون رئیس‌جمهور در آن خانه دارد.\n ▪️ انتظار می‌رود استیو ویتکاف، فرستاده کاخ سفید، جین لنگ، سرپرست معاونت امور تروریسم و اطلاعات مالی وزارت خزانه‌داری، و مقام‌های امنیتی و اطلاعاتی هر دو کشور نیز در این نشست شرکت کنند.\n ▪️ دفتر معاون رئیس‌جمهور آمریکا و دفتر نخست‌وزیر اسرائیل از اظهارنظر خودداری کردند.\n\n زمینه خبر \nونس در چند ماه گذشته مسئول اصلی رسیدگی به پرونده ایران در کاخ سفید بوده است.\n ▪️ او در هفته‌های اخیر هدایت تلاش‌های تازه‌ای را برای شکستن بن‌بست مذاکرات با ایران بر عهده داشته است. او و اسکات بسنت، وزیر خزانه‌داری، در پیامی کتبی به طرف ایرانی پیشنهاد مذاکرات مستقیم دادند.\n ▪️ طرف ایرانی تاکنون پاسخی نداده است.\n\n آنچه باید زیر نظر داشت\nانتظار می‌رود یائیر لاپید، وزیر خارجه اسرائیل، هفته آینده به واشنگتن سفر کند و با مارکو روبیو، وزیر خارجه آمریکا، و اعضای کنگره از هر دو حزب دیدار کند.\nمقام‌ها چه می‌گویند؟\n\nیک مقام آمریکایی به اکسیوس گفت این دیدار معمول و یکی از اقدامات متعددی است که دولت ترامپ برای اطمینان از ارتباط روشن و بدون ابهام با دولت جدید اسرائیل انجام می‌دهد.\n\n ▪️ این مقام گفت دولت آمریکا درباره مسائل مربوط به امنیت اقتصادی و نظامی، دائماً با همه متحدان آمریکا در خاورمیانه در ارتباط است.\n\nدر همین حال، ترامپ روز سه‌شنبه دموکرات‌ها را مقصر طولانی شدن جنگ دانست و مدعی شد مخالفت آن‌ها با او نشانه‌ای از آسیب‌پذیری آمریکا به طرف مقابل می‌دهد و باعث می‌شود ایران همچنان کوتاه نیاید.\n\n ▪️ او در تروث سوشال نوشت «در مصاف با ایران، فقط یک یارد تا خط گل فاصله داریم. اگر حتی کوچک‌ترین نشانه‌ای از اتحاد میان دموکرات‌ها و جمهوری‌خواهان وجود داشت، آن جنگ فوراً پایان می‌یافت!»\n axios.com \n\n 📡 @VahidOnline",
+      "summary": "آکسیوس:\nاختصاصی: انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.\n\nترجمه ماشین:\n به گفته دو منبع آمریکایی که مستقیماً در جریان موضوع هستند، انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.\n\n چرا مهم است؟ \nبه گفته این منابع، رئیس‌جمهور ترامپ همچنان در حال بررسی ازسرگیری عملیات رزمی گسترده در ایران طی چند هفته آینده است. در عین حال، او هفته گذشته به اکسیوس گفت که ایران در وضعیت بدی به سر می‌برد و خودش برای برداشتن گام بعدی عجله‌ای ندارد.\n\n ▪️ ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در دیدار هفته گذشته خود در مارالاگو توافق کردند که گفت‌وگوهایی راهبردی برگزار کنند تا بر سر یک هدف و برنامه عملیاتی مشترک در قبال ایران به توافق برسند.\n\n پشت پرده \nانتظار می‌رود دیدار ونس با آلون در شهر سینسیناتی برگزار شود، جایی که معاون رئیس‌جمهور در آن خانه دارد.\n ▪️ انتظار می‌رود استیو ویتکاف، فرستاده کاخ سفید، جین لنگ، سرپرست معاونت امور تروریسم و اطلاعات مالی وزارت خزانه‌داری، و مقام‌های امنیتی و اطلاعاتی هر دو کشور نیز در این نشست شرکت کنند.\n ▪️ دفتر معاون رئیس‌جمهور آمریکا و دفتر نخست‌وزیر اسرائیل از اظهارنظر خودداری کردند.\n\n زمینه خبر \nونس در چند ماه گذشته مسئول اصلی رسیدگی به پرونده ایران در کاخ سفید بوده است.\n ▪️ او در هفته‌های اخیر هدایت تلاش‌های تازه‌ای را برای شکستن بن‌بست مذاکرات با ایران بر عهده داشته است. او و اسکات بسنت، وزیر خزانه‌داری، در پیامی کتبی به طرف ایرانی پیشنهاد مذاکرات مستقیم دادند.\n ▪️ طرف ایرانی تاکنون پاسخی نداده است.\n\n آنچه باید زیر نظر داشت\nانتظار می‌رود یائیر لاپید، وزیر خارجه اسرائیل، هفته آینده به واشنگتن سفر کند و با مارکو روبیو، وزیر خارجه آمریکا، و اعضای کنگره از هر دو حزب دیدار کند.\n\nمقام‌ها چه می‌گویند؟\nیک مقام آمریکایی به اکسیوس گفت این دیدار معمول و یکی از اقدامات متعددی است که دولت ترامپ برای اطمینان از ارتباط روشن و بدون ابهام با دولت جدید اسرائیل انجام می‌دهد.\n\n ▪️ این مقام گفت دولت آمریکا درباره مسائل مربوط به امنیت اقتصادی و نظامی، دائماً با همه متحدان آمریکا در خاورمیانه در ارتباط است.\n\nدر همین حال، ترامپ روز سه‌شنبه دموکرات‌ها را مقصر طولانی شدن جنگ دانست و مدعی شد مخالفت آن‌ها با او نشانه‌ای از آسیب‌پذیری آمریکا به طرف مقابل می‌دهد و باعث می‌شود ایران همچنان کوتاه نیاید.\n\n ▪️ او در تروث سوشال نوشت «در مصاف با ایران، فقط یک یارد تا خط گل فاصله داریم. اگر حتی کوچک‌ترین نشانه‌ای از اتحاد میان دموکرات‌ها و جمهوری‌خواهان وجود داشت، آن جنگ فوراً پایان می‌یافت!»\n axios.com \n\n 📡 @VahidOnline",
       "source_id": "tg_VahidOnline",
       "source_name": "@VahidOnline",
       "source_name_fa": "@VahidOnline (وحید آنلاین)",
@@ -880,70 +1264,8 @@
       "published_epoch": 1798559768,
       "rtl": true,
       "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/byaZLQ49j2hbLVboyLC72WTTJKSb1S0XOv-H2vNA2x2Zo_17JwmlJVP-bKlDyxtiRR6Sah_IRvFwtL5u8BYymyGda34uzEgX6BQFcIfJT1HWcyPm0Z3rPu_8Jfz-neWjJATHF3_q8lBQ5ZkgfI_H6-3e8baCfZIxYkxlxRUFKaF6DmA6GLr4MDBd2qU3vEAPikvU9thB-1TcinQj2FRcblsxSJ2AYgXtyE0POm5BTa6NmTCdMnbXsw9ToIe0NWk-vFdDhLfuKhl-Gl0jGiZ9Ji739Zsb9t20LCHR0i_egTRCMEvK_eeKxfH4-XGUf-yzYD6xUkMfM2MfAqNJ6shIaA.jpg"
+        "https://cdn1.telesco.pe/file/tnE8Wk0EqlWEznVBRs9qSZi2PEZEAhgAURaaZyPS1XUL2IlRpW-IW5AzjmJxL9DNliJNmGt8Z_WX38rmk9ahjHdp63EMwNcZxQ4_2kpt5a-LDiBmpp5ZOf370VVq6jCX63aokP4jIO3kzN2XQ4kgfEU4nVqxqzR2dAL96xe7Kuef5kPysnaAXnyBp-2PNKIgyE3sOI6STFzOKTcH5OGYPOk0ykQ1VK4g2-UsiQjt30HI3gw9UhgzMCKmGFZvv0-xQzSnUfynN7m9lMcjDFTNLvgf7zNYjZ0UPcVHJfEWROYh7MGMSjmS2qTYXLfpH7W-jfMlfFd1EpuNAGAaxYv9fQ.jpg"
       ],
-      "local_media_path": null
-    },
-    {
-      "hash": "6bdc6c8ab1e861b0",
-      "title": "از هشدار چهار سال پیش مجلس تا «زمستان سخت» امسال؛ سهم جنگ در بحران گاز ایران چقدر است؟",
-      "link": "https://parsi.euronews.com/2026/12/29/iran-gas-crisis-parliament-warning-four-years-ago-war-impact",
-      "summary": "بازخوانی گزارش کمیسیون انرژی مجلس ایران در سال ۱۴۰۱ و مقایسه آن با تازه‌ترین آمار دولت و وزارت نفت نشان می‌دهد که حتی اگر جنگی رخ نمی‌داد، ایران زمستان امسال را با کسری روزانه چند صد میلیون مترمکعبی گاز آغاز می‌کرد.",
-      "source_id": "euronews_persian",
-      "source_name": "Euronews Persian",
-      "source_name_fa": "یورونیوز فارسی",
-      "category": "persian",
-      "published_at": "2026-12-29T15:47:34+00:00",
-      "published_epoch": 1798559254,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "b14e93060f895221",
-      "title": "دستیار بختیاری‌زاده: باختیم چون تیم کامل نبود، اما فدراسیون باید خیبر را جریمه کند",
-      "link": "https://www.iranintl.com/202612299876",
-      "summary": "اوزجان بیزاتی، دستیار سهراب بختیاری‌زاده در نشست خبری پس از شکست مقابل خیبر خرم‌آباد گفت: «در این مدت اخیر هر چهار روز یک‌بار بازی داشتیم و مصدومان زیادی داشتیم. در بازی‌های قبلی چند بازیکن محروم داشتیم.»",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T15:46:17+00:00",
-      "published_epoch": 1798559177,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/e3988f7ee6ac28fcff0f48db963041996dbb5b4a-2048x1365.jpg?rect=868,546,1052,551&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "237db04d6d135dac",
-      "title": "Spanish king nominates conservative Feijoo for premiership bid - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ4UUxySVlKdTZaY29kWVBhWTRsUHdRcGY3WFVqa19mZi0wendSTUp5Tmowb0ZyMW5ja2p6XzJXMEp0MHJLZloyM19YWGFVMFhXX3JBeFpsQklEY3Z2UGdfc1AxWDFiVWplVko4MFJ4UTVpSDczTExqaTRhZzF5TDhWaDNOWGtSN2NxT1ZtOVZ3MkdHQy1NeV9TQ0dSU3BIY3plU19sTGlRQUk?oc=5",
-      "summary": "Spanish king nominates conservative Feijoo for premiership bid    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T15:45:47+00:00",
-      "published_epoch": 1798559147,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "23581d7e906c4e13",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin",
-      "summary": "Article URL: https://github.com/simeronAI/marlin \n Comments URL: https://news.ycombinator.com/item?id=51105330 \n Points: 239 \n # Comments: 65",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T15:45:09+00:00",
-      "published_epoch": 1798559109,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -958,36 +1280,6 @@
       "published_at": "2026-12-29T15:30:00+00:00",
       "published_epoch": 1798558200,
       "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "f4aea984d541bc69",
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-      "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-      "summary": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html \n Comments URL: https://news.ycombinator.com/item?id=51104927 \n Points: 168 \n # Comments: 137",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T15:20:13+00:00",
-      "published_epoch": 1798557613,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "9ca9b39cc6114611",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ \n Comments URL: https://news.ycombinator.com/item?id=51104907 \n Points: 117 \n # Comments: 16",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "source_name_fa": "هکر نیوز (تکنولوژی و امنیت)",
-      "category": "tech",
-      "published_at": "2026-12-29T15:18:47+00:00",
-      "published_epoch": 1798557527,
-      "rtl": false,
       "raw_media_urls": [],
       "local_media_path": null
     },
@@ -1009,89 +1301,6 @@
       "local_media_path": null
     },
     {
-      "hash": "fe4f64bae31adb28",
-      "title": "بازی GTA، اما این بار توی بارسلونا! با مقیاس واقعی 1:1، مستقیماً داخل مرورگرت بازی کن.",
-      "link": "https://t.me/Linuxor/7070",
-      "summary": "بازی GTA، اما این بار توی بارسلونا! با مقیاس واقعی 1:1، مستقیماً داخل مرورگرت بازی کن.\n- به بانک‌ها دستبرد بزن.\n- از دست پلیس فرار کن.\n- جت‌های جنگنده بدزد.\n- با قایق تفریحی لوکس توی دریا گشت بزن.\n- پنت‌هاوس‌های لوکس بخر.\n- به کلاب‌ها و دیسکوها برو.\n- با متروی شهر رفت‌وآمد کن.\nچند نفره هم میشه بازیش کرد؛ شامل حالت مسابقه‌ای (Race Mode) و بتل رویال (Battle Royale) با سبکی شبیه Fortnite:\n\n barcelonaopencity.com \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T15:14:00+00:00",
-      "published_epoch": 1798557240,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/VfpvdI1piRdTcKE4hP54ICr9S36ewKUPOggAy_jF1zdU___ipK4Qh6pmcCC-A-lvv0zL3sIbj8bLotSYP7YDkuORiDH_fmPQ8sSLuwHxeMKFc5IxbzcCvrGb7wq50Le8_Vk5ZAdnRTnLKRtuj-JLn03CiWC_PwkB4KZucoCAVdNAYE4-yUsH0YsdCBosGpC5cxwpcsmU9xQc_ZIU2zdQ74sPJch_5X4BTSsKtcKKc4WuqjNFKnLaQMJbgBLGjz8K_nTPAWs7w5PXg8e4_lfAL0lc69c5C693rybHHUEAIIjlXGE3ixmHcPz8_NDR8UyQ6WYsLofeTOO6Et3AU7beMQ"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "0716ca4f075de143",
-      "title": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
-      "summary": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T15:06:31+00:00",
-      "published_epoch": 1798556791,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "0733eecb46fc6d99",
-      "title": "وضعیتم وقتی دارم از یه تکنولوژی و استک به استک دیگه مهاجرت میکنم.",
-      "link": "https://t.me/Linuxor/7069",
-      "summary": "وضعیتم وقتی دارم از یه تکنولوژی و استک به استک دیگه مهاجرت میکنم.\n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T14:59:00+00:00",
-      "published_epoch": 1798556340,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/HX7s3Ug4hgflFi_JiC2tTvsjuL_CDwT2uafs5Db2e1VdqeoJlW1zHIgU1QWnTImK04FJ_3OmO5CADxLX9q-69t84Z3GDLlfs6eCdCvKwv_Re5fOSnFhPPxcRF1uGvCiNvxbXJSS52B7V7vHM1veeL6mZMqeboQNRshyafNPa3KiLoX-Mk3CR5huerfxUNdEPvPdw-5pXtrFemvijg9Iq6IeqVa0UyWYKyNzsp0N4BmfYs6RnSPAF7DV7x-k1bT3h7zei-AVkqX6jsBmxUcktIwsmirvSlkB95CfxIqMwboCLginwGkplPAHxaNVU_oVDr-bpYw2EAasBHMotPWukvA"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "4823b33c8a3779b4",
-      "title": "وقتی خشونت در حافظه زنده می‌ماند",
-      "link": "https://www.iranintl.com/202612291431",
-      "summary": "برای بسیاری از ما، دی‌ماه یادآور روزهایی است که با خشونت و فقدانی عمیق گره خورده‌اند؛ روزهایی که در زندگی شخصی و حافظه‌ی جمعی این سرزمین ثبت خواهند شد.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T14:54:58+00:00",
-      "published_epoch": 1798556098,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/7a495a8ce1861a94e321bba03e9ed3832b019539-1672x941.png?rect=0,34,1672,875&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "144cd6f93bd3436f",
-      "title": "کودکان داغدار اعتراضات دی‌ماه",
-      "link": "https://exclusive.iranintl.com/children-of-dey",
-      "summary": "با گذشت ماه‌ها از سرکوب خونین اعتراضات دی‌ماه ۱۴۰۴، کودکانی با فقدان پدر، مادر یا هر دو والد خود زندگی می‌کنند؛ برخی نخستین روز مدرسه را بدون آنها آغاز کردند، برخی تولدشان را بر مزار پدر یا مادر جشن گرفتند و شماری هرگز فرصت دیدن پدر خود را پیدا نکردند.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T14:54:41+00:00",
-      "published_epoch": 1798556081,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/c337ab9fbd11b3bc8ac3d01cbaae8d5ec1749051-1920x1080.jpg?rect=0,38,1920,1005&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "c520449e7fa81acb",
       "title": "ترامپ: اگر جمهوری‌خواهان و دموکرات‌ها متحد بودند، جنگ با ایران «بلافاصله» تمام می‌شد",
       "link": "https://www.radiofarda.com/a/trump-if-democrats-and-republicans-were-united--war-with-iran-would-end-immediately/33930122.html",
@@ -1109,40 +1318,6 @@
       "local_media_path": null
     },
     {
-      "hash": "07fbf92513b6d9ad",
-      "title": "مس ۰-۱ تراکتور؛ بازگشت تیم نکونام به جمع مدعیان در انتهای نیم‌فصل",
-      "link": "https://www.iranintl.com/202612291463",
-      "summary": "تراکتور در آخرین دیدار نیم‌فصل نخست لیگ برتر فوتبال ایران، با تک‌گل مهدی هاشم‌نژاد مس شهر بابک را یک بر صفر شکست داد و در رده سوم جدول قرار گرفت.",
-      "source_id": "iran_intl",
-      "source_name": "Iran International",
-      "source_name_fa": "ایران اینترنشنال",
-      "category": "persian",
-      "published_at": "2026-12-29T14:45:41+00:00",
-      "published_epoch": 1798555541,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://i.iranintl.com/images/rdk9umy0/production/8ae0a9948326b9af13c9bf91b0a46d756f81355e-800x533.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "a9ff585ac8ae75d3",
-      "title": "مدل هوش مصنوعی 4 میلیارد پارامتری، دنیای سه‌بعدی رو با سرعت 33 میلی‌ثانیه برای هر فریم ایجاد می‌کنه!",
-      "link": "https://t.me/Linuxor/7068",
-      "summary": "مدل هوش مصنوعی 4 میلیارد پارامتری، دنیای سه‌بعدی رو با سرعت 33 میلی‌ثانیه برای هر فریم ایجاد می‌کنه!\n\nشیائومی و دانشگاه HUST با هم مدل هوش مصنوعی جدیدی به اسم Uspace ساختن؛ یه مدل که هنگام تماشای یک جریان ویدیویی، محیط اطرافش رو به‌صورت سه‌بعدی بازسازی می‌کنه.\nاین مدل بر پایه‌ی Qwen3.5-4B ساخته شده و قابلیت‌های زیر رو داره:\n\nپردازش هر فریم در فقط 33 میلی‌ثانیه روی یک کارت گرافیک H100\nدقت 96.1 درصدی در پیش‌بینی زمان‌بندی پاسخ‌ها\nتا 5.7 برابر سریع‌تر از مدل Stream3D-VLM-4B\nپیش‌بینی عمق محیط و حرکت دوربین\nپاسخ‌گویی لحظه‌ای به سؤالات مربوط به فضای اطراف\n\nبرای بازسازی محیط به‌صورت سه‌بعدی، نیازی به استفاده از یک مدل جداگانه نیست! یعنی فقط با یک مدل هوش مصنوعی می‌تونی:\nمحیط اطراف رو ببینی. اجسام و موقعیتشون رو درک کنی. ساختار سه‌بعدی محیط رو ترسیم کنی. حرکت دوربین و فاصله اجسام رو تشخیص بدی. به سؤالات مربوط به فضای اطراف، به‌صورت زنده پاسخ بدی. در واقع، Uspace یه مدل هوش مصنوعیه که هم‌زمان محیط اطرافش رو می‌بینه، درک می‌کنه و نقشه سه‌بعدی اون رو می‌سازه:\n\n h-embodvis.github.io/Uspace \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T14:44:00+00:00",
-      "published_epoch": 1798555440,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/NWQBmNWeYDrwNjIiaQeSW1Okd9VCmwgqTd55nagz6DjnqWmFGKKt39hg2U22RQ45kX8u_SdBLfL7vnCTH_UBdG4QwLy8-jIqRcgo3ABi-5ezXOFa-L_bo9wACew-xWNaZ-pA6cbY2ySXJ47E3-friAn9WtFfPOWjwonV2kJghHeYCm5cIqbOhlWD9iwH6U6K_TmtlJfRDYGtKSt_TeLIakabtnY-if8IHZU6R0penZYxbVdHbIMpVshsROTR4vMEOFLOWW8CRrsHybZyPBFxGd26UtN3uvTV23SitbHWJms5aNWOmq2Txup1UbWpAAlz6pAGS-JtHKhmlJVDxl_1Nw"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "464eb23f394105e8",
       "title": "پست ترامپ، ترجمه ماشین:",
       "link": "https://t.me/VahidOnline/79616",
@@ -1156,23 +1331,6 @@
       "rtl": true,
       "raw_media_urls": [
         "https://cdn1.telesco.pe/file/otyofhLgtVFVIgtHBc1Y-YxqlsCiiIWaWPPM83pFiQn2SxrXqYDhB_NpzsfECf7I5Omo2N9OQHaOG7FC6GfUQSaFgLTpiZ2rS-cCcyUG_CBp2Zxh5NNnbBZSqJoIgY8SZ99Wk8bdRTmk6YWF-HOfiWEbvgXnmZKzY1VWKkoVePg-a1tLqyMFw0qPDdwR574iYQfpxRM892DSQqrXMUij2Z0ZFrpRs0azhZfEXL4mW9cdbwFPhFxcU3jEhtrIHt3ncP7O56DH4sGSeFGZ8PzHR7PnO_bo4SZI1Ez77NOYWbstdR0C5T7cPfRmOw8DrnWUx_B7dZ7aew3quSXI1REdYA.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "c8bd70f3abee51be",
-      "title": "⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!",
-      "link": "https://t.me/Linuxor/7067",
-      "summary": "⚡️ قدرت کامل هوش مصنوعی، با نصف قیمت واقعی!\n\n 🏛 اکانت آماده ChatGPT Plus · اشتراک ۳۰ روزه\n\n ❌ اشتراکی نیست — ✅ کاملاً شخصی و امن (دسترسی فقط برای خودتان)\n\n 💰 قیمت ویژه: فقط ۳٬۰۰۰٬۰۰۰ تومان\n\n 🛡 گارانتی کامل تا روز آخر در برابر مسدودی\n\n ⏱ تحویل سریع (حداکثر ۳۰ دقیقه)\n\n 🔥 راستی مدل GPT-6.3 Astra هم داره:) \n\n 🔥 ظرفیت محدود: تنها ۵ اکانت آماده تحویل! ⬇️ \n\n 📩 جهت خرید و دریافت فوری پیام دهید:\n 🆔 @FORTHVPN86",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T14:29:02+00:00",
-      "published_epoch": 1798554542,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/oePm11YbO9qdLeenCx6EhuG_WPQL6NPRCocZdAOq67ER8SobrVPX_ouFFff90GYzQ0AfP-0tnNUSe7qR8AVR_638JHlx-1d6xFVri3QajTBzv7SVJ_qVkkdI7Zv0CcMam3p0EjP1OABJzHj79sHRk-VBrLWWCS6g5nTxIUn59AblinXGCIiZfy3BqwYnnDvNNflxcUIR-NjXMkQoIHd9s6pY9hMSAOyp1CGULr6M9z386y8PjQGeWvuyFrFcBuUNzNFCelc9v2-ZOd7Io3H-iZ9v8H43gQqljfqeSpBCEqLTgDygMeAuvQPXFfSZfHCrk95rWpJBX4wQ65LdL0GmaA.jpg"
       ],
       "local_media_path": null
     },
@@ -1209,38 +1367,6 @@
       "local_media_path": null
     },
     {
-      "hash": "b232201a9b48c6b2",
-      "title": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
-      "summary": "Italy to hold off on military aid to Ukraine until after 2027 elections    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T13:22:34+00:00",
-      "published_epoch": 1798550554,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "088a40be7bfa78bd",
-      "title": "یه نفر یه مدل خیلی خیلی کوچک (در حد چند خط برای مدل و کد هاش) نوشته که تشخیص میده عکس هات داگ هست یا نیست دقتش به 90 درص...",
-      "link": "https://t.me/Linuxor/7066",
-      "summary": "یه نفر یه مدل خیلی خیلی کوچک (در حد چند خط برای مدل و کد هاش) نوشته که تشخیص میده عکس هات داگ هست یا نیست دقتش به 90 درصد رسیده 😁 \n\n @Linuxor",
-      "source_id": "tg_Linuxor",
-      "source_name": "@Linuxor",
-      "source_name_fa": "@Linuxor (لینوکسور (جامعه گنو/لینوکس))",
-      "category": "telegram",
-      "published_at": "2026-12-29T13:13:58+00:00",
-      "published_epoch": 1798550038,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/rLQjOenIpnhKzuewVW4n97GOX9qfYpB2Oxw-h6GDnXEjmYqlxGrqcoqfwarggkR2MD_xfBe4YyOoazbyQa6qUL6kideDTs2X9tHA-uw97k1jbii5ag0E5FK4k2R4m4XFruLXdR-bL-VNXq2ZZWVwiKW0nQsHyK52TLnzcidX6sjAHz5zLvFMn2XfJ4ztU5QUZ9LfMACLqvDKuU-UbX4cmmo8lC8pZw4SLOXjlmgsgPO5YJ_c8b39aQGA1nJAmGQ_JU6sN5KQjbBk8WA9NFYaRMhtgS7KMkNw9_nA-F1LV3gyL9t2yoeUAj3t7OPs9oWTEJUeiV63oS4BYhsqLRACqQ"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "cf8b9b90285434f6",
       "title": "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
       "link": "https://www.bbc.com/persian/articles/cvzeedl3l3r8o?at_medium=RSS&at_campaign=rss",
@@ -1255,21 +1381,6 @@
       "raw_media_urls": [
         "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
       ],
-      "local_media_path": null
-    },
-    {
-      "hash": "f4b7950c3c62cec5",
-      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-      "summary": "Poland warns of Russian attempts to divide NATO over airspace incursions    Reuters",
-      "source_id": "reuters_wire",
-      "source_name": "Reuters Wire",
-      "source_name_fa": "خبرگزاری رویترز",
-      "category": "wire",
-      "published_at": "2026-12-29T12:34:03+00:00",
-      "published_epoch": 1798547643,
-      "rtl": false,
-      "raw_media_urls": [],
       "local_media_path": null
     },
     {
@@ -1337,23 +1448,6 @@
       "local_media_path": null
     },
     {
-      "hash": "5f0eba8cc208282e",
-      "title": "ادعای بزرگ مدل داخلی OpenAI؛ اثبات یه مسئله یک میلیون دلاری ریاضی؟ شرکت OpenAI یه مقاله ۸۹۶ صفحه‌ای منتشر کرده که میگه م...",
-      "link": "https://t.me/M4tinBeigi/995",
-      "summary": "ادعای بزرگ مدل داخلی OpenAI؛ اثبات یه مسئله یک میلیون دلاری ریاضی؟ شرکت OpenAI یه مقاله ۸۹۶ صفحه‌ای منتشر کرده که میگه مدل داخلی و معرفی‌نشده‌ش بخش رتبه‌ای حدس برچ و سوینرتون-دایر رو برای همه منحنی‌های بیضوی روی اعداد گویا ثابت کرده؛ یکی از هفت مسئله جایزه…",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-29T09:12:12+00:00",
-      "published_epoch": 1798535532,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/UkAdq1-WN5bxGh0kjgPT0ygKK5sejE15P6UiaK9I2855Lmz_2J2iiVwcqTKU_NJe77umgaDViF5_W9tIS5iGwBQgEGk_hyCK_6Ah9A5zCC_unEnUBjBBilOp1Wxru-zlBcCYBXi6mm8pXQlCVlRIiHVPTYDN-OT-Yv8xf7xG7dHlLOIabdR67XZv7tsIvanWPJDx1oz1kmZebS1L96AcvleK77k_4OtLjvPpsvJr4Se3RFydV9iSrcLpfdhKhuVgcKnShHVQWLqX6KMaSqleTYPRu9Ocu6xhM5Jr-sOFiQZsCdOxGGCtZdZgSdQmYDgY4Hby2y4YNOl7pZfW_UK9Uw.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
       "hash": "b0e8ffb778bb59c7",
       "title": "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
       "link": "https://www.bbc.com/persian/articles/cv9881l89e5go?at_medium=RSS&at_campaign=rss",
@@ -1389,9 +1483,9 @@
     },
     {
       "hash": "4701b8cb6e825c98",
-      "title": "انفجار پرتابه‌ای در نزدیکی یک نفتکش در جنوب منطقه فاو عراق",
-      "link": "https://www.dw.com/fa-ir/انفجار-پرتابه‌ای-در-نزدیکی-یک-نفتکش-در-جنوب-منطقه-فاو-عراق/live-80310976?maca=per-rss-per-all-1491-xml-mrss",
-      "summary": "سازمان عملیات تجارت دریایی بریتانیا از انفجار پرتابه‌ای در نزدیکی یک نفتکش در فاصله ۴۲ مایل دریایی جنوب بندر فاو عراق خبر داد. هنوز اطلاعاتی در مورد خسارات و آسیب‌های زیست محیطی احتمالی این حادثه منتشر نشده است.",
+      "title": "آمریکا در نشست اضطراری شورای امنیت از حمله به کوبا دفاع کرد",
+      "link": "https://www.dw.com/fa-ir/آمریکا-در-نشست-اضطراری-شورای-امنیت-از-حمله-به-کوبا-دفاع-کرد/live-80310976?maca=per-rss-per-all-1491-xml-mrss",
+      "summary": "مایک والتز، نماینده آمریکا در سازمان ملل متحد در نشست اضطراری شورای امنیت که به دلیل حمله ایالات متحده به اهدافی در کوبا برگزار شد گفت، دونالد ترامپ به وظیفه خود عمل کرده و از کشورش در برابر یک تهدید محافظت کرده است.",
       "source_id": "dw_persian",
       "source_name": "DW Persian",
       "source_name_fa": "دویچه‌وله فارسی",
@@ -1403,7 +1497,7 @@
       "local_media_path": null
     },
     {
-      "hash": "5dd1698a73c507f4",
+      "hash": "9d286839920f9a44",
       "title": "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
       "link": "https://www.bbc.com/persian/articles/c8r44r63220zo?at_medium=RSS&at_campaign=rss",
       "summary": "از دو سیاستمداری که در اسفند ۱۴۰۴ حمله به ایران را آغاز کردند، یکی در آستانه سال نو میلادی دیگر نخست‌وزیر اسرائیل نیست و دیگری باید از نخستین روزهای سال ۲۰۲۷ با کنگره‌ای در واشنگتن سر و کار داشته باشد که کنترل هر دو مجلس آن را رقبای سیاسی‌اش به دست گرفته‌اند.",
@@ -1514,102 +1608,6 @@
       "published_at": "2026-12-29T02:04:00+00:00",
       "published_epoch": 1798509840,
       "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "1250a0dfd2f9aa7f",
-      "title": "Several dead as powerful storm hits East Coast with rain and snow - AP News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
-      "summary": "Several dead as powerful storm hits East Coast with rain and snow    AP News",
-      "source_id": "ap_news_wire",
-      "source_name": "AP News Wire",
-      "source_name_fa": "اسوشیتد پرس",
-      "category": "wire",
-      "published_at": "2026-12-29T01:34:00+00:00",
-      "published_epoch": 1798508040,
-      "rtl": false,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "6464c748d4b2409d",
-      "title": "پیام‌های دریافتی:",
-      "link": "https://t.me/VahidOnline/79612",
-      "summary": "پیام‌های دریافتی:\n\nسلام الان بندرعباس صدای انفجار اومد درو پنجره هم یکم لرزید 4:37\n\nسلام.بندرعباس ساعت٠٤:٣٦ دو انفجار صدا دار و با موج\nاحتمالا يا اسكله اس يا جاهاي نزديك\nيعني سمت پايگاه نيست\n\nالان بندرعباس صدایی شد نفهمیدیم زلزله بود یا خبر دیگه ای بود.\n\nبندرعباس همین الان لرزید\nیک دقیقه پیش\nنمیدونیم انفجار بود یا زلزله\nما از پیامبراعظم شنیدیم\n\nسلام همین الان بندرعباس صدای انفجار\nیه صدای انفجار کوچیک بود با یه لرزش ۲ ۳ ثانیه ای\n\nآپدیت:\nپیام‌های بعد از انتشار این پست:\nمن فکر کردم زلزله است \n\nخونمون نزدیک اسکله حقانی است و کامل اول صدا شنیدم و بعد کاملا لرزیدیم\n\nوحید جان منم شنیدم بندرعباس . قشنگ خونه و پنجره لرزید فکردم زلزله اومده لامپو نگاه کردم تکون نمیخورد\n 📡 @VahidOnline",
-      "source_id": "tg_VahidOnline",
-      "source_name": "@VahidOnline",
-      "source_name_fa": "@VahidOnline (وحید آنلاین)",
-      "category": "telegram",
-      "published_at": "2026-12-29T01:10:21+00:00",
-      "published_epoch": 1798506621,
-      "rtl": true,
-      "raw_media_urls": [],
-      "local_media_path": null
-    },
-    {
-      "hash": "80a0ceb798cdb8c7",
-      "title": "پست سنتکام، ترجمه ماشین:",
-      "link": "https://t.me/VahidOnline/79611",
-      "summary": "پست سنتکام، ترجمه ماشین:\nنیروهای فرماندهی مرکزی آمریکا (سنتکام) روز ۲۸ دسامبر یک شناور بدون سرنشین ایرانی را که گمان می‌رفت در تلاش برای مین‌گذاری در تنگه هرمز باشد، منهدم کردند.\n\nپس از آنکه سپاه پاسداران انقلاب اسلامی این شناور بدون سرنشین را از بخش مرکزی سواحل ایران به آب انداخت، یک هواپیمای نظامی آمریکا با استفاده از مهمات دقیق‌زن آن را هدف قرار داد.\n CENTCOM \n\n 📡 @VahidOnline",
-      "source_id": "tg_VahidOnline",
-      "source_name": "@VahidOnline",
-      "source_name_fa": "@VahidOnline (وحید آنلاین)",
-      "category": "telegram",
-      "published_at": "2026-12-28T23:39:19+00:00",
-      "published_epoch": 1798501159,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn1.telesco.pe/file/F0FJ4zzasKHGGsiHsLzP-YA-3iGslxN0FMHMFSirez3qalAVNgQ-bfvVHnfhcGOJfkBtA0yiz3t71OjhGF_YeZnCZ3Sk3zHPxAsvJMpRwX8w3XOJin4RemXuCqQCSOEeuvMBrTWMtVBUn7cdymEGptYX-lF_vgXDa3ta5OzBdD_aT-jXRnHB3OlcDZzYErNIvuzrloxJjcoZb_DxNWbh6BOHRLAvVYgWzrySbn1wmSgCxCT3UsVjLUtYLabGVgk-WlKLyk9XsfTvmB9ZxWZf_CPcVwDrj8Q4Xveb-J13gJVjeQ3Ep_7jKMQ3KrzO0K8EV0fybE0Q-HtOPvKtAFttEA"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "e010599d49758b51",
-      "title": "کاخ سفید یک بیانیه منتشر کرده با عنوان:",
-      "link": "https://t.me/VahidOnline/79610",
-      "summary": "کاخ سفید یک بیانیه منتشر کرده با عنوان:\nاقدام قاطع ترامپ برای از بین بردن تهدید پهپادی و موشکی کوبا علیه خاک آمریکا\n\nدر بخش ۳ با عنوان: «رژیم کمونیستی کوبا به پایگاهی برای تدارک عملیات دشمنان خارجی آمریکا تبدیل شده»، چهار پاراگراف به ترتیب درباره ایران، روسیه، چین و ونزوئلا نوشته شده. پاراگراف مربوط به ایران:\n\n ایران: تهران از کوبا به‌عنوان پایگاهی برای فعالیت‌های خصمانه علیه ایالات متحده استفاده کرده است. بنا بر گزارش‌ها، ایران از همان سال ۲۰۰۳ از خاک کوبا برای ارسال پارازیت روی پخش برنامه‌های تلویزیونی آمریکا استفاده کرده است. گزارش‌هایی درباره پهپادهای تهاجمی ایران و کمک مستشاران نظامی ایرانی به هاوانا برای توسعه توانمندی‌هایش در جنگ پهپادی، نگرانی‌هایی برانگیخته است.\n WhiteHouse \nترجمه متن کامل:\n 1️⃣ از میان برداشتن تهدیدی مستقیم علیه خاک آمریکا: پرزیدنت ترامپ هرگز اجازه نخواهد داد یک رژیم کمونیستی متخاصم تسلیحات مرگباری توسعه دهد و مستقر کند که بتوانند از داخل نیمکره خودمان آمریکایی‌ها را تهدید کنند. به دستور او، نیروهای مسلح ایالات متحده و فرماندهی جنوبی آمریکا حمله‌ای دقیق علیه برنامه پهپادی و موشکی تهاجمی کوبا انجام دادند و تأسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی در بندر هاوانا را که رژیم در آنجا مشغول ساخت، مونتاژ و آزمایش پهپادهای تهاجمی بود، نابود کردند.\n\n ▪️ توانمندی‌های پهپادی تهاجمی کوبا تهدیدی جدی برای امنیت ملی آمریکا به شمار می‌رفت. فعالیت پهپادهای تهاجمی در فاصله تنها ۹۰ مایلی از سواحل آمریکا، راه‌های تازه‌ای برای تهدید نیروها، تجهیزات نظامی، زیرساخت‌ها و منافع ایالات متحده در اختیار رژیم‌های متخاصم قرار می‌دهد.\n\n ▪️ این تهدید فراتر از حملات مستقیم رژیم کوباست. دیگر بازیگران متخاصم، نیروهای نیابتی و سازمان‌های تبهکار نیز می‌توانند از پهپادهای مسلح برای انجام حملاتی علیه نیروها و منافع آمریکا استفاده کنند که شناسایی عاملان آن‌ها ممکن نباشد.\n\n ▪️ توانمندی‌های پهپادی و موشکی رژیم کوبا زیرساخت‌های حیاتی در سراسر بخش جنوبی فلوریدای مرکزی، از جمله دو نیروگاه هسته‌ای، تأسیسات نظامی مهم و مناطقی را که بیش از ۲۰ میلیون آمریکایی در آن‌ها زندگی می‌کنند، تهدید می‌کرد.\n\n ▪️ امنیت تأسیسات نظامی آمریکا باید حفظ شود. تأسیسات در معرض خطر شامل مراکزی است که از فرماندهی جنوبی آمریکا، فرماندهی مرکزی آمریکا (سنتکام) و فرماندهی عملیات ویژه آمریکا پشتیبانی می‌کنند.\n\n ▪️ زیرساخت‌های حیاتی انرژی و مسیرهای کشتیرانی نیز در معرض خطر بودند. نزدیکی کوبا به سواحل خلیج مکزیک، پالایشگاه‌های بزرگ نفت و گاز و مسیرهای حیاتی کشتیرانی تجاری را از نیواورلئان تا کانال پاناما و از آنجا تا اقیانوس اطلس در معرض تهدید قرار داده بود.\n\n ▪️ پرزیدنت ترامپ دستور حمله نظامی دقیقی علیه برنامه پهپادی و موشکی تهاجمی کوبا را صادر کرد. نیروهای مسلح ایالات متحده و فرماندهی جنوبی آمریکا تأسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی در بندر هاوانا را هدف قرار دادند. تأسیسات هدف قرارگرفته نقشی محوری در برنامه پهپادهای تهاجمی کوبا داشت.\n\n ▪️ رژیم کوبا در این مجتمع نظامی مشغول ساخت، مونتاژ و آزمایش پهپادهای تهاجمی آب‌خاکی و هوایی بود. این حمله کاملاً موفقیت‌آمیز بود و تمامی تسلیحات تهاجمی که در این حمله هدف قرار گرفته بودند، نابود شدند.\n\n ▪️ پرزیدنت ترامپ درباره هرگونه تجاوزگری بیشتر هشدار صریحی داده است. هرگونه اقدام تهاجمی رژیم کوبا علیه ایالات متحده با پاسخی به‌مراتب قدرتمندتر و شدیدتر مواجه خواهد شد.\n\n 2️⃣ چهره جدید جنگ مدرن: توسعه توانمندی‌های پهپادی و موشکی تهاجمی رژیم کمونیستی کوبا در فاصله تنها ۹۰ مایلی از سواحل آمریکا، خاک ایالات متحده، تأسیسات نظامی، زیرساخت‌های حیاتی و مسیرهای کشتیرانی تجاری آن را تهدید می‌کرد.\n\n ▪️ پهپادهای مسلح در حال تغییر میدان نبرد مدرن هستند. دسترسی روزافزون به سامانه‌های بدون سرنشین، راه‌های تازه‌ای برای زیر نظر گرفتن، ارعاب و حمله به دشمنان در اختیار رژیم‌های یاغی، سازمان‌های تروریستی و شبکه‌های تبهکار قرار می‌دهد.\n\n ▪️ پیشینه کوبا در حمایت از بازیگران متخاصم در نیمکره غربی بر شدت این تهدید می‌افزاید. رژیم کوبا سابقه مستندی در حمایت از جنبش‌های انقلابی و مسلح در سراسر منطقه دارد.\n\n ▪️ کارتل‌های مواد مخدر مکزیک همین حالا هم نشان می‌دهند که چگونه می‌توان پهپادها را به سلاح تبدیل کرد. کارتل‌ها از پهپادها برای زیر نظر گرفتن عملیات نیروهای گشت مرزی آمریکا و تسهیل قاچاق مواد مخدر استفاده می‌کنند و به‌طور فزاینده‌ای پهپادهای مسلح را علیه گروه‌های رقیب و نیروهای امنیتی مکزیک به کار می‌گیرند.\n\n ▪️ نباید به دشمنان خارجی اجازه داد در حیاط‌خلوت آمریکا از فناوری پهپادی برای ساخت سلاح استفاده کنند. ایالات متحده اجازه نخواهد داد رژیم‌های متخاصم توانمندی‌هایی ایجاد کنند که جان آمریکایی‌ها، زیرساخت‌ها و امنیت ملی آمریکا را به خطر بیندازد.\n\n ▪️ پرزیدنت ترامپ در حال احیای نقش رهبری آمریکا در منطقه خودمان است. «دکترین دونرو» بر تأمین امنیت نیمکره غربی، از شمالگان تا مرز جنوبی آمریکا و کانال پاناما، و جلوگیری از تهدید امنیت آمریکا از سوی قدرت‌های خارجی متخاصم استوار است.\n\n 3️⃣ رژیم کمونیستی کوبا به پایگاهی برای تدارک عملیات دشمنان خارجی آمریکا تبدیل شده است: رژیم کمونیستی کوبا این جزیره را به جای پایی راهبردی برای بزرگ‌ترین دشمنان خارجی آمریکا تبدیل کرده و با فراهم کردن امکان دسترسی اطلاعاتی، همکاری نظامی و بستری برای اعمال قدرت، این امکانات را در فاصله تنها ۹۰ مایلی از سواحل آمریکا در اختیار آن‌ها قرار داده است.\n\n ▪️ ایران: تهران از کوبا به‌عنوان پایگاهی برای فعالیت‌های خصمانه علیه ایالات متحده استفاده کرده است. بنا بر گزارش‌ها، ایران از همان سال ۲۰۰۳ از خاک کوبا برای ارسال پارازیت روی پخش برنامه‌های تلویزیونی آمریکا استفاده کرده است. گزارش‌هایی درباره پهپادهای تهاجمی ایران و کمک مستشاران نظامی ایرانی به هاوانا برای توسعه توانمندی‌هایش در جنگ پهپادی، نگرانی‌هایی برانگیخته است.\n\n ▪️ روسیه: کوبا جای پای اطلاعاتی و نظامی مسکو در نیمکره غربی است. کوبا میزبان بزرگ‌ترین تأسیسات جمع‌آوری اطلاعات سیگنالی (SIGINT) روسیه در خارج از این کشور است که موقعیتی راهبردی برای رصد اطلاعات در نزدیکی سواحل آمریکا در اختیار مسکو قرار می‌دهد. ناوهای جنگی روسیه در ژوئن ۲۰۲۴ پس از رزمایش‌های دریایی در دریای کارائیب در هاوانا پهلو گرفتند. بنا بر گزارش‌ها، هزاران کوبایی برای جنگیدن در صفوف روسیه در جنگ این کشور علیه اوکراین به خدمت گرفته شده‌اند.\n\n ▪️ چین: پکن در بیخ گوش آمریکا در حال گسترش عملیات جاسوسی خود است. در سراسر کوبا ۱۸ مرکز شناخته‌شده جمع‌آوری اطلاعات سیگنالی وجود دارد. چین سه مرکز و روسیه دو مرکز را به‌طور فعال اداره می‌کنند. بنا بر گزارش‌ها، شمار نیروهای اطلاعاتی چین و روسیه در تأسیسات کوبا از سال ۲۰۲۳ تاکنون سه برابر شده است. پکن از حضور اطلاعاتی فزاینده خود برای رصد ارتباطات و فعالیت‌های حساس نظامی آمریکا در سراسر جنوب شرقی ایالات متحده استفاده می‌کند.\n\n ▪️ ونزوئلا: هاوانا از طریق همکاری‌های نفتی و امنیتی به بقای رژیم مادورو کمک کرد. ونزوئلا روزانه حدود ۲۶ هزار و ۵۰۰ بشکه نفت در اختیار کوبا قرار می‌داد و به سرپا نگه داشتن رژیم کوبا کمک می‌کرد. در مقابل، هاوانا نیروهای نظامی و اطلاعاتی در اختیار ونزوئلا قرار می‌داد که به حفظ نیکلاس مادورو در قدرت کمک می‌کردند. در جریان عملیات آمریکا برای دستگیری مادورو، ۳۲ نیروی نظامی و اطلاعاتی کوبا کشته شدند که نشان‌دهنده عمق دخالت امنیتی کوبا در ونزوئلاست.\n\n 4️⃣ مردم کوبا سزاوار آزادی و آینده‌ای بهترند: مقام‌های کوبایی باید مردم خود را بر تسلیحات تهاجمی مقدم بدانند. رژیم باید به‌جای ساخت و انباشت تسلیحاتی که ایالات متحده را تهدید می‌کنند، بر نیازها و رفاه مردم کوبا تمرکز کند.\n\n ▪️ مردم کوبا نزدیک به ۷۰ سال زیر سلطه یک دیکتاتوری کمونیستی رنج کشیده‌اند. رژیم، مردم خود را در معرض سرکوب سیاسی، زندان، خشونت، تنگناهای اقتصادی و محرومیت قرار داده است.\n\n ▪️ آمریکا آماده حمایت از کوبایی آزاد و شکوفاست. پرزیدنت ترامپ به‌صراحت اعلام کرده که ایالات متحده هم آمادگی، هم اراده و هم توانایی آن را دارد که به مردم کوبا برای دستیابی به آینده‌ای سرشار از آزادی، فرصت و رفاه کمک کند. \n 📡 @VahidOnline",
-      "source_id": "tg_VahidOnline",
-      "source_name": "@VahidOnline",
-      "source_name_fa": "@VahidOnline (وحید آنلاین)",
-      "category": "telegram",
-      "published_at": "2026-12-28T22:37:47+00:00",
-      "published_epoch": 1798497467,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/n0pnF5feeT0hyghMzh5foecikYUjAV-bBz56dwhPodAWs254givWXNiYPTGCXrWb48oTWT9mr_vIZivPdXWkMXk8xtOHmeDZzKXX1fGh09_b0o8GuPtIvOvwVai8PlIm4u3UdFIOYBAtAVtwCTlfzPuYA0eYzhskQKmhWWFOrtAOCR3o4pB-Cnsw_GIJZPt7W8nyKfsFJIy_X8MYHPxvhSaIaV1BwO9RlQ7s_wKVMK4uQOcSEw38lVvSDAABnb60AP2kv_TcuAg3tViGlB3t3lugNkeDT8UAnVXAmJy2vanVrAFZVD3rKYqBcdBmkNN3lWwlNBB168XsmCBGpGeoRQ.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "d7ec56f92526fc29",
-      "title": "اکانت آنتی‌گرویتی رو وصل کردم به 9Router و بعد به هرمس",
-      "link": "https://t.me/M4tinBeigi/994",
-      "summary": "اکانت آنتی‌گرویتی رو وصل کردم به 9Router و بعد به هرمس\nگفتم شاید آپدیت دادن و دیگه بن نشه 🙄 \nبعد از دو ساعت اکانت به فنا رفت\nتست نکنید لطفاً",
-      "source_id": "tg_M4tinBeigi",
-      "source_name": "@M4tinBeigi",
-      "source_name_fa": "@M4tinBeigi (متین بیگی)",
-      "category": "telegram",
-      "published_at": "2026-12-28T21:59:24+00:00",
-      "published_epoch": 1798495164,
-      "rtl": true,
-      "raw_media_urls": [
-        "https://cdn4.telesco.pe/file/LUuVh8_4B-71uC2quFV0pHfyb903s8XpxfA5oTon0j9oxmgNiPAwb8yfRA0KvAGTMbHAncZNV55jGvMJBskP9GMrAvhAF3FldgjfPxEz2bIbHCUfZ9Bc-09MP1184luTyiOA3Pf7h1ICHYtiEuPH6olN8nO2XDkHeKrTx2_hcESLpQtPBMwnP6hHUlicYH4s5H6AbBYDtlTyjD_cd5wYlUYXlXPe6mlnwuT7uPfjPiCPg5VGBU4dJ8-o4pDajgdjpOWaSGlIk7BUgfozQPeOzgg3XH0IND8G6hxjqtrnbfGngm6vLweNymU70r89gGGDJUAyPlrLaNMy4mITlmAgzg.jpg"
-      ],
-      "local_media_path": null
-    },
-    {
-      "hash": "a4dae53504c8f00c",
-      "title": "این بتمن GBA چقدر خوب بود! دوس دارم تمومش کنم - X",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VS3B5dVJwNVFsYmFtMVEzN05ZdGxkMnR3NEJmM0Q3aWlscHphMTZTOXBMeTRsVV9KR3BWa08tc1M4WGllcWVGUVJ4a1JtLWw2Rk9xM1ctV1hSa0d5?oc=5",
-      "summary": "این بتمن GBA چقدر خوب بود! دوس دارم تمومش کنم    X",
-      "source_id": "tw_bookunt",
-      "source_name": "@bookunt",
-      "source_name_fa": "@bookunt (بوکونت)",
-      "category": "twitter",
-      "published_at": "2026-12-28T21:25:17+00:00",
-      "published_epoch": 1798493117,
-      "rtl": true,
       "raw_media_urls": [],
       "local_media_path": null
     }
