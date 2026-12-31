@@ -2,7 +2,7 @@
 
 سامانه مانیتورینگ چندرسانه‌ای خودکار از منابع مستقل فارسی، کانال‌های تلگرام، توییتر و خبرگزاری‌های مادر بین‌المللی با **هزینه صفر (Zero LLM Tokens)** و سازگار با محدودیت‌های شدید اینترنت ملی در ایران.
 
-⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-31 05:50 IRST`
+⏱ **وضعیت پایپ‌لاین:** فعال بر روی Server 2 (ARM64) | **آخرین همگام‌سازی:** `2026-12-31 13:56 IRST`
 
 ### 🚀 راه‌های دسترسی سریع در شرایط فیلترینگ و اینترنت ملی:
 1. **فایل متنی سبک (Raw Markdown):** دریافت مستقیم [`news/latest.md`](news/latest.md) از طریق CDN گیت‌هاب با حجم اندک.
@@ -13,95 +13,71 @@
 
 ## 📌 مهم‌ترین سرخط‌های جاری
 
-- **`بی‌بی‌سی فارسی`** [در پی انتقاد ایران، کره‌جنوبی بر پایبندی به «اصل عدم مشارکت و عدم مداخله» تاکید کرد](https://www.bbc.co.uk/persian/live/cqdee2lz6518t?at_medium=RSS&at_campaign=rss) — `05:50 IRST` / `02:20 UTC`
-  > پس از آن که روز سه‌شنبه اسماعیل بقایی، سخنگوی وزارت امور خارجه ایران، از مصوبه جدید مجلس کره جنوبی درباره دامنه عملیاتی ناوگان دریایی این کشور در نزدیکی تنگه هرمز انتقاد کرد، سئول گفته این تصمیم نباید تهدید و این کشور به «اصل عدم مشارکت و عدم مداخله» پایبند است. دو خبرنگار سرش...
-
-  ![Media](media/2026-12-31/3a36c9e18da69f67.jpg)
-- **`بی‌بی‌سی فارسی`** [أنچه گذشت؛ نرخ تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد](https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss) — `05:50 IRST` / `02:20 UTC`
+- **`بی‌بی‌سی فارسی`** [رسانه‌های آمریکا: ترامپ با اعضای کابینه خود درباره جنگ ایران جلسه داشت](https://www.bbc.co.uk/persian/live/cqdee2lz6518t?at_medium=RSS&at_campaign=rss) — `13:56 IRST` / `10:26 UTC`
+  > چند رسانه آمریکایی از برگزاری جلسه‌ دونالد ترامپ با مقام‌های ارشد کابینه خود برای بررسی عملیات نظامی مجدد علیه ایران در آینده نزدیک خبر داده‌اند. بنابر گزارش مقام‌های نظامی در ریاض، پدافند هوایی عربستان سعودی یک موشک بالستیک شلیک‌شده از سوی حوثی‌های یمن به سمت ریاض را رهگیری و...
+- **`بی‌بی‌سی فارسی`** [أنچه گذشت؛ نرخ تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد](https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss) — `13:56 IRST` / `10:26 UTC`
   > نرخ رسمی تورم در ایران برای دهمین ماه پیاپی رکورد هشتاد و چند ساله‌اش را شکست. بنابر آخرین گزارش مرکز آمار ایران، نرخ رسمی تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد. به این ترتیب هر ماه، قیمت مواد غذایی به طور متوسط بیشتر از دو برابر ماه مشابه ...
+- **`دویچه‌وله فارسی`** [رسانه‌های آمریکا: ترامپ ازسرگیری جنگ با ایران را بررسی می‌کند](https://www.dw.com/fa-ir/رسانه‌های-آمریکا-ترامپ-ازسرگیری-جنگ-با-ایران-را-بررسی-می‌کند/a-80324360?maca=per-rss-per-all-1491-xml-mrss) — `13:54 IRST` / `10:24 UTC`
+  > به گفته رسانه‌های آمریکا، دونالد ترامپ یک هفته پس از رد احتمال حمله، تیم امنیت ملی خود را برای بررسی حملات تازه به ایران فراخواند. همزمان دموکرات‌ها آماده می‌شوند تا با در دست گرفتن کنگره، اختیارات جنگی او را محدود کنند.
+- **`Hacker News`** [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) — `13:41 IRST` / `10:11 UTC`
+  > from sympy import nextprime print(nextprime(2017)) 
 
-  ![Media](media/2026-12-31/33392f04c853254a.jpg)
-- **`Hacker News`** [Tactical Lessons of the Gaza War: 2023-2026 [pdf]](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf) — `05:31 IRST` / `02:01 UTC`
-  > Article URL: https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf 
- Comments URL: https://news.ycombinator.com/item?id=51127563 
- Points: 10 
+ Comments URL: https://news.ycombinator.com/item?id=51130763 
+ Points: 5 
  # Comments: 2
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حما...](https://t.me/IranintlTV/373835) — `05:25 IRST` / `01:55 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حمایت دو حزب برای تقویت حفاظت از اماکن مقدس بومیان آمریکا را وتو کرد.
+- **`Reuters Wire`** [Man shoots dead a 9-year-old Roma girl in Hungary, shocking nation - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5) — `13:40 IRST` / `10:10 UTC`
+  > Man shoots dead a 9-year-old Roma girl in Hungary, shocking nation    Reuters
+- **`یورونیوز فارسی`** [«دام عسل» در پکن؛ افشاگری نیویورک تایمز از روابط جنسی جاسوس چینی با دیپلمات‌های آمریکایی](https://parsi.euronews.com/2026/12/31/chinese-lawyer-honey-trap-sex-espionage-us-diplomats-beijing-tingting-liu) — `13:39 IRST` / `10:09 UTC`
+  > وزارت دادگستری آمریکا در حال بررسی پرونده یک وکیل زن چینی است که مظنون به همکاری با دستگاه اطلاعاتی پکن و استفاده از روابط جنسی برای جاسوسی از دیپلمات‌های آمریکایی است. این زن بیش از یک دهه در یکی از معتبرترین موسسات حقوقی آمریکا فعالیت داشت.
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [آویگدور لیبرمن، وزیر دفاع اسرائیل، در پی افزایش آماده‌باش این کشور به‌دلیل احتمال درگیری دوباره با جمهوری اسلامی در گفت‌...](https://t.me/IranintlTV/373879) — `13:34 IRST` / `10:04 UTC`
+  > آویگدور لیبرمن، وزیر دفاع اسرائیل، در پی افزایش آماده‌باش این کشور به‌دلیل احتمال درگیری دوباره با جمهوری اسلامی در گفت‌وگو با رادیو ارتش اسرائیل گفت: «سیاست ما این است که غافلگیر نشویم. هفتم اکتبر به‌اندازه کافی غافلگیر شدیم. برای هر تحول و هر سناریوی احتمالی آماده‌ایم.»
 
-به گزارش رویترز، ترامپ اوایل دسامبر «قانون دوحزبی استطاعت مالی و اشتغال آمریکا» را برای ت...
+او ...
 
-  ![Media](media/2026-12-31/8234a63115a7cc52.jpg)
-- **`@whitedns (وایت دی‌ان‌اس (DNS و ضدسانسور))`** [چطور IP اسکن کنم ؟ 🖥](https://t.me/whitedns/2422) — `05:11 IRST` / `01:41 UTC`
-  > چطور IP اسکن کنم ؟ 🖥 
+  ![Media](media/2026-12-31/9daf2597f9b4ea95.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، ایجاد آلودگی هوا در کارخانه کاشی‌سازی نجف‌آباد را نشان می‌دهد و می‌گوید:...](https://t.me/IranintlTV/373878) — `13:32 IRST` / `10:02 UTC`
+  > یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، ایجاد آلودگی هوا در کارخانه کاشی‌سازی نجف‌آباد را نشان می‌دهد و می‌گوید: «این کارخانه مدت‌هاست که هر روز همین روال را دارد.»
 
-برو به این ادرس و خیلی راحت توی جستجو بنویس " اسکن " 🔍 
+  ![Media](media/2026-12-31/0230a4320551e0e6.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ارتش اسرائیل در گزارش سالانه خود اعلام کرد در سال ۲۰۲۶ بیش از ۱۰ هزار و ۸۰۰ حمله علیه حکومت ایران انجام داده و بیش از چه...](https://t.me/IranintlTV/373877) — `13:31 IRST` / `10:01 UTC`
+  > ارتش اسرائیل در گزارش سالانه خود اعلام کرد در سال ۲۰۲۶ بیش از ۱۰ هزار و ۸۰۰ حمله علیه حکومت ایران انجام داده و بیش از چهار هزار هدف، از جمله ۲۵۰ سامانه پدافند هوایی جمهوری اسلامی را هدف قرار داده است. ارتش اسرائیل همچنین کشته شدن علی خامنه‌ای را از دستاوردهای عمده عملیات نظامی...
 
-ساده تر از این هم میشه ؟ 🤔 
+  ![Media](media/2026-12-31/2134dfb6c574f7db.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [چهارشنبه دهم دی‌ماه، هم‌زمان با گسترش اعتراضات سراسری، نیروهای امنیتی مقابل فرمانداری فسا به‌سوی معترضان آتش گشودند. امی...](https://t.me/IranintlTV/373876) — `13:18 IRST` / `09:48 UTC`
+  > چهارشنبه دهم دی‌ماه، هم‌زمان با گسترش اعتراضات سراسری، نیروهای امنیتی مقابل فرمانداری فسا به‌سوی معترضان آتش گشودند. امیرحسام خدایاری‌فرد، ۲۲ ساله، در کوهدشت و داریوش انصاری بختیاروند، ۳۷ ساله، در فولادشهر اصفهان در جریان اعتراضات کشته شدند.
 
- https://whitedns.online 
- 🆔 @WhiteDNS 
+دهم دی‌ماه چه گذشت؟
 
-----------
- #فهرست_منابع #اسکن
+چهارمین قسمت ...
 
-  ![Media](media/2026-12-31/8692942f595a093b.jpg)
-- **`Hacker News`** [Computer, Please](https://computerplease.dev/) — `04:49 IRST` / `01:19 UTC`
-  > Article URL: https://computerplease.dev/ 
- Comments URL: https://news.ycombinator.com/item?id=51127216 
- Points: 14 
- # Comments: 10
-- **`Reuters Wire`** [After weeks of speculation, NSA identifies vulnerable cryptographic algorithms - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5) — `04:47 IRST` / `01:17 UTC`
-  > After weeks of speculation, NSA identifies vulnerable cryptographic algorithms    Reuters
-- **`ایران اینترنشنال`** [ترامپ در آستانه تسلط دموکرات‌ها بر کنگره، اصلاحیه قانون «زیرساخت‌ها» را وتو کرد](https://www.iranintl.com/202612313965) — `04:37 IRST` / `01:07 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، تنها چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حمایت هر دو حزب را که با هدف تقویت حفاظت از اماکن مقدس بومیان آمریکا تدوین شده بود، وتو کرد.
-
-  ![Media](media/2026-12-31/1a2bb73969ef718d.jpg)
-- **`بی‌بی‌سی فارسی`** [اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد](https://www.bbc.com/persian/articles/cmp33117y5k9o?at_medium=RSS&at_campaign=rss) — `04:33 IRST` / `01:03 UTC`
-  > اسنپ، شرکت مادر اسنپ‌چت، موافقت کرده است که برای حل و فصل اتهامات مربوط به طراحی عمدی پلتفرمش به گونه‌ای که برای کاربران جوان اعتیادآور باشد، تا سقف ۵۰۰ میلیون دلار بپردازد.
-
-  ![Media](media/2026-12-31/e731cf18046de4f6.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | چهارشنبه ۹ دی](https://t.me/IranintlTV/373834) — `04:28 IRST` / `00:58 UTC`
-  > 🎧 نسخه صوتی اخبار شبانگاهی | چهارشنبه ۹ دی
+  ![Media](media/2026-12-31/119378fd1df48b21.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار بامدادی | پنجشنبه ۱۰ دی](https://t.me/IranintlTV/373875) — `13:13 IRST` / `09:43 UTC`
+  > 🎧 نسخه صوتی اخبار بامدادی | پنجشنبه ۱۰ دی
  @iranintlTV
-- **`AP News Wire`** [Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5) — `04:26 IRST` / `00:56 UTC`
-  > Powerful storm forces unprecedented postponement of California’s Rose Parade    AP News
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [حوثی‌های مورد حمایت جمهوری اسلامی در یمن بامداد پنج‌شنبه در بیانیه‌ای از ساکنان برج «المجدول» در ریاض، پایتخت عربستان سع...](https://t.me/IranintlTV/373833) — `04:17 IRST` / `00:47 UTC`
-  > حوثی‌های مورد حمایت جمهوری اسلامی در یمن بامداد پنج‌شنبه در بیانیه‌ای از ساکنان برج «المجدول» در ریاض، پایتخت عربستان سعودی، خواستند فورا این ساختمان را تخلیه کنند.
+- **`Hacker News`** [ARTEX attacks and how to stop them](https://stopartex.com/ttps) — `13:12 IRST` / `09:42 UTC`
+  > Article URL: https://stopartex.com/ttps 
+ Comments URL: https://news.ycombinator.com/item?id=51130541 
+ Points: 15 
+ # Comments: 17
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وزارت دفاع اسرائیل اعلام کرد سامانه پدافند هوایی «گنبد آهنین» با قابلیت‌های جدید برای مقابله با تهدیدها در زمین و دریا، ...](https://t.me/IranintlTV/373874) — `13:10 IRST` / `09:40 UTC`
+  > وزارت دفاع اسرائیل اعلام کرد سامانه پدافند هوایی «گنبد آهنین» با قابلیت‌های جدید برای مقابله با تهدیدها در زمین و دریا، با موفقیت آزمایش شد. در این آزمایش، با بهره‌گیری از تجربه‌های جنگ اخیر، توانایی سامانه برای مقابله با حملات راکتی، موشک‌های کروز و پهپادها بررسی شد.
 
-به گزارش رویترز، این گروه اعلام کرد این برج تجاری ۵۴ طبقه در خیابان ملک فهد به یکی از اهداف نیروهایش تبدیل شده ...
+وزارت د...
 
-  ![Media](media/2026-12-31/d8739ef90ca173bf.jpg)
-- **`AP News Wire`** [New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch - AP News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5) — `04:13 IRST` / `00:43 UTC`
-  > New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch    AP News
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مهرداد از تهران:](https://t.me/IranintlTV/373832) — `04:06 IRST` / `00:36 UTC`
-  > مهرداد از تهران:
-
-«ما ایرانی‌ها بعد از دی ماه پارسال یکی شدیم و به هم خیلی نزدیکتریم»
-
-«یک ایران صدای شما را می‌شنود»
-
-دوشنبه تا پنجشنبه ۱۱ شب تهران
-
-از تلویزیون ایران اینترنشنال
-
-تماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:
-
- https://youtu.be/Rt08z7FlC5s 
+  ![Media](media/2026-12-31/bd53db3704003e43.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سرخط خبرهای پنجشنبه ۱۰ دی](https://t.me/IranintlTV/373873) — `13:05 IRST` / `09:35 UTC`
+  > سرخط خبرهای پنجشنبه ۱۰ دی
  @iranintltv
 
-  ![Media](media/2026-12-31/313fd0ca7af560b1.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [خبرگزاری رویترز به نقل از دو منبع آگاه گزارش داد مشاوران ارشد امنیت ملی دونالد ترامپ چهارشنبه در اقامتگاه مارالاگو در فل...](https://t.me/IranintlTV/373830) — `04:04 IRST` / `00:34 UTC`
-  > خبرگزاری رویترز به نقل از دو منبع آگاه گزارش داد مشاوران ارشد امنیت ملی دونالد ترامپ چهارشنبه در اقامتگاه مارالاگو در فلوریدا گرد هم آمدند تا درباره گام‌های بعدی در قبال ایران گفت‌وگو کنند.
-
-یکی از منابع آگاه از نشست شورای امنیت ملی آمریکا، که به شرط فاش نشدن نامش صحبت کرد، گف...
-
-  ![Media](media/2026-12-31/6b42dc0cf293fedd.jpg)
+  ![Media](media/2026-12-31/5254e9bbf01b3bcd.jpg)
+- **`یورونیوز فارسی`** [گوترش در آخرین روز دبیرکلی سازمان ملل: شورای امنیت کاملا فلج شده است](https://parsi.euronews.com/2026/12/31/guterres-says-un-security-council-is-completely-paralyzed-as-he-leaves-office) — `13:02 IRST` / `09:32 UTC`
+  > آنتونیو گوترش، دبیرکل سازمان ملل متحد، در آستانه ترک سمت خود در ۳۱ دسامبر، از محدودیت‌های جدی این سازمان در میانجی‌گری برای حل‌وفصل مناقشات بین‌المللی سخن گفت. قرار است کاترین پولارد به‌طور موقت جانشین او شود.
 
 ---
 
 ## 🗄 آرشیو بولتن‌های ۳۰ دقیقه‌ای (Interval Archive)
 
+- 📅 [2026-12-31 - ساعت 10:00](news/2026-12-31/10-00.md)
 - 📅 [2026-12-31 - ساعت 02:00](news/2026-12-31/02-00.md)
 - 📅 [2026-12-30 - ساعت 21:30](news/2026-12-30/21-30.md)
 - 📅 [2026-12-30 - ساعت 15:30](news/2026-12-30/15-30.md)
@@ -161,7 +137,6 @@
 - 📅 [2026-12-17 - ساعت 00:30](news/2026-12-17/00-30.md)
 - 📅 [2026-12-16 - ساعت 18:30](news/2026-12-16/18-30.md)
 - 📅 [2026-12-16 - ساعت 07:30](news/2026-12-16/07-30.md)
-- 📅 [2026-12-15 - ساعت 16:30](news/2026-12-15/16-30.md)
 
 ---
 توسعه‌یافته برای استقرار سبک و مداوم بر روی اوبونتو ARM64.

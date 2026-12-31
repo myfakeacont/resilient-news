@@ -1,6 +1,6 @@
 # ⚡ آخرین اخبار و رویدادهای لحظه‌ای (Latest Rolling News)
 
-**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-31 05:50 IRST` | `2026-12-31 02:20 UTC`
+**آخرین همگام‌سازی پایپ‌لاین:** `2026-12-31 13:56 IRST` | `2026-12-31 10:26 UTC`
 
 پایگاه خبری چندرسانه‌ای تاب‌آور. متن سبک و تصاویر محلی فشرده برای دسترسی حداکثر سرعت در شرایط اختلال اینترنت.
 
@@ -35,273 +35,229 @@
 
 ## کانال‌های منتخب تلگرام (Telegram Monitoring)
 
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حما...](https://t.me/IranintlTV/373835) — `05:25 IRST` / `01:55 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حمایت دو حزب برای تقویت حفاظت از اماکن مقدس بومیان آمریکا را وتو کرد.
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [آویگدور لیبرمن، وزیر دفاع اسرائیل، در پی افزایش آماده‌باش این کشور به‌دلیل احتمال درگیری دوباره با جمهوری اسلامی در گفت‌...](https://t.me/IranintlTV/373879) — `13:34 IRST` / `10:04 UTC`
+  > آویگدور لیبرمن، وزیر دفاع اسرائیل، در پی افزایش آماده‌باش این کشور به‌دلیل احتمال درگیری دوباره با جمهوری اسلامی در گفت‌وگو با رادیو ارتش اسرائیل گفت: «سیاست ما این است که غافلگیر نشویم. هفتم اکتبر به‌اندازه کافی غافلگیر شدیم. برای هر تحول و هر سناریوی احتمالی آماده‌ایم.»
 
-به گزارش رویترز، ترامپ اوایل دسامبر «قانون دوحزبی استطاعت مالی و اشتغال آمریکا» را برای ت...
+او ...
 
-  ![Media](../media/2026-12-31/8234a63115a7cc52.jpg)
-- **`@whitedns (وایت دی‌ان‌اس (DNS و ضدسانسور))`** [چطور IP اسکن کنم ؟ 🖥](https://t.me/whitedns/2422) — `05:11 IRST` / `01:41 UTC`
-  > چطور IP اسکن کنم ؟ 🖥 
+  ![Media](../media/2026-12-31/9daf2597f9b4ea95.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، ایجاد آلودگی هوا در کارخانه کاشی‌سازی نجف‌آباد را نشان می‌دهد و می‌گوید:...](https://t.me/IranintlTV/373878) — `13:32 IRST` / `10:02 UTC`
+  > یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، ایجاد آلودگی هوا در کارخانه کاشی‌سازی نجف‌آباد را نشان می‌دهد و می‌گوید: «این کارخانه مدت‌هاست که هر روز همین روال را دارد.»
 
-برو به این ادرس و خیلی راحت توی جستجو بنویس " اسکن " 🔍 
+  ![Media](../media/2026-12-31/0230a4320551e0e6.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [ارتش اسرائیل در گزارش سالانه خود اعلام کرد در سال ۲۰۲۶ بیش از ۱۰ هزار و ۸۰۰ حمله علیه حکومت ایران انجام داده و بیش از چه...](https://t.me/IranintlTV/373877) — `13:31 IRST` / `10:01 UTC`
+  > ارتش اسرائیل در گزارش سالانه خود اعلام کرد در سال ۲۰۲۶ بیش از ۱۰ هزار و ۸۰۰ حمله علیه حکومت ایران انجام داده و بیش از چهار هزار هدف، از جمله ۲۵۰ سامانه پدافند هوایی جمهوری اسلامی را هدف قرار داده است. ارتش اسرائیل همچنین کشته شدن علی خامنه‌ای را از دستاوردهای عمده عملیات نظامی...
 
-ساده تر از این هم میشه ؟ 🤔 
+  ![Media](../media/2026-12-31/2134dfb6c574f7db.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [چهارشنبه دهم دی‌ماه، هم‌زمان با گسترش اعتراضات سراسری، نیروهای امنیتی مقابل فرمانداری فسا به‌سوی معترضان آتش گشودند. امی...](https://t.me/IranintlTV/373876) — `13:18 IRST` / `09:48 UTC`
+  > چهارشنبه دهم دی‌ماه، هم‌زمان با گسترش اعتراضات سراسری، نیروهای امنیتی مقابل فرمانداری فسا به‌سوی معترضان آتش گشودند. امیرحسام خدایاری‌فرد، ۲۲ ساله، در کوهدشت و داریوش انصاری بختیاروند، ۳۷ ساله، در فولادشهر اصفهان در جریان اعتراضات کشته شدند.
 
- https://whitedns.online 
- 🆔 @WhiteDNS 
+دهم دی‌ماه چه گذشت؟
 
-----------
- #فهرست_منابع #اسکن
+چهارمین قسمت ...
 
-  ![Media](../media/2026-12-31/8692942f595a093b.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار شبانگاهی | چهارشنبه ۹ دی](https://t.me/IranintlTV/373834) — `04:28 IRST` / `00:58 UTC`
-  > 🎧 نسخه صوتی اخبار شبانگاهی | چهارشنبه ۹ دی
+  ![Media](../media/2026-12-31/119378fd1df48b21.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🎧 نسخه صوتی اخبار بامدادی | پنجشنبه ۱۰ دی](https://t.me/IranintlTV/373875) — `13:13 IRST` / `09:43 UTC`
+  > 🎧 نسخه صوتی اخبار بامدادی | پنجشنبه ۱۰ دی
  @iranintlTV
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [حوثی‌های مورد حمایت جمهوری اسلامی در یمن بامداد پنج‌شنبه در بیانیه‌ای از ساکنان برج «المجدول» در ریاض، پایتخت عربستان سع...](https://t.me/IranintlTV/373833) — `04:17 IRST` / `00:47 UTC`
-  > حوثی‌های مورد حمایت جمهوری اسلامی در یمن بامداد پنج‌شنبه در بیانیه‌ای از ساکنان برج «المجدول» در ریاض، پایتخت عربستان سعودی، خواستند فورا این ساختمان را تخلیه کنند.
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [وزارت دفاع اسرائیل اعلام کرد سامانه پدافند هوایی «گنبد آهنین» با قابلیت‌های جدید برای مقابله با تهدیدها در زمین و دریا، ...](https://t.me/IranintlTV/373874) — `13:10 IRST` / `09:40 UTC`
+  > وزارت دفاع اسرائیل اعلام کرد سامانه پدافند هوایی «گنبد آهنین» با قابلیت‌های جدید برای مقابله با تهدیدها در زمین و دریا، با موفقیت آزمایش شد. در این آزمایش، با بهره‌گیری از تجربه‌های جنگ اخیر، توانایی سامانه برای مقابله با حملات راکتی، موشک‌های کروز و پهپادها بررسی شد.
 
-به گزارش رویترز، این گروه اعلام کرد این برج تجاری ۵۴ طبقه در خیابان ملک فهد به یکی از اهداف نیروهایش تبدیل شده ...
+وزارت د...
 
-  ![Media](../media/2026-12-31/d8739ef90ca173bf.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مهرداد از تهران:](https://t.me/IranintlTV/373832) — `04:06 IRST` / `00:36 UTC`
-  > مهرداد از تهران:
-
-«ما ایرانی‌ها بعد از دی ماه پارسال یکی شدیم و به هم خیلی نزدیکتریم»
-
-«یک ایران صدای شما را می‌شنود»
-
-دوشنبه تا پنجشنبه ۱۱ شب تهران
-
-از تلویزیون ایران اینترنشنال
-
-تماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:
-
- https://youtu.be/Rt08z7FlC5s 
+  ![Media](../media/2026-12-31/bd53db3704003e43.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [سرخط خبرهای پنجشنبه ۱۰ دی](https://t.me/IranintlTV/373873) — `13:05 IRST` / `09:35 UTC`
+  > سرخط خبرهای پنجشنبه ۱۰ دی
  @iranintltv
 
-  ![Media](../media/2026-12-31/313fd0ca7af560b1.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [خبرگزاری رویترز به نقل از دو منبع آگاه گزارش داد مشاوران ارشد امنیت ملی دونالد ترامپ چهارشنبه در اقامتگاه مارالاگو در فل...](https://t.me/IranintlTV/373830) — `04:04 IRST` / `00:34 UTC`
-  > خبرگزاری رویترز به نقل از دو منبع آگاه گزارش داد مشاوران ارشد امنیت ملی دونالد ترامپ چهارشنبه در اقامتگاه مارالاگو در فلوریدا گرد هم آمدند تا درباره گام‌های بعدی در قبال ایران گفت‌وگو کنند.
+  ![Media](../media/2026-12-31/5254e9bbf01b3bcd.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [🔻 با اعلام باشگاه پرسپولیس، یاسین سلمانی، هافبک سرخپوشان، پس از توافق با مدیران باشگاه قرارداد خود را به‌صورت دوطرفه اقا...](https://t.me/IranintlTV/373872) — `12:58 IRST` / `09:28 UTC`
+  > 🔻 با اعلام باشگاه پرسپولیس، یاسین سلمانی، هافبک سرخپوشان، پس از توافق با مدیران باشگاه قرارداد خود را به‌صورت دوطرفه اقاله کرد و از این تیم جدا شد.
 
-یکی از منابع آگاه از نشست شورای امنیت ملی آمریکا، که به شرط فاش نشدن نامش صحبت کرد، گف...
+ 🔹 سلمانی طی پنج سال حضور در پرسپولیس، در ۳۰ مسابقه به میدان رفت و یک گل به ثمر رساند.
 
-  ![Media](../media/2026-12-31/6b42dc0cf293fedd.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [جانان از مشهد:](https://t.me/IranintlTV/373831) — `04:04 IRST` / `00:34 UTC`
-  > جانان از مشهد:
+ @iranintltvsport
 
-«مهم‌ترین چیزی که امسال از دست دادیم زندگی بود؛ انسان موندن سخت شده»
+  ![Media](../media/2026-12-31/bfa9ca20fa1b1a48.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، می‌گوید حزب‌الله پس از ناکامی در توقف رسیدگی به پرونده قاچاق مواد منفجره،...](https://t.me/IranintlTV/373871) — `12:50 IRST` / `09:20 UTC`
+  > محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، می‌گوید حزب‌الله پس از ناکامی در توقف رسیدگی به پرونده قاچاق مواد منفجره، اعتراضات را به بانک مرکزی کشانده است.
+به گفته او، کشته‌شدن فرماندهان ارشد نیز این گروه را به بازنگری امنیتی واداشته، اما نشانه‌ای از موفقیت آن دیده نمی‌شود....
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [یه نفر با Opus 5.6 و تنها با 4 کیلوبایت کد خالص JavaScript، یه ابزار تکمیل‌کننده نقاشی‌های ساده (Doodle Finisher) ساخته.](https://t.me/Linuxor/7118) — `12:49 IRST` / `09:19 UTC`
+  > یه نفر با Opus 5.6 و تنها با 4 کیلوبایت کد خالص JavaScript، یه ابزار تکمیل‌کننده نقاشی‌های ساده (Doodle Finisher) ساخته.
+این ابزار در مقایسه با Sketch-RNN که با 1.1 میلیون وزن (پارامتر) ساخته شده، حدود 550 برابر کوچیک‌تره!
 
-«یک ایران صدای شما را می‌شنود»
+و نکته جالب‌تر اینکه:
+هیچ شبکه عصبی (Neural Network) ...
 
-دوشنبه تا پنجشنبه ۱۱ شب تهران
+  ![Media](../media/2026-12-31/f22ad3eebb9dd6cb.jpg)
+- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [عباس عراقچی، وزیر خارجه جمهوری اسلامی، گفت دولت آمریکا برای پایان دادن به جنگ جدیت ندارد و در واشینگتن «سردرگمی‌های زیاد...](https://t.me/IranintlTV/373870) — `12:46 IRST` / `09:16 UTC`
+  > عباس عراقچی، وزیر خارجه جمهوری اسلامی، گفت دولت آمریکا برای پایان دادن به جنگ جدیت ندارد و در واشینگتن «سردرگمی‌های زیادی» وجود دارد. او همچنین اعلام کرد نیروهای مسلح جمهوری اسلامی برای مقابله با هرگونه حمله جدید به ایران «کاملا آماده» هستند.
 
-از تلویزیون ایران اینترنشنال
+عراقچی پنج‌شنبه ۱۰ دی گفت جمهوری ...
 
-تماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:
+  ![Media](../media/2026-12-31/1f2e310e781c8bde.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [عجیبه که هنوزم نشانگرهای ما روی صفحه، پیکسل به پیکسل حرکت می‌کنن.](https://t.me/Linuxor/7117) — `12:29 IRST` / `08:59 UTC`
+  > عجیبه که هنوزم نشانگرهای ما روی صفحه، پیکسل به پیکسل حرکت می‌کنن.
 
- https://youtu.be/Rt08z7FlC5s 
- @iranintltv
+تقریباً همیشه می‌دونی که می‌خوای روی کدوم دکمه کلیک کنی. نشانگر موس می‌تونه از روی نحوه حرکت دستت حدس بزنه کدوم دکمه رو می‌خوای و با یه حرکت سریع و کوچیک دستت، مستقیم به همون دکمه برسه.
 
-  ![Media](../media/2026-12-31/d8f725d78e265b3c.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [گیلدخت از رشت:](https://t.me/IranintlTV/373829) — `04:03 IRST` / `00:33 UTC`
-  > گیلدخت از رشت:
+ @Linuxor
 
-«مزدورهای خودشون سبزه میدون رشت رو آتیش زدن»
+  ![Media](../media/2026-12-31/dbf75bf106f74479.jpg)
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [تبدیل آیفون تاشو به مک بوک](https://t.me/Linuxor/7116) — `12:14 IRST` / `08:44 UTC`
+  > تبدیل آیفون تاشو به مک بوک
 
-«یک ایران صدای شما را می‌شنود»
+ @Linuxor
 
-دوشنبه تا پنجشنبه ۱۱ شب تهران
+  ![Media](../media/2026-12-31/e33c189f7260df11.jpg)
+- **`@M4tinBeigi (متین بیگی)`** [فعلاً ریلیز آماده نداره و باید از سورس بیلدش کنی.](https://t.me/M4tinBeigi/1035) — `12:11 IRST` / `08:41 UTC`
+- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [‏ 🔥 RAYKA | اسلات ChatGPT Business موجود شد!](https://t.me/Linuxor/7115) — `11:59 IRST` / `08:29 UTC`
+  > ‏ 🔥 RAYKA | اسلات ChatGPT Business موجود شد!
 
-از تلویزیون ایران اینترنشنال
+‏اگه برای برنامه‌نویسی، کارهای تخصصی و پروژه‌هات از هوش مصنوعی استفاده می‌کنی، بیزنس می‌تونه انتخاب خوبی برات باشه! 👨‍💻 
 
-تماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:
+‏ ✴️ امکانات اشتراک
+ ‏ 😎 فعال‌سازی روی اکانت شخصی خودت
+‏ 👨‍💻 دسترسی به Codex برای برنامه‌نویسی
+‏ 🧠 دسترسی به ...
 
- https://youtu.be/Rt08z7FlC5s 
- @iranintltv
-
-  ![Media](../media/2026-12-31/c16037fe16bf7e0c.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [شبکه خبری العربیه به نقل از منابع یمنی نوشت: «بحران سوخت در مناطق تحت کنترل حوثی‌های مورد حمایت جمهوری اسلامی در حال گست...](https://t.me/IranintlTV/373827) — `03:02 IRST` / `23:32 UTC`
-  > شبکه خبری العربیه به نقل از منابع یمنی نوشت: «بحران سوخت در مناطق تحت کنترل حوثی‌های مورد حمایت جمهوری اسلامی در حال گسترش است.»
-
-العربیه افزود: «حوثی‌ها همچنان فرآورده‌های نفتی را از جایگاه‌های تجاری سوخت در مناطق تحت کنترل خود مصادره می‌کنند.»
-
-بر اساس این گزارش، حوثی‌ها جای...
-
-  ![Media](../media/2026-12-31/8ab1de47a9902b89.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [@iranintltvمراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «هم‌زمان با نزدیک شدن به سالگرد کشتار معترضان در دی‌ماه، گزارش‌...](https://t.me/IranintlTV/373826) — `02:56 IRST` / `23:26 UTC`
-  > @iranintltvمراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «هم‌زمان با نزدیک شدن به سالگرد کشتار معترضان در دی‌ماه، گزارش‌های دریافتی از شهرهای مختلف ایران حاکی از تشدید فضای امنیتی و استقرار نیروهای سرکوب در خیابان‌هاست؛ اقدامی که نشان‌دهنده هراس جمهوری اسلامی از سالگرد خیزش دی...
-
-  ![Media](../media/2026-12-31/5272ebbe78a572fa.jpg)
-- **`@IranintlTV (ایران اینترنشنال (تلگرام))`** [مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «بنیامین نتانیاهو در سخنرانی خود در پارلمان اسرائیل از طرحی برای حمله مستق...](https://t.me/IranintlTV/373825) — `02:49 IRST` / `23:19 UTC`
-  > مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «بنیامین نتانیاهو در سخنرانی خود در پارلمان اسرائیل از طرحی برای حمله مستقل اسرائیل به جمهوری اسلامی با هدف سرنگونی حکومت سخن گفته؛ طرحی که به گفته او، چندین بار به‌روزرسانی شد، اما تشکیل دولت گادی آیزنکوت مانع اجرای آن شد.»
- @iran...
-
-  ![Media](../media/2026-12-31/ff3fb7167dbb8570.jpg)
-- **`@Linuxor (لینوکسور (جامعه گنو/لینوکس))`** [من خیلی برای کمالگرایی تلاش کردم که بفهمم چطوری میشه ترکش کرد یه ایده جالبی که به ذهنم رسید این بود که ویترین ریدمان رو ...](https://t.me/Linuxor/7114) — `02:24 IRST` / `22:54 UTC`
-  > من خیلی برای کمالگرایی تلاش کردم که بفهمم چطوری میشه ترکش کرد یه ایده جالبی که به ذهنم رسید این بود که ویترین ریدمان رو بی تعارف بزاریم جلوی مشتری!
-
-مشتریه پادشاه که نیست خوشش اومد اومد نیومد هم نیومد؛ در طول مسیر یه سری آدم هم میان و تربیتت میکنن (کامنت بد، تبلیغ منفی و...) ی...
-- **`@M4tinBeigi (متین بیگی)`** [هشدار فوری آمریکا: این الگوریتم‌های رمزنگاری رو سریع‌تر کنار بذارید 🌀](https://t.me/M4tinBeigi/1030) — `01:55 IRST` / `22:25 UTC`
-  > هشدار فوری آمریکا: این الگوریتم‌های رمزنگاری رو سریع‌تر کنار بذارید 🌀 
-
-دولت آمریکا تو بیانیه‌ی تکمیلیش گفته ارزیابی قبلیش عوض نشده؛ کشف‌های ریاضی آزمایشگاه‌های پیشرفته‌ی SI برای بعضی رمزنگاری‌های کلید عمومی سنتی ریسک ساخته و مهاجرت به رمزنگاری پساکوانتومی باید با فوریت و اولو...
-
-  ![Media](../media/2026-12-31/96a0b273c76fcf20.jpg)
-- **`@VahidOnline (وحید آنلاین)`** [آکسیوس: ترامپ هم‌زمان با بررسی گزینه حملات تازه، جلسه‌ای درباره ایران تشکیل می‌دهد](https://t.me/VahidOnline/79628) — `00:45 IRST` / `21:15 UTC`
-  > آکسیوس: ترامپ هم‌زمان با بررسی گزینه حملات تازه، جلسه‌ای درباره ایران تشکیل می‌دهد
-
-ترجمه ماشین:
-دو مقام آمریکایی گفتند انتظار می‌رود رئیس‌جمهور ترامپ عصر چهارشنبه با تیم امنیت ملی خود درباره ایران جلسه‌ای برگزار کند.
-
- چرا مهم است؟ 
-به گفته منابع، ترامپ در حال بررسی این است ک...
-- **`@VahidOnline (وحید آنلاین)`** [این تصویر رو منابع جمهوری اسلامی با توضیح «جدیدترین تصویر سید مجتبی خامنه‌ای ...» منتشر کردند.](https://t.me/VahidOnline/79626) — `00:44 IRST` / `21:14 UTC`
-  > این تصویر رو منابع جمهوری اسلامی با توضیح «جدیدترین تصویر سید مجتبی خامنه‌ای ...» منتشر کردند.
-
-تلاش کردند این طور جلوه بدن که تازه است ولی حتی اگر با دوربین عکاسی هم گرفته شده باشه و با هوش مصنوعی ساخته نشده باشه، معلوم نیست مربوط به چه سالی است. 
-یارو توی صدا و سیما فقط گفته...
+  ![Media](../media/2026-12-31/556c49b8d076f868.jpg)
 
 ## اخبار و رسانه‌های فارسی (Persian News)
 
-- **`بی‌بی‌سی فارسی`** [در پی انتقاد ایران، کره‌جنوبی بر پایبندی به «اصل عدم مشارکت و عدم مداخله» تاکید کرد](https://www.bbc.co.uk/persian/live/cqdee2lz6518t?at_medium=RSS&at_campaign=rss) — `05:50 IRST` / `02:20 UTC`
-  > پس از آن که روز سه‌شنبه اسماعیل بقایی، سخنگوی وزارت امور خارجه ایران، از مصوبه جدید مجلس کره جنوبی درباره دامنه عملیاتی ناوگان دریایی این کشور در نزدیکی تنگه هرمز انتقاد کرد، سئول گفته این تصمیم نباید تهدید و این کشور به «اصل عدم مشارکت و عدم مداخله» پایبند است. دو خبرنگار سرش...
-
-  ![Media](../media/2026-12-31/3a36c9e18da69f67.jpg)
-- **`بی‌بی‌سی فارسی`** [أنچه گذشت؛ نرخ تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد](https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss) — `05:50 IRST` / `02:20 UTC`
+- **`بی‌بی‌سی فارسی`** [رسانه‌های آمریکا: ترامپ با اعضای کابینه خود درباره جنگ ایران جلسه داشت](https://www.bbc.co.uk/persian/live/cqdee2lz6518t?at_medium=RSS&at_campaign=rss) — `13:56 IRST` / `10:26 UTC`
+  > چند رسانه آمریکایی از برگزاری جلسه‌ دونالد ترامپ با مقام‌های ارشد کابینه خود برای بررسی عملیات نظامی مجدد علیه ایران در آینده نزدیک خبر داده‌اند. بنابر گزارش مقام‌های نظامی در ریاض، پدافند هوایی عربستان سعودی یک موشک بالستیک شلیک‌شده از سوی حوثی‌های یمن به سمت ریاض را رهگیری و...
+- **`بی‌بی‌سی فارسی`** [أنچه گذشت؛ نرخ تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد](https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss) — `13:56 IRST` / `10:26 UTC`
   > نرخ رسمی تورم در ایران برای دهمین ماه پیاپی رکورد هشتاد و چند ساله‌اش را شکست. بنابر آخرین گزارش مرکز آمار ایران، نرخ رسمی تورم نقطه به نقطه مواد غذایی برای دهمین ماه پیاپی بیش از ۱۰۰ درصد اعلام شد. به این ترتیب هر ماه، قیمت مواد غذایی به طور متوسط بیشتر از دو برابر ماه مشابه ...
+- **`دویچه‌وله فارسی`** [رسانه‌های آمریکا: ترامپ ازسرگیری جنگ با ایران را بررسی می‌کند](https://www.dw.com/fa-ir/رسانه‌های-آمریکا-ترامپ-ازسرگیری-جنگ-با-ایران-را-بررسی-می‌کند/a-80324360?maca=per-rss-per-all-1491-xml-mrss) — `13:54 IRST` / `10:24 UTC`
+  > به گفته رسانه‌های آمریکا، دونالد ترامپ یک هفته پس از رد احتمال حمله، تیم امنیت ملی خود را برای بررسی حملات تازه به ایران فراخواند. همزمان دموکرات‌ها آماده می‌شوند تا با در دست گرفتن کنگره، اختیارات جنگی او را محدود کنند.
+- **`یورونیوز فارسی`** [«دام عسل» در پکن؛ افشاگری نیویورک تایمز از روابط جنسی جاسوس چینی با دیپلمات‌های آمریکایی](https://parsi.euronews.com/2026/12/31/chinese-lawyer-honey-trap-sex-espionage-us-diplomats-beijing-tingting-liu) — `13:39 IRST` / `10:09 UTC`
+  > وزارت دادگستری آمریکا در حال بررسی پرونده یک وکیل زن چینی است که مظنون به همکاری با دستگاه اطلاعاتی پکن و استفاده از روابط جنسی برای جاسوسی از دیپلمات‌های آمریکایی است. این زن بیش از یک دهه در یکی از معتبرترین موسسات حقوقی آمریکا فعالیت داشت.
+- **`یورونیوز فارسی`** [گوترش در آخرین روز دبیرکلی سازمان ملل: شورای امنیت کاملا فلج شده است](https://parsi.euronews.com/2026/12/31/guterres-says-un-security-council-is-completely-paralyzed-as-he-leaves-office) — `13:02 IRST` / `09:32 UTC`
+  > آنتونیو گوترش، دبیرکل سازمان ملل متحد، در آستانه ترک سمت خود در ۳۱ دسامبر، از محدودیت‌های جدی این سازمان در میانجی‌گری برای حل‌وفصل مناقشات بین‌المللی سخن گفت. قرار است کاترین پولارد به‌طور موقت جانشین او شود.
+- **`یورونیوز فارسی`** [ورود براق‌کننده‌ها به صخره‌های مرجانی؛ آیا جایگزین گیاهی می‌تواند آلودگی را متوقف کند؟](https://parsi.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution) — `13:02 IRST` / `09:32 UTC`
+  > این اکلیلِ گیاهیِ حل‌شونده می‌تواند در جشن‌های سال نو درخشش را حفظ کند، بدون آن‌که اقیانوس‌ها را آلوده سازد.
+- **`یورونیوز فارسی`** [واکنش عراقچی به احتمال حمله مجدد آمریکا به ایران؛ «تمام منطقه باید مراقب باشد»](https://parsi.euronews.com/2026/12/31/iran-araghchi-warns-trump-new-us-military-strikes-middle-east-war-minab) — `13:00 IRST` / `09:30 UTC`
+  > عباس عراقچی در واکنش به گزارش نیویورک تایمز درباره بررسی گزینه حمله مجدد به ایران از سوی دونالد ترامپ، هشدار داد که چنین اقدامی تلاش‌ها برای پایان دادن به جنگ را تضعیف می‌کند و امنیت سراسر منطقه را به خطر می‌اندازد.
+- **`ایران اینترنشنال`** [۳۰ بازی و یک گل؛ یاسین سلمانی از پرسپولیس جدا شد](https://www.iranintl.com/202612312511) — `12:45 IRST` / `09:15 UTC`
+  > با اعلام باشگاه پرسپولیس، یاسین سلمانی، هافبک سرخپوشان، پس از توافق با مدیران باشگاه قرارداد خود را به‌صورت دوطرفه اقاله کرد و از این تیم جدا شد.
 
-  ![Media](../media/2026-12-31/33392f04c853254a.jpg)
-- **`ایران اینترنشنال`** [ترامپ در آستانه تسلط دموکرات‌ها بر کنگره، اصلاحیه قانون «زیرساخت‌ها» را وتو کرد](https://www.iranintl.com/202612313965) — `04:37 IRST` / `01:07 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی، تنها چهار روز پیش از انتقال کنترل کنگره به دموکرات‌ها، اصلاحیه‌ای مورد حمایت هر دو حزب را که با هدف تقویت حفاظت از اماکن مقدس بومیان آمریکا تدوین شده بود، وتو کرد.
+  ![Media](../media/2026-12-31/e7d75cb68299615c.jpg)
+- **`یورونیوز فارسی`** [انتروپیک حمله سایبری را پس از سرقت کدهای هوش مصنوعی گوگل خنثی کرد](https://parsi.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-theft-of-google-ai-code) — `12:30 IRST` / `09:00 UTC`
+  > شرکت آنتروپیک از شرکت‌های فعال در حوزه هوش مصنوعی خواسته است سرمایه‌گذاری در امنیت سایبری را افزایش دهند، حتی اگر این کار باعث کند شدن توسعه مدل‌ها شود.
+- **`ایران اینترنشنال`** [غیبت ناهید کیانی در فهرست اولیه تیم ملی تکواندو برای گرندپری هند](https://www.iranintl.com/202612314721) — `12:29 IRST` / `08:59 UTC`
+  > نام ناهید کیانی، نایب‌قهرمان المپیک پاریس، در فهرست اولیه تکواندوکاران ایران برای نخستین مرحله مسابقات چالش گرندپری ۲۰۲۷ در پونه هند دیده نمی‌شود.
 
-  ![Media](../media/2026-12-31/1a2bb73969ef718d.jpg)
-- **`بی‌بی‌سی فارسی`** [اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد](https://www.bbc.com/persian/articles/cmp33117y5k9o?at_medium=RSS&at_campaign=rss) — `04:33 IRST` / `01:03 UTC`
-  > اسنپ، شرکت مادر اسنپ‌چت، موافقت کرده است که برای حل و فصل اتهامات مربوط به طراحی عمدی پلتفرمش به گونه‌ای که برای کاربران جوان اعتیادآور باشد، تا سقف ۵۰۰ میلیون دلار بپردازد.
+  ![Media](../media/2026-12-31/d37a0d878f40b6f3.jpg)
+- **`یورونیوز فارسی`** [ترامپ رسما کنگره آمریکا را از حمله به کوبا مطلع کرد؛ «عملیات محدود، سنجیده و برنامه‌ریزی‌شده بود»](https://parsi.euronews.com/2026/12/31/trump-officially-notified-congress-attack-on-cuba-operation-is-limited-measured-and-plan) — `12:23 IRST` / `08:53 UTC`
+  > دونالد ترامپ، رئیس‌جمهوری آمریکا به‌طور رسمی کنگره را از اقدام نظامی این کشور در کوبا مطلع کرده و اعلام کرده است که حملات هوایی به یک کارخانه کشتی‌سازی نیروی دریایی در هاوانا، در راستای مسئولیت او برای حفاظت از شهروندان و منافع ایالات متحده و تامین امنیت ملی آمریکا انجام شده است.
+- **`ایران اینترنشنال`** [در میانه گمانه‌زنی‌ها درباره حمله آمریکا، تهران از آتش‌ گرفتن ۷ نفتکش در تنگه هرمز خبر داد](https://www.iranintl.com/202612310961) — `12:23 IRST` / `08:53 UTC`
+  > هم‌زمان با تشدید گمانه‌زنی‌ها درباره ازسرگیری کارزار نظامی آمریکا علیه حکومت ایران، نیروی دریایی ارتش جمهوری اسلامی اعلام کرد هفت نفتکش در شرق تنگه هرمز بر اثر برخورد با «مین‌های دریایی» دچار آتش‌سوزی شدند. این گزارش هنوز به‌طور مستقل تایید نشده است.
 
-  ![Media](../media/2026-12-31/e731cf18046de4f6.jpg)
-- **`ایران اینترنشنال`** [ترامپ برای بررسی گزینه‌های نظامی علیه حکومت ایران نشست امنیت ملی برگزار کرد](https://www.iranintl.com/202612319474) — `03:55 IRST` / `00:25 UTC`
-  > دونالد ترامپ، رییس‌جمهوری آمریکا، چهارشنبه نهم دی نشستی با مقام‌های ارشد امنیت ملی دولت خود در مارالاگو برگزار کرد تا گام‌های بعدی واشینگتن در قبال ایران، از جمله احتمال ازسرگیری عملیات نظامی علیه جمهوری اسلامی، را بررسی کند.
+  ![Media](../media/2026-12-31/dee7c592c3db2580.jpg)
+- **`یورونیوز فارسی`** [ریزش بهمن در کشمیر تحت کنترل هند دست‌کم ۶۰ کشته برجای گذاشت](https://parsi.euronews.com/2026/12/31/india-administered-kashmir-avalanche-gurez-60-feared-dead) — `12:19 IRST` / `08:49 UTC`
+  > رئیس دولت محلی کشمیر تحت کنترل هند روز پنجشنبه اعلام کرد که بر اثر ریزش بهمن در روستای گوریز احتمالا دست‌کم ۶۰ نفر جان خود را از دست داده‌اند.
+- **`یورونیوز فارسی`** [جهش بیش از ۵ درصدی قیمت نفت؛ در آستانه بزرگ‌ترین رشد سالانه طی پنج سال](https://parsi.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years) — `12:13 IRST` / `08:43 UTC`
+  > قیمت نفت بیش از ۵٪ جهش کرد به‌دلیل نگرانی از گسترش جنگ ایران، در حالی که طلا و نقره به‌سوی بزرگ‌ترین کاهش در ۱۳ سال رفتند. سهام اروپا در آخرین روز معاملاتی ۲۰۲۶ تقریباً بدون تغییر ماند.
+- **`ایران اینترنشنال`** [پزشکیان: دمای محل کار و خانه من کمتر از ۱۰ درجه است](https://www.iranintl.com/202612310969) — `12:12 IRST` / `08:42 UTC`
+  > مسعود پزشکیان، رییس دولت جمهوری اسلامی، گفت دولت صرفه‌جویی در مصرف انرژی را از خود آغاز کرده و دمای محل کار، دفتر و خانه او کمتر از ۱۰ درجه است. او افزود اگر مردم در مصرف انرژی صرفه‌جویی نمی‌کردند، دولت ناچار می‌شد گاز تعدادی از استان‌های کشور را قطع کند.
 
-  ![Media](../media/2026-12-31/190b68e6c752bf87.jpg)
-- **`ایران اینترنشنال`** [پوچتینو پس از دومین پیروزی پیاپی منچستریونایتد: راهی بهتر برای پایان سال ۲۰۲۶ وجود نداشت](https://www.iranintl.com/202612312138) — `03:39 IRST` / `00:09 UTC`
-  > مائوریسیو پوچتینو از دومین پیروزی پیاپی ۲ بر صفر منچستریونایتد در لیگ برتر ابراز رضایت کرد و گفت: «راهی بهتر برای پایان سال ۲۰۲۶ وجود نداشت؛ پیروزی، بسته ماندن دروازه و عملکرد خوب. سال جدید را با امید به ادامه پیشرفت آغاز می‌کنیم.»
+  ![Media](../media/2026-12-31/01c09fc859f45b7a.jpg)
+- **`ایران اینترنشنال`** [سرخپوشان در نقل‌و‌انتقالات؛ پرسپولیس به دنبال بازگرداندن سه بازیکن پیشین خود از تراکتور](https://www.iranintl.com/202612317089) — `12:10 IRST` / `08:40 UTC`
+  > خبرگزاری تسنیم خبر داده که باشگاه پرسپولیس در روزهای اخیر با محمد نادری، مهدی ترابی و شهریار مغانلو، سه بازیکن تراکتور، مذاکره کرده و به جذب آنها نزدیک شده است.
 
-  ![Media](../media/2026-12-31/d7b814eb0dcd97f8.jpg)
-- **`یورونیوز فارسی`** [سقوط ساختمان در لورکوزن؛ نیروهای امدادی پس از کشته‌شدن ۸ نفر آوار را پاکسازی می‌کنند](https://parsi.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed) — `02:44 IRST` / `23:14 UTC`
-  > نیروهای امدادی آوار ساختمان آپارتمانی فروریخته‌ای را برمی‌دارند؛ ساختمانی که در آن هشت نفر در ۳۰ دسامبر ۲۰۲۶ در شهر لورکوزن آلمان کشته شدند.
-- **`ایران اینترنشنال`** [پیشنهاد چهار ساله الهلال به سیمئونه با دستمزد سالانه ۵۰ میلیون یورو](https://www.iranintl.com/202612303614) — `02:35 IRST` / `23:05 UTC`
-  > روزنامه ایتالیایی لا رپوبلیکا گزارش داد که الهلال عربستان سعودی پیشنهادی ۳۰۰ میلیون یورویی را برای جذب دیگو سیمئونه، سرمربی اتلتیکو مادرید، بررسی می‌کند. اگر این انتقال نهایی شود، سیمئونه به پردرآمدترین سرمربی تاریخ فوتبال تبدیل خواهد شد.
+  ![Media](../media/2026-12-31/5262f3880ac80e4e.jpg)
+- **`ایران اینترنشنال`** [چرا حوثی‌های یمن آسمان‌خراش‌های ریاض را هدف می‌گیرند؟](https://www.iranintl.com/202612314363) — `12:00 IRST` / `08:30 UTC`
+  > حوثی‌های مورد حمایت جمهوری اسلامی با تهدید به حمله به برج المجدول ریاض، بار دیگر سراغ یکی از مراکز فعالیت شرکت‌های بین‌المللی در عربستان سعودی رفتند. حملات پیاپی به آسمان‌خراش‌های پایتخت، برنامه ریاض را برای جذب سرمایه‌گذاران خارجی به چالش کشیده است.
 
-  ![Media](../media/2026-12-31/ea5ebdaf735eac81.jpg)
-- **`یورونیوز فارسی`** [احتمال ازسرگیری حملات آمریکا به ایران؛ ترامپ با تیم امنیت ملی خود نشست برگزار می‌کند](https://parsi.euronews.com/2026/12/30/trump-national-security-meeting-resuming-attacks-on-iran) — `02:22 IRST` / `22:52 UTC`
-  > به گزارش رسانه‌های آمریکایی به نقل از مقامات ایالات متحده، دونالد ترامپ قرار است روز چهارشنبه نشستی با تیم امنیت ملی خود درباره ایران برگزار کند. این در حالی است که به گزارش اکسیوس به نقل از منابع آگاه، ترامپ در حال بررسی ازسرگیری عملیات نظامی گسترده آمریکا علیه ایران در روزها...
-- **`ایران اینترنشنال`** [استون ویلا ۲-۵ لیورپول؛ کامبک مهیج لیورپول فقط در یک نیمه](https://www.iranintl.com/202612309126) — `01:54 IRST` / `22:24 UTC`
-  > تیم فوتبال لیورپول در دیداری پرگل در هفته هجدهم لیگ برتر انگلیس، استون ویلا را با نتیجه ۵ بر ۲ شکست داد. این تیم پس از دریافت دو گل، از برتری عددی خود استفاده کرد و با زدن پنج گل، نتیجه مسابقه را تغییر داد.
-
-  ![Media](../media/2026-12-31/25fe3780f25ef379.jpg)
-- **`یورونیوز فارسی`** [طوفان زمستانی شدید سیلاب‌های گسترده در شمال کالیفرنیا به راه انداخت](https://parsi.euronews.com/video/2026/12/30/powerful-winter-storm-causes-flooding-across-northern-california) — `01:44 IRST` / `22:14 UTC`
-  > یک طوفان قدرتمند زمستانی شهرهای شمال کالیفرنیا را زیر آب برد، خودروها را گرفتار کرد، به کسب‌وکارها آسیب زد و هشدار سیلاب‌ها و رانش خاک بیشتر را در پی داشت.
-- **`ایران اینترنشنال`** [منچستریونایتد ۲-۰ ساندرلند؛ فرار یونایتد از منطقه سقوط با دومین برد و کلین‌شیت پی‌درپی](https://www.iranintl.com/202612309113) — `01:06 IRST` / `21:36 UTC`
-  > تیم فوتبال منچستریونایتد در هفته هجدهم لیگ برتر انگلیس با نتیجه ۲ بر صفر ساندرلند را شکست داد و دومین پیروزی پیاپی خود را به دست آورد. شاگردان مائوریسیو پوچتینو در هر دو مسابقه دروازه خود را بسته نگه داشتند و با این برد به رتبه پانزدهم جدول رسیدند.
-- **`ایران اینترنشنال`** [نشست امنیتی ترامپ درباره ایران هم‌زمان با آماده‌باش دوباره ارتش اسرائیل](https://www.iranintl.com/202612300404) — `00:59 IRST` / `21:29 UTC`
-  > دونالد ترامپ عصر چهارشنبه ۹ دی به وقت شرق آمریکا با اعضای ارشد شورای امنیت ملی آمریکا درباره ایران نشست برگزار می‌کند. هم‌زمان، وای‌نت گزارش داد ارتش اسرائیل در پی احتمال ازسرگیری حملات آمریکا به ایران، بار دیگر به حالت آماده‌باش درآمده است.
-
-  ![Media](../media/2026-12-31/08b2d161caccc6db.jpg)
-- **`ایران اینترنشنال`** [فولام ۱-۲ آرسنال؛ کامبک توپچی‌ها و حفظ فاصله شش‌امتیازی با منچسترسیتی](https://www.iranintl.com/202612305311) — `00:57 IRST` / `21:27 UTC`
-  > تیم فوتبال آرسنال در هفته هجدهم لیگ برتر انگلیس با نتیجه ۲ بر یک فولام را در خانه‌اش شکست داد و فاصله شش‌امتیازی خود با منچسترسیتی را در صدر جدول حفظ کرد.
-- **`یورونیوز فارسی`** [ادای احترام پدرو سانچز در فرانسه به رئیس‌جمهوری تبعیدی اسپانیا](https://parsi.euronews.com/2026/12/30/spain-pedro-sanchez-pays-tribute-to-manuel-azana-in-france) — `00:55 IRST` / `21:25 UTC`
-  > پدرو سانچز، نخست‌وزیر موقت اسپانیا، روز چهارشنبه به فرانسه سفر کرد تا بار دیگر بر مزار مانوئل آسانیا، رئیس‌جمهوری دومین جمهوری اسپانیا، در گورستان شهر مونتوبان ادای احترام کند.
-- **`بی‌بی‌سی فارسی`** [اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟](https://www.bbc.com/persian/articles/c87557qwvkx6o?at_medium=RSS&at_campaign=rss) — `00:41 IRST` / `21:11 UTC`
-  > اسرائیل ایران را به تلاش برای ساخت تسلیحات شیمیایی متهم کرده و تهران این اتهام را رد می‌کند. درباره سابقه این اتهامات، ارزیابی‌های اطلاعاتی آمریکا و شواهد موجود چه می‌دانیم؟
-- **`ایران اینترنشنال`** [ایرنا؛ تارتار، علیپور را نمی‌خواهد و با پرسپولیس به کیش نمی‌برد](https://www.iranintl.com/202612308679) — `00:27 IRST` / `20:57 UTC`
-  > ایرنا گزارش داد که مهدی تارتار، سرمربی پرسپولیس از مدیران باشگاه خواسته که علی علیپور، بهترین گلزن سرخ‌پوشان در فصل جاری، در اردوی آماده‌سازی این تیم در کیش حضور نداشته باشد.
-- **`ایران اینترنشنال`** [کشتار دی‌ماه؛ تحریف قتل عام و مغالطه](https://www.iranintl.com/202612298584) — `00:00 IRST` / `20:30 UTC`
-  > بعد از هر سرکوب خونین در جمهوری اسلامی، حکومت و حامیانش، کارزاری از تحریف حقیقت، دروغ‌گویی، سانسور و مغالطه را آغاز می‌کنند. هدف از این اقدام، دور کردن آمران و عاملان کشتار از پاسخ‌گویی است.
-- **`یورونیوز فارسی`** [پلیس برلین یک مرد ۳۲ ساله ایتالیایی را به ضرب گلوله کشت](https://parsi.euronews.com/2026/12/30/berlin-police-fatally-shoot-32-year-old-italian-man) — `23:52 IRST` / `20:22 UTC`
-  > یک مرد ۳۲ ساله ایتالیایی پس از هدف قرار گرفتن با گلوله ماموران پلیس در محله لیشتن‌راده برلین، شامگاه سه‌شنبه در بیمارستان جان باخت.
-- **`یورونیوز فارسی`** [کاردینال اسپانیایی که زمانی گزینه جانشینی پاپ فرانسیس بود در پی اتهام تعرض جنسی استعفا داد](https://parsi.euronews.com/2026/12/30/spanish-cardinal-lopez-romero-quits-as-rabat-archbishop-after-sexual-assault-claims) — `23:21 IRST` / `19:51 UTC`
-  > دست‌کم پنج زن اسقف اعظم پیشین رباط را به خشونت جنسی و رفتار نامناسب متهم کرده‌اند. این روحانی اتهام‌ها را رد می‌کند.
+  ![Media](../media/2026-12-31/d829f9b5f6570501.jpg)
+- **`یورونیوز فارسی`** [گزارش نیویورک تایمز از جنگ ایران؛ «صدها غیرنظامی در حالی کشته شدند که خواب بودند یا مشغول خرید»](https://parsi.euronews.com/2026/12/31/nyt-report-on-iran-war-hundreds-of-civilians-killed-while-they-asleep-or-out-shopping) — `11:51 IRST` / `08:21 UTC`
+  > روزنامه نییورک تایمز آمریکا گزارش تحقیقی منتشر کرده و در آن مدعهی شده است که اسرائیل در جریان «هدف قرار دادن فرماندهان ارشد نظامی و کلانتری‌ها، عمداً جان ۴۰۰ غیرنظامی» را گرفته است.
+- **`یورونیوز فارسی`** [ارتش ایران از برخورد ۱۳ نفتکش با مین در تنگه هرمز خبر داد؛ «وعده‌های ترامپ تضمینی برای عبور نیست»](https://parsi.euronews.com/2026/12/31/iran-navy-13-oil-tankers-naval-mines-strait-hormuz-warning-trump) — `11:42 IRST` / `08:12 UTC`
+  > نیروی دریایی ارتش ایران مدعی شد که طی دو شب گذشته ۱۳ نفتکش در شرق تنگه هرمز دچار آتش‌سوزی شده‌اند. ارتش همچنین به مالکان نفتکش‌ها هشدار داد که وعده‌های دونالد ترامپ تضمینی برای عبور از این آبراه نیست.
+- **`دویچه‌وله فارسی`** [پیام مرتس به مناسبت فرارسیدن سال ۲۰۲۷: با افراط‌گرایی مقابله کنیم](https://www.dw.com/fa-ir/پیام-مرتس-به-مناسبت-فرارسیدن-سال-۲۰۲۷-با-افراط‌گرایی-مقابله-کنیم/a-80324057?maca=per-rss-per-all-1491-xml-mrss) — `11:28 IRST` / `07:58 UTC`
+  > فریدریش مرتس، صدراعظم آلمان در پیامش به مناسبت فرارسیدن سال ۲۰۲۷ با وجود چالش‌های داخلی و بین‌المللی نسبت به آینده ابراز خوش‌بینی کرد. او ضمن دفاع از سیاست‌های دولت خود، خواستار ادامه اصلاحات و تقویت همبستگی اجتماعی شد.
 
 ## خبرگزاری‌های بین‌المللی (Global Wire)
 
-- **`Reuters Wire`** [After weeks of speculation, NSA identifies vulnerable cryptographic algorithms - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5) — `04:47 IRST` / `01:17 UTC`
-  > After weeks of speculation, NSA identifies vulnerable cryptographic algorithms    Reuters
-- **`AP News Wire`** [Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5) — `04:26 IRST` / `00:56 UTC`
+- **`Reuters Wire`** [Man shoots dead a 9-year-old Roma girl in Hungary, shocking nation - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5) — `13:40 IRST` / `10:10 UTC`
+  > Man shoots dead a 9-year-old Roma girl in Hungary, shocking nation    Reuters
+- **`Reuters Wire`** ['Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5) — `12:51 IRST` / `09:21 UTC`
+  > 'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact    Reuters
+- **`Reuters Wire`** [Asian financial firms sacrifice speed, efficiency as cyber threats mount - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9HYVVTbENXMU9qaWl3amg2NUdQeGxSTFpnU0lULVluNjYwc2hCMEdSTFhiVHI5QzM2STJPeUJmUVVTLVJfWTlycF96OVk1S2d1MldmeHZiSUd2cjZuQmNyQVE4VjZ3Y3dHOXptLXgwc2QzMElINVlMNkpUenE1THIwZXI2SFhPcHhNLXpxVVUzRktnbDNTeG50dTRCTk1CaS1tZnRUYXVyRF9UeWY4N2VTWWtkbTdUdVRqM1lR?oc=5) — `12:40 IRST` / `09:10 UTC`
+  > Asian financial firms sacrifice speed, efficiency as cyber threats mount    Reuters
+- **`Reuters Wire`** [Around 60 feared killed in avalanche in Indian Kashmir, official says - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5) — `12:06 IRST` / `08:36 UTC`
+  > Around 60 feared killed in avalanche in Indian Kashmir, official says    Reuters
+- **`Reuters Wire`** [US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5) — `12:04 IRST` / `08:34 UTC`
+  > US intelligence has not found that Cuba is developing missiles cited by Trump, sources say    Reuters
+- **`Reuters Wire`** [Trump's Cuba strikes open new chapter with no clear endgame - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5) — `12:03 IRST` / `08:33 UTC`
+  > Trump's Cuba strikes open new chapter with no clear endgame    Reuters
+- **`Reuters Wire`** [Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5) — `10:52 IRST` / `07:22 UTC`
+  > Iran says seven tankers caught fire after hitting naval mines in Hormuz    Reuters
+- **`Reuters Wire`** [Survivors of Swiss New Year bar fire struggle to heal one year on - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5) — `10:42 IRST` / `07:12 UTC`
+  > Survivors of Swiss New Year bar fire struggle to heal one year on    Reuters
+- **`Reuters Wire`** [23 dead, more than two dozen injured in Turkey bus accident - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5) — `09:29 IRST` / `05:59 UTC`
+  > 23 dead, more than two dozen injured in Turkey bus accident    Reuters
+- **`Reuters Wire`** [Trump's Taiwan comments become backdrop to annual speech by China's Xi - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5) — `09:12 IRST` / `05:42 UTC`
+  > Trump's Taiwan comments become backdrop to annual speech by China's Xi    Reuters
+- **`AP News Wire`** [Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5) — `07:08 IRST` / `03:38 UTC`
   > Powerful storm forces unprecedented postponement of California’s Rose Parade    AP News
-- **`AP News Wire`** [New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch - AP News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5) — `04:13 IRST` / `00:43 UTC`
-  > New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch    AP News
-- **`Reuters Wire`** [Judge rejects Google, Meta, TikTok bid to block California youth social media law - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5) — `03:48 IRST` / `00:18 UTC`
-  > Judge rejects Google, Meta, TikTok bid to block California youth social media law    Reuters
-- **`Reuters Wire`** [Arsenal go six points clear, Man Utd on the rise after second festive win - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5) — `03:09 IRST` / `23:39 UTC`
-  > Arsenal go six points clear, Man Utd on the rise after second festive win    Reuters
-- **`Reuters Wire`** [New Mexico Epstein report exposes missed chances to investigate abuse - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5) — `02:07 IRST` / `22:37 UTC`
-  > New Mexico Epstein report exposes missed chances to investigate abuse    Reuters
-- **`Reuters Wire`** [Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5) — `01:53 IRST` / `22:23 UTC`
-  > Trump aides meet on Iran next steps, possibly Cuba, sources say    Reuters
-- **`Reuters Wire`** [EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5) — `01:38 IRST` / `22:08 UTC`
-  > EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say    Reuters
 - **`AP News Wire`** [Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’ - AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5) — `00:47 IRST` / `21:17 UTC`
   > Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’    AP News
-- **`Reuters Wire`** [Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5) — `00:23 IRST` / `20:53 UTC`
-  > Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027    Reuters
-- **`AP News Wire`** [Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers - AP News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl96aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5) — `00:08 IRST` / `20:38 UTC`
-  > Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers    AP News
-- **`Reuters Wire`** [EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5) — `23:29 IRST` / `19:59 UTC`
-  > EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says    Reuters
 
 ## فناوری و امنیت سایبری (Tech & Open Source)
 
-- **`Hacker News`** [Tactical Lessons of the Gaza War: 2023-2026 [pdf]](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf) — `05:31 IRST` / `02:01 UTC`
-  > Article URL: https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf 
- Comments URL: https://news.ycombinator.com/item?id=51127563 
- Points: 10 
+- **`Hacker News`** [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) — `13:41 IRST` / `10:11 UTC`
+  > from sympy import nextprime print(nextprime(2017)) 
+
+ Comments URL: https://news.ycombinator.com/item?id=51130763 
+ Points: 5 
  # Comments: 2
-- **`Hacker News`** [Computer, Please](https://computerplease.dev/) — `04:49 IRST` / `01:19 UTC`
-  > Article URL: https://computerplease.dev/ 
- Comments URL: https://news.ycombinator.com/item?id=51127216 
- Points: 14 
- # Comments: 10
-- **`Hacker News`** [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) — `02:30 IRST` / `23:00 UTC`
-  > Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ 
- Comments URL: https://news.ycombinator.com/item?id=51125868 
- Points: 61 
+- **`Hacker News`** [ARTEX attacks and how to stop them](https://stopartex.com/ttps) — `13:12 IRST` / `09:42 UTC`
+  > Article URL: https://stopartex.com/ttps 
+ Comments URL: https://news.ycombinator.com/item?id=51130541 
+ Points: 15 
+ # Comments: 17
+- **`Hacker News`** [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) — `12:46 IRST` / `09:16 UTC`
+  > Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite 
+ Comments URL: https://news.ycombinator.com/item?id=51130327 
+ Points: 26 
+ # Comments: 0
+- **`Hacker News`** [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — `12:20 IRST` / `08:50 UTC`
+  > Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence 
+ Comments URL: https://news.ycombinator.com/item?id=51130170 
+ Points: 152 
+ # Comments: 54
+- **`Hacker News`** [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) — `11:30 IRST` / `08:00 UTC`
+  > Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging 
+ Comments URL: https://news.ycombinator.com/item?id=51129875 
+ Points: 86 
  # Comments: 25
-- **`Hacker News`** [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) — `02:17 IRST` / `22:47 UTC`
-  > Article URL: https://csrc.nist.gov/projects/crypto-transitions 
- Comments URL: https://news.ycombinator.com/item?id=51125724 
- Points: 308 
- # Comments: 137
-- **`Hacker News`** [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/) — `02:07 IRST` / `22:37 UTC`
-  > Article URL: https://rgsilva.com/blog/ps2-nt/ 
- Comments URL: https://news.ycombinator.com/item?id=51125610 
- Points: 43 
- # Comments: 21
-- **`Hacker News`** [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127) — `02:04 IRST` / `22:34 UTC`
-  > Article URL: https://arxiv.org/abs/2612.40127 
- Comments URL: https://news.ycombinator.com/item?id=51125566 
- Points: 102 
- # Comments: 29
-- **`Hacker News`** [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) — `01:40 IRST` / `22:10 UTC`
-  > Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ 
- Comments URL: https://news.ycombinator.com/item?id=51125217 
- Points: 155 
- # Comments: 56
-- **`Hacker News`** [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) — `01:39 IRST` / `22:09 UTC`
-  > Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html 
- Comments URL: https://news.ycombinator.com/item?id=51125212 
- Points: 104 
- # Comments: 29
-- **`Hacker News`** [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html) — `01:25 IRST` / `21:55 UTC`
-  > Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html 
- Comments URL: https://news.ycombinator.com/item?id=51125003 
- Points: 144 
- # Comments: 82
-- **`Hacker News`** [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) — `23:42 IRST` / `20:12 UTC`
-  > Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html 
- Comments URL: https://news.ycombinator.com/item?id=51123718 
- Points: 331 
- # Comments: 127
+- **`Hacker News`** [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep) — `11:25 IRST` / `07:55 UTC`
+  > Article URL: https://github.com/sunmodza/picgrep 
+ Comments URL: https://news.ycombinator.com/item?id=51129845 
+ Points: 19 
+ # Comments: 0
+- **`Hacker News`** [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/) — `11:19 IRST` / `07:49 UTC`
+  > Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ 
+ Comments URL: https://news.ycombinator.com/item?id=51129807 
+ Points: 21 
+ # Comments: 2
+- **`Hacker News`** [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719) — `11:10 IRST` / `07:40 UTC`
+  > Article URL: https://www.cve.org/CVERecord?id=CVE-2026-137719 
+ Comments URL: https://news.ycombinator.com/item?id=51129750 
+ Points: 5 
+ # Comments: 0
+- **`Hacker News`** [The Global Impact of El Niño, as Shown in NASA Imagery](https://e360.yale.edu/digest/nasa-satellite-images-2026) — `11:10 IRST` / `07:40 UTC`
+  > Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026 
+ Comments URL: https://news.ycombinator.com/item?id=51129748 
+ Points: 57 
+ # Comments: 7
+- **`Hacker News`** [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) — `09:35 IRST` / `06:05 UTC`
+  > Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ 
+ Comments URL: https://news.ycombinator.com/item?id=51129195 
+ Points: 214 
+ # Comments: 72
 
 ---
 📂 [آرشیو ۳۰ دقیقه‌ای اخبار](../index.md) | 🌐 [مشاهده نسخه تحت وب سبک](../public/index.html)
